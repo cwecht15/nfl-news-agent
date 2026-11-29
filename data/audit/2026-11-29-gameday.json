@@ -4,69 +4,226 @@
   "season": 2026,
   "week": 12,
   "sheet": "primary",
-  "generated_at": "2026-11-29T14:25:59+00:00",
+  "generated_at": "2026-11-29T22:39:41+00:00",
   "inputs": {
-    "snapshot_date": "2026-11-28",
-    "nflverse_date": "2026-11-28",
-    "injury_week_updated": "2026-11-29T02:38:38+00:00",
-    "roster_state_updated": "2026-11-29T14:25:59+00:00"
+    "snapshot_date": "2026-11-29",
+    "nflverse_date": "2026-11-29",
+    "injury_week_updated": "2026-11-29T15:12:08+00:00",
+    "roster_state_updated": "2026-11-29T22:39:40+00:00"
   },
   "alerts": [
     {
-      "type": "status_conflict",
-      "key": "status_conflict|00-0035891|12",
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0036410|12",
       "severity": "error",
-      "player": "Cody White",
-      "gsis_id": "00-0035891",
+      "player": "Tee Higgins",
+      "gsis_id": "00-0036410",
       "pos": "WR",
-      "team": "LV",
+      "team": "CIN",
       "sheet": "primary",
       "week": 12,
-      "message": "Cody White (WR, LV) is projected Active (0.7 PPR) but roster status is FA (since 2026-11-28)",
+      "message": "Tee Higgins (WR, CIN) is INACTIVE for NO @ CIN (postgame) but projected for 15.9 PPR",
       "evidence": {
-        "roster_status": "FA",
-        "status_source": "official",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.7,
-        "slot": 4,
-        "earliest_return_week": null
+        "game": "NO @ CIN",
+        "phase": "postgame",
+        "ppr": 15.9
       }
     },
     {
-      "type": "wrong_team",
-      "key": "wrong_team|00-0036741|12|LA",
+      "type": "status_conflict",
+      "key": "status_conflict|00-0040466|12",
       "severity": "error",
-      "player": "Jack Stoll",
-      "gsis_id": "00-0036741",
-      "pos": "TE",
-      "team": "SF",
+      "player": "Raheim Sanders",
+      "gsis_id": "00-0040466",
+      "pos": "RB",
+      "team": "CLV",
       "sheet": "primary",
       "week": 12,
-      "message": "Jack Stoll (TE) is on the SF sheet but the roster has him on LA",
+      "message": "Raheim Sanders (RB, CLV) is projected Active (0.6 PPR) but roster status is IR (since 2026-11-29); eligible Wk 10",
       "evidence": {
-        "sheet_team": "SF",
-        "roster_team": "LA",
-        "status_source": "official"
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.6,
+        "slot": 2,
+        "earliest_return_week": 10
       }
     },
     {
-      "type": "missing_active",
-      "key": "missing_active|00-0040259|12",
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0041326|12",
+      "severity": "error",
+      "player": "CJ Donaldson",
+      "gsis_id": "00-0041326",
+      "pos": "RB",
+      "team": "NO",
+      "sheet": "primary",
+      "week": 12,
+      "message": "CJ Donaldson (RB, NO) is INACTIVE for NO @ CIN (postgame) but projected for 3.7 PPR",
+      "evidence": {
+        "game": "NO @ CIN",
+        "phase": "postgame",
+        "ppr": 3.7
+      }
+    },
+    {
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0039847|12",
+      "severity": "error",
+      "player": "Theo Johnson",
+      "gsis_id": "00-0039847",
+      "pos": "TE",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Theo Johnson (TE, NYG) is INACTIVE for NYG @ IND (postgame) but projected for 2.3 PPR",
+      "evidence": {
+        "game": "NYG @ IND",
+        "phase": "postgame",
+        "ppr": 2.3
+      }
+    },
+    {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|ARZ|12|WAS@ARI",
       "severity": "warning",
-      "player": "Gage Larvadain",
-      "gsis_id": "00-0040259",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 12,
+      "message": "WAS@ARI: the sheet has 6.5 / 41.5, the market 3.5 / 36.5 (FP-BOTH) (odds pulled 2026-11-29 17:39:19-05:00)",
+      "evidence": {
+        "game": "WAS@ARI",
+        "fp_flag": "FP-BOTH",
+        "sheet_spread": 6.5,
+        "sheet_ou": 41.5,
+        "market_spread": 3.5,
+        "market_total": 36.5,
+        "spread_delta": -3.0,
+        "total_delta": -5.0
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0038542|12|rush_yds",
+      "severity": "warning",
+      "player": "Bijan Robinson",
+      "gsis_id": "00-0038542",
+      "pos": "RB",
+      "team": "ATL",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Bijan Robinson (RB, ATL) Rush Yds: we project 89.8, the market implies 171.0 (also Rec, Rush+Rec Yds) (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "receptions",
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 89.8,
+        "market_mean": 170.9506144,
+        "delta": 81.15061441,
+        "pct": 0.903681675,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0039917|12|ints",
+      "severity": "warning",
+      "player": "Michael Penix Jr.",
+      "gsis_id": "00-0039917",
+      "pos": "QB",
+      "team": "ATL",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Michael Penix Jr. (QB, ATL) INT: we project 0.90, the market implies 1.92 (also Pass TD) (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "ints",
+        "stats": [
+          "ints",
+          "pass_tds"
+        ],
+        "ours": 0.9,
+        "market_mean": 1.92487689,
+        "delta": 1.02487689,
+        "pct": 1.1387521,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0034975|12|rush_yds",
+      "severity": "warning",
+      "player": "Justice Hill",
+      "gsis_id": "00-0034975",
+      "pos": "RB",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Justice Hill (RB, BLT) Rush Yds: we project 22.0, the market implies 44.7 (also Rush+Rec Yds) (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 22.0,
+        "market_mean": 44.65351994,
+        "delta": 22.65351994,
+        "pct": 1.029705452,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0034753|12|rec_yds",
+      "severity": "warning",
+      "player": "Mark Andrews",
+      "gsis_id": "00-0034753",
+      "pos": "TE",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Mark Andrews (TE, BLT) Rec Yds: we project 30.8, the market implies 5.0 (also Rec) (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 30.8,
+        "market_mean": 5.0,
+        "delta": -25.8,
+        "pct": -0.8376623377,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036550|12|rec_yds",
+      "severity": "warning",
+      "player": "Rashod Bateman",
+      "gsis_id": "00-0036550",
       "pos": "WR",
       "team": "BLT",
       "sheet": "primary",
       "week": 12,
-      "message": "Gage Larvadain (WR, BLT) is on the active roster but has no row on the sheet (OurLads SWR #2; signed 2026-11-28)",
+      "message": "Rashod Bateman (WR, BLT) Rec Yds: we project 43.7, the market implies 5.0 (also Rec) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
-        "ourlads_depth": 2,
-        "ourlads_pos": "SWR",
-        "ourlads_stale": false,
-        "nflverse_status": "DEV",
-        "depth_chart_position": "WR",
-        "status_abbr": "P06"
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 43.7,
+        "market_mean": 5.0,
+        "delta": -38.7,
+        "pct": -0.885583524,
+        "flag": "RED"
       }
     },
     {
@@ -79,7 +236,7 @@
       "team": "BUF",
       "sheet": "primary",
       "week": 12,
-      "message": "KC@BUF: the sheet has -3.0 / 45.5, the market -1.5 / 30.5 (FP-BOTH) (odds pulled 2026-11-29 09:25:49-05:00)",
+      "message": "KC@BUF: the sheet has -3.0 / 45.5, the market -1.5 / 30.5 (FP-BOTH) (odds pulled 2026-11-29 17:39:19-05:00)",
       "evidence": {
         "game": "KC@BUF",
         "fp_flag": "FP-BOTH",
@@ -93,54 +250,6 @@
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0034857|12|rush_yds",
-      "severity": "warning",
-      "player": "Josh Allen",
-      "gsis_id": "00-0034857",
-      "pos": "QB",
-      "team": "BUF",
-      "sheet": "primary",
-      "week": 12,
-      "message": "Josh Allen (QB, BUF) Rush Yds: we project 30.9, the market implies 43.6 (odds pulled 2026-11-28 21:09-05:00)",
-      "evidence": {
-        "stat": "rush_yds",
-        "stats": [
-          "rush_yds"
-        ],
-        "ours": 30.9,
-        "market_mean": 43.58949702,
-        "delta": 12.68949702,
-        "pct": 0.410663334,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0039918|12|pass_tds",
-      "severity": "warning",
-      "player": "Caleb Williams",
-      "gsis_id": "00-0039918",
-      "pos": "QB",
-      "team": "CHI",
-      "sheet": "primary",
-      "week": 12,
-      "message": "Caleb Williams (QB, CHI) Pass TD: we project 2.10, the market implies 1.11 (also Completions, Pass Yds) (odds pulled 2026-11-28 21:09-05:00)",
-      "evidence": {
-        "stat": "pass_tds",
-        "stats": [
-          "completions",
-          "pass_tds",
-          "pass_yds"
-        ],
-        "ours": 2.1,
-        "market_mean": 1.113084133,
-        "delta": -0.9869158669,
-        "pct": -0.4699599366,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
       "key": "market_proj_gap|00-0036275|12|rec_yds",
       "severity": "warning",
       "player": "D'Andre Swift",
@@ -149,7 +258,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 12,
-      "message": "D'Andre Swift (RB, CHI) Rec Yds: we project 14.6, the market implies 69.6 (also Rec, Rush+Rec Yds) (odds pulled 2026-11-28 21:09-05:00)",
+      "message": "D'Andre Swift (RB, CHI) Rec Yds: we project 14.6, the market implies 69.6 (also Rec, Rush+Rec Yds) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -166,30 +275,6 @@
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0040236|12|rush_yds",
-      "severity": "warning",
-      "player": "Kyle Monangai",
-      "gsis_id": "00-0040236",
-      "pos": "RB",
-      "team": "CHI",
-      "sheet": "primary",
-      "week": 12,
-      "message": "Kyle Monangai (RB, CHI) Rush Yds: we project 31.7, the market implies 13.5 (also Rush+Rec Yds) (odds pulled 2026-11-28 21:09-05:00)",
-      "evidence": {
-        "stat": "rush_yds",
-        "stats": [
-          "rush_rec_yds",
-          "rush_yds"
-        ],
-        "ours": 31.7,
-        "market_mean": 13.53005216,
-        "delta": -18.16994784,
-        "pct": -0.5731844743,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
       "key": "market_proj_gap|00-0040735|12|anytime_td",
       "severity": "warning",
       "player": "Luther Burden III",
@@ -198,7 +283,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 12,
-      "message": "Luther Burden III (WR, CHI) Anytime TD rate: we project 0.51, the market implies 0.08 (odds pulled 2026-11-28 21:09-05:00)",
+      "message": "Luther Burden III (WR, CHI) Anytime TD rate: we project 0.51, the market implies 0.08 (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -230,57 +315,78 @@
       }
     },
     {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0038619|12",
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036900|12|anytime_td",
       "severity": "warning",
-      "player": "Andrei Iosivas",
-      "gsis_id": "00-0038619",
+      "player": "Ja'Marr Chase",
+      "gsis_id": "00-0036900",
       "pos": "WR",
       "team": "CIN",
       "sheet": "primary",
       "week": 12,
-      "message": "Andrei Iosivas (WR, CIN) sheet Status is IR but roster says ACT - activated",
+      "message": "Ja'Marr Chase (WR, CIN) Anytime TD rate: we project 0.87, the market implies 0.14 (also Rec Yds, Rec) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
-        "roster_status": "ACT",
-        "status_source": "ourlads",
-        "sheet_status": "IR",
-        "ppr": 2.9
-      }
-    },
-    {
-      "type": "elevated_not_projected",
-      "key": "elevated_not_projected|00-0041131|12",
-      "severity": "warning",
-      "player": "Carsen Ryan",
-      "gsis_id": "00-0041131",
-      "pos": "TE",
-      "team": "CLV",
-      "sheet": "primary",
-      "week": 12,
-      "message": "Carsen Ryan (TE, CLV) was elevated from the practice squad (2026-11-28) but has no row on the sheet",
-      "evidence": {
-        "elevation_dates": [
-          "2026-11-28"
+        "stat": "anytime_td",
+        "stats": [
+          "anytime_td",
+          "rec_yds",
+          "receptions"
         ],
-        "elevations_used": 4
+        "ours": 0.87,
+        "market_mean": 0.1359666973,
+        "delta": -0.7340333027,
+        "pct": -0.8437164399,
+        "flag": "RED"
       }
     },
     {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0040466|12",
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041116|12|rec_yds",
       "severity": "warning",
-      "player": "Raheim Sanders",
-      "gsis_id": "00-0040466",
-      "pos": "RB",
-      "team": "CLV",
+      "player": "Jack Endries",
+      "gsis_id": "00-0041116",
+      "pos": "TE",
+      "team": "CIN",
       "sheet": "primary",
       "week": 12,
-      "message": "Raheim Sanders (RB, CLV) sheet Status is IR but roster says ACT - activated",
+      "message": "Jack Endries (TE, CIN) Rec Yds: we project 12.3, the market implies 27.7 (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
-        "roster_status": "ACT",
-        "status_source": "ourlads",
-        "sheet_status": "IR",
-        "ppr": 0.6
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 12.3,
+        "market_mean": 27.68847397,
+        "delta": 15.38847397,
+        "pct": 1.251095445,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036442|12|rush_yds",
+      "severity": "warning",
+      "player": "Joe Burrow",
+      "gsis_id": "00-0036442",
+      "pos": "QB",
+      "team": "CIN",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Joe Burrow (QB, CIN) Rush Yds: we project 9.0, the market implies 44.0 (also Completions, INT, Pass TD, Pass Yds) (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "completions",
+          "ints",
+          "pass_tds",
+          "pass_yds",
+          "rush_yds"
+        ],
+        "ours": 9.0,
+        "market_mean": 44.04355208,
+        "delta": 35.04355208,
+        "pct": 3.893728008,
+        "flag": "RED"
       }
     },
     {
@@ -293,7 +399,7 @@
       "team": "DAL",
       "sheet": "primary",
       "week": 12,
-      "message": "PHI@DAL: the sheet has -8.5 / 48.0, the market -8.5 / 49.5 (FP-TOTAL) (odds pulled 2026-11-29 09:25:49-05:00)",
+      "message": "PHI@DAL: the sheet has -8.5 / 48.0, the market -8.5 / 49.5 (FP-TOTAL) (odds pulled 2026-11-29 17:39:19-05:00)",
       "evidence": {
         "game": "PHI@DAL",
         "fp_flag": "FP-TOTAL",
@@ -336,27 +442,9 @@
       "message": "Cody Schrader (RB, DEN) sheet Status is ACTIVE but roster says FA",
       "evidence": {
         "roster_status": "FA",
-        "status_source": "official",
+        "status_source": "news",
         "sheet_status": "ACTIVE",
         "ppr": 0.6
-      }
-    },
-    {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0036158|12",
-      "severity": "warning",
-      "player": "J.K. Dobbins",
-      "gsis_id": "00-0036158",
-      "pos": "RB",
-      "team": "DEN",
-      "sheet": "primary",
-      "week": 12,
-      "message": "J.K. Dobbins (RB, DEN) sheet Status is SUS but roster says ACT - activated",
-      "evidence": {
-        "roster_status": "ACT",
-        "status_source": "ourlads",
-        "sheet_status": "SUS",
-        "ppr": 0.0
       }
     },
     {
@@ -369,7 +457,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "CHI@DET: the sheet has 1.5 / 55.5, the market -4.5 / 57.5 (FP-BOTH) (odds pulled 2026-11-29 09:25:49-05:00)",
+      "message": "CHI@DET: the sheet has 1.5 / 55.5, the market -4.5 / 57.5 (FP-BOTH) (odds pulled 2026-11-29 17:39:19-05:00)",
       "evidence": {
         "game": "CHI@DET",
         "fp_flag": "FP-BOTH",
@@ -391,7 +479,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Amon-Ra St. Brown (WR, DET) Anytime TD rate: we project 0.74, the market implies 0.05 (also Rec Yds) (odds pulled 2026-11-28 21:09-05:00)",
+      "message": "Amon-Ra St. Brown (WR, DET) Anytime TD rate: we project 0.74, the market implies 0.05 (also Rec Yds) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -415,7 +503,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Isaac TeSlaa (WR, DET) Rec: we project 1.5, the market implies 0.2 (also Rec Yds) (odds pulled 2026-11-28 21:09-05:00)",
+      "message": "Isaac TeSlaa (WR, DET) Rec: we project 1.5, the market implies 0.2 (also Rec Yds) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
         "stat": "receptions",
         "stats": [
@@ -439,7 +527,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Jahmyr Gibbs (RB, DET) Rush Yds: we project 99.3, the market implies 187.8 (also Rush+Rec Yds) (odds pulled 2026-11-28 21:09-05:00)",
+      "message": "Jahmyr Gibbs (RB, DET) Rush Yds: we project 99.3, the market implies 187.8 (also Rush+Rec Yds) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
         "stat": "rush_yds",
         "stats": [
@@ -463,7 +551,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Jameson Williams (WR, DET) Anytime TD rate: we project 0.41, the market implies 0.04 (also Rec) (odds pulled 2026-11-28 21:09-05:00)",
+      "message": "Jameson Williams (WR, DET) Anytime TD rate: we project 0.41, the market implies 0.04 (also Rec) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -479,66 +567,73 @@
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0033106|12|pass_tds",
+      "key": "market_proj_gap|00-0039163|12|rush_yds",
       "severity": "warning",
-      "player": "Jared Goff",
-      "gsis_id": "00-0033106",
+      "player": "C.J. Stroud",
+      "gsis_id": "00-0039163",
       "pos": "QB",
-      "team": "DET",
+      "team": "HST",
       "sheet": "primary",
       "week": 12,
-      "message": "Jared Goff (QB, DET) Pass TD: we project 2.10, the market implies 0.71 (odds pulled 2026-11-28 21:09-05:00)",
+      "message": "C.J. Stroud (QB, HST) Rush Yds: we project 14.3, the market implies 29.3 (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
-        "stat": "pass_tds",
+        "stat": "rush_yds",
         "stats": [
-          "pass_tds"
+          "rush_yds"
         ],
-        "ours": 2.1,
-        "market_mean": 0.7074139029,
-        "delta": -1.392586097,
-        "pct": -0.6631362367,
+        "ours": 14.3,
+        "market_mean": 29.27474586,
+        "delta": 14.97474586,
+        "pct": 1.047185025,
         "flag": "RED"
       }
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0039065|12|receptions",
+      "key": "market_proj_gap|00-0039849|12|receptions",
       "severity": "warning",
-      "player": "Sam LaPorta",
-      "gsis_id": "00-0039065",
-      "pos": "TE",
-      "team": "DET",
+      "player": "Marvin Harrison Jr.",
+      "gsis_id": "00-0039849",
+      "pos": "WR",
+      "team": "HST",
       "sheet": "primary",
       "week": 12,
-      "message": "Sam LaPorta (TE, DET) Rec: we project 4.3, the market implies 2.7 (odds pulled 2026-11-28 21:09-05:00)",
+      "message": "Marvin Harrison Jr. (WR, HST) Rec: we project 1.8, the market implies 3.4 (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
         "stat": "receptions",
         "stats": [
           "receptions"
         ],
-        "ours": 4.3,
-        "market_mean": 2.651112077,
-        "delta": -1.648887923,
-        "pct": -0.3834623077,
+        "ours": 1.8,
+        "market_mean": 3.385551624,
+        "delta": 1.585551624,
+        "pct": 0.8808620134,
         "flag": "RED"
       }
     },
     {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0033854|12",
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040583|12|rec_yds",
       "severity": "warning",
-      "player": "Dare Ogunbowale",
-      "gsis_id": "00-0033854",
+      "player": "Woody Marks",
+      "gsis_id": "00-0040583",
       "pos": "RB",
       "team": "HST",
       "sheet": "primary",
       "week": 12,
-      "message": "Dare Ogunbowale (RB, HST) sheet Status is PS but roster says FA",
+      "message": "Woody Marks (RB, HST) Rec Yds: we project 11.4, the market implies 38.2 (also Rec, Rush Yds) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
-        "roster_status": "FA",
-        "status_source": "nflverse",
-        "sheet_status": "PS",
-        "ppr": 0.0
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions",
+          "rush_yds"
+        ],
+        "ours": 11.4,
+        "market_mean": 38.2142323,
+        "delta": 26.8142323,
+        "pct": 2.35212564,
+        "flag": "RED"
       }
     },
     {
@@ -551,7 +646,7 @@
       "team": "IND",
       "sheet": "primary",
       "week": 12,
-      "message": "NYG@IND: the sheet has 5.5 / 41.5, the market 4.5 / 41.5 (FP-SPREAD) (odds pulled 2026-11-29 09:25:49-05:00)",
+      "message": "NYG@IND: the sheet has 5.5 / 41.5, the market 4.5 / 41.5 (FP-SPREAD) (odds pulled 2026-11-29 17:39:19-05:00)",
       "evidence": {
         "game": "NYG@IND",
         "fp_flag": "FP-SPREAD",
@@ -564,21 +659,74 @@
       }
     },
     {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0035710|12",
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036223|12|rush_rec_yds",
       "severity": "warning",
-      "player": "Daniel Jones",
-      "gsis_id": "00-0035710",
-      "pos": "QB",
+      "player": "Jonathan Taylor",
+      "gsis_id": "00-0036223",
+      "pos": "RB",
       "team": "IND",
       "sheet": "primary",
       "week": 12,
-      "message": "Daniel Jones (QB, IND) sheet Status is ACTIVE but roster says FA",
+      "message": "Jonathan Taylor (RB, IND) Rush+Rec Yds: we project 94.0, the market implies 213.5 (also Rec Yds, Rush Yds) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
-        "roster_status": "FA",
-        "status_source": "nflverse",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.0
+        "stat": "rush_rec_yds",
+        "stats": [
+          "rec_yds",
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 94.0,
+        "market_mean": 213.4941042,
+        "delta": 119.4941042,
+        "pct": 1.271213875,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0032104|12|rush_yds",
+      "severity": "warning",
+      "player": "Ameer Abdullah",
+      "gsis_id": "00-0032104",
+      "pos": "RB",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Ameer Abdullah (RB, JAX) Rush Yds: we project 20.1, the market implies 56.6 (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "rush_yds"
+        ],
+        "ours": 20.1,
+        "market_mean": 56.64467417,
+        "delta": 36.54467417,
+        "pct": 1.818142993,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0038935|12|anytime_td",
+      "severity": "warning",
+      "player": "Brenton Strange",
+      "gsis_id": "00-0038935",
+      "pos": "TE",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Brenton Strange (TE, JAX) Anytime TD rate: we project 0.42, the market implies 0.07 (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "anytime_td",
+        "stats": [
+          "anytime_td"
+        ],
+        "ours": 0.42,
+        "market_mean": 0.06967389739,
+        "delta": -0.3503261026,
+        "pct": -0.8341097681,
+        "flag": "RED"
       }
     },
     {
@@ -609,7 +757,7 @@
       "team": "LA",
       "sheet": "primary",
       "week": 12,
-      "message": "GB@LAR: the sheet has -2.5 / 43.5, the market -6.5 / 46.5 (FP-BOTH) (odds pulled 2026-11-29 09:25:49-05:00)",
+      "message": "GB@LAR: the sheet has -2.5 / 43.5, the market -6.5 / 46.5 (FP-BOTH) (odds pulled 2026-11-29 17:39:19-05:00)",
       "evidence": {
         "game": "GB@LAR",
         "fp_flag": "FP-BOTH",
@@ -660,6 +808,28 @@
       }
     },
     {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|LAC|12|NE@LAC",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "LAC",
+      "sheet": "primary",
+      "week": 12,
+      "message": "NE@LAC: the sheet has 3.0 / 36.5, the market 15.5 / 44.5 (FP-BOTH) (odds pulled 2026-11-29 17:39:19-05:00)",
+      "evidence": {
+        "game": "NE@LAC",
+        "fp_flag": "FP-BOTH",
+        "sheet_spread": 3.0,
+        "sheet_ou": 36.5,
+        "market_spread": 15.5,
+        "market_total": 44.5,
+        "spread_delta": 12.5,
+        "total_delta": 8.0
+      }
+    },
+    {
       "type": "elevated_not_projected",
       "key": "elevated_not_projected|00-0035100|12",
       "severity": "warning",
@@ -675,24 +845,6 @@
           "2026-11-26"
         ],
         "elevations_used": 0
-      }
-    },
-    {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0035676|12",
-      "severity": "warning",
-      "player": "A.J. Brown",
-      "gsis_id": "00-0035676",
-      "pos": "WR",
-      "team": "NE",
-      "sheet": "primary",
-      "week": 12,
-      "message": "A.J. Brown (WR, NE) sheet Status is ACTIVE but roster says IR",
-      "evidence": {
-        "roster_status": "IR",
-        "status_source": "official",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.0
       }
     },
     {
@@ -717,24 +869,72 @@
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0035250|12|rush_yds",
+      "key": "market_proj_gap|00-0036973|12|receptions",
       "severity": "warning",
-      "player": "Devin Singletary",
-      "gsis_id": "00-0035250",
+      "player": "Travis Etienne",
+      "gsis_id": "00-0036973",
       "pos": "RB",
+      "team": "NO",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Travis Etienne (RB, NO) Rec: we project 1.9, the market implies 5.7 (also Anytime TD rate) (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "receptions",
+        "stats": [
+          "anytime_td",
+          "receptions"
+        ],
+        "ours": 1.9,
+        "market_mean": 5.736545897,
+        "delta": 3.836545897,
+        "pct": 2.019234683,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041042|12|rec_yds",
+      "severity": "warning",
+      "player": "Malachi Fields",
+      "gsis_id": "00-0041042",
+      "pos": "WR",
       "team": "NYG",
       "sheet": "primary",
       "week": 12,
-      "message": "Devin Singletary (RB, NYG) Rush Yds: we project 1.9, the market implies 16.2 (odds pulled 2026-11-28 21:09-05:00)",
+      "message": "Malachi Fields (WR, NYG) Rec Yds: we project 40.4, the market implies 124.6 (also Rec) (odds pulled 2026-11-29 15:27-05:00)",
       "evidence": {
-        "stat": "rush_yds",
+        "stat": "rec_yds",
         "stats": [
-          "rush_yds"
+          "rec_yds",
+          "receptions"
         ],
-        "ours": 1.9,
-        "market_mean": 16.21875244,
-        "delta": 14.31875244,
-        "pct": 7.536185496,
+        "ours": 40.4,
+        "market_mean": 124.64585,
+        "delta": 84.24585004,
+        "pct": 2.085293318,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040736|12|rec_yds",
+      "severity": "warning",
+      "player": "Mason Taylor",
+      "gsis_id": "00-0040736",
+      "pos": "TE",
+      "team": "NYJ",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Mason Taylor (TE, NYJ) Rec Yds: we project 20.8, the market implies 42.5 (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 20.8,
+        "market_mean": 42.5281945,
+        "delta": 21.7281945,
+        "pct": 1.044624735,
         "flag": "RED"
       }
     },
@@ -759,39 +959,74 @@
       }
     },
     {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0039299|12",
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|SF|12|SEA@SF",
       "severity": "warning",
-      "player": "George Holani",
-      "gsis_id": "00-0039299",
-      "pos": "RB",
-      "team": "SEA",
-      "sheet": "primary",
-      "week": 12,
-      "message": "George Holani (RB, SEA) sheet Status is ACTIVE but roster says IR",
-      "evidence": {
-        "roster_status": "IR",
-        "status_source": "nflverse",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.0
-      }
-    },
-    {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0036741|12",
-      "severity": "warning",
-      "player": "Jack Stoll",
-      "gsis_id": "00-0036741",
-      "pos": "TE",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
       "team": "SF",
       "sheet": "primary",
       "week": 12,
-      "message": "Jack Stoll (TE, SF) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "message": "SEA@SF: the sheet has 1.5 / 41.0, the market 10.0 / 40.5 (FP-SPREAD) (odds pulled 2026-11-29 17:39:19-05:00)",
       "evidence": {
-        "roster_status": "ACT",
-        "status_source": "official",
-        "sheet_status": "PS",
-        "ppr": 0.0
+        "game": "SEA@SF",
+        "fp_flag": "FP-SPREAD",
+        "sheet_spread": 1.5,
+        "sheet_ou": 41.0,
+        "market_spread": 10.0,
+        "market_total": 40.5,
+        "spread_delta": 8.5,
+        "total_delta": -0.5
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040676|12|rush_yds",
+      "severity": "warning",
+      "player": "Cam Ward",
+      "gsis_id": "00-0040676",
+      "pos": "QB",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Cam Ward (QB, TEN) Rush Yds: we project 14.2, the market implies 45.8 (also INT, Pass Yds) (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "ints",
+          "pass_yds",
+          "rush_yds"
+        ],
+        "ours": 14.2,
+        "market_mean": 45.76586591,
+        "delta": 31.56586591,
+        "pct": 2.222948304,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041438|12|rec_yds",
+      "severity": "warning",
+      "player": "Carnell Tate",
+      "gsis_id": "00-0041438",
+      "pos": "WR",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Carnell Tate (WR, TEN) Rec Yds: we project 65.2, the market implies 163.9 (also Rec) (odds pulled 2026-11-29 15:27-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 65.2,
+        "market_mean": 163.9107746,
+        "delta": 98.71077459,
+        "pct": 1.513968935,
+        "flag": "RED"
       }
     },
     {
@@ -1195,6 +1430,24 @@
         "earliest_return_week": 5,
         "designated_return_date": "2026-10-06",
         "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040466|12",
+      "severity": "info",
+      "player": "Raheim Sanders",
+      "gsis_id": "00-0040466",
+      "pos": "RB",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Raheim Sanders (RB, CLV) on IR - designated to return 2026-11-24 - first eligible Week 10 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 10,
+        "designated_return_date": "2026-11-24",
+        "on_sheet": true
       }
     },
     {
@@ -1730,6 +1983,26 @@
       }
     },
     {
+      "type": "missing_active",
+      "key": "missing_active|00-0036741|12",
+      "severity": "info",
+      "player": "Jack Stoll",
+      "gsis_id": "00-0036741",
+      "pos": "TE",
+      "team": "LA",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Jack Stoll (TE, LA) is on the active roster but has no row on the sheet (OurLads TE #4; signed 2026-11-28)",
+      "evidence": {
+        "ourlads_depth": 4,
+        "ourlads_pos": "TE",
+        "ourlads_stale": false,
+        "nflverse_status": "DEV",
+        "depth_chart_position": "TE",
+        "status_abbr": "P07"
+      }
+    },
+    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|lt alaric|12|suspended",
       "severity": "info",
@@ -1909,6 +2182,24 @@
       }
     },
     {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0036922|12",
+      "severity": "info",
+      "player": "Patrick Johnson",
+      "gsis_id": "00-0036922",
+      "pos": "LB",
+      "team": "LV",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Patrick Johnson (LB, LV) on IR - designated to return 2026-11-26 - first eligible Week 12",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 12,
+        "designated_return_date": "2026-11-26",
+        "on_sheet": false
+      }
+    },
+    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0038930|12",
       "severity": "info",
@@ -1970,6 +2261,24 @@
       }
     },
     {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0034779|12",
+      "severity": "info",
+      "player": "Ronnie Harrison",
+      "gsis_id": "00-0034779",
+      "pos": "LB",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Ronnie Harrison (LB, MIA) on IR - designated to return 2026-11-24 - first eligible Week 7",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 7,
+        "designated_return_date": "2026-11-24",
+        "on_sheet": false
+      }
+    },
+    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|kevin o'connell|12|ps_signed",
       "severity": "info",
@@ -2009,6 +2318,24 @@
           "source": "news:SBN Patriots (Pats Pulpit)"
         },
         "days_pending": 46
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0036979|12",
+      "severity": "info",
+      "player": "Alijah Vera-Tucker",
+      "gsis_id": "00-0036979",
+      "pos": "OL",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Alijah Vera-Tucker (OL, NE) on IR - designated to return 2026-11-24 - first eligible Week 12",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 12,
+        "designated_return_date": "2026-11-24",
+        "on_sheet": false
       }
     },
     {
@@ -2187,6 +2514,24 @@
           "2026-11-21",
           "2026-11-23"
         ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039886|12",
+      "severity": "info",
+      "player": "T'Vondre Sweat",
+      "gsis_id": "00-0039886",
+      "pos": "DL",
+      "team": "NYJ",
+      "sheet": "primary",
+      "week": 12,
+      "message": "T'Vondre Sweat (DL, NYJ) on IR - designated to return 2026-11-25 - first eligible Week 12",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 12,
+        "designated_return_date": "2026-11-25",
+        "on_sheet": false
       }
     },
     {
@@ -2386,6 +2731,24 @@
           "2026-10-16",
           "2026-11-28"
         ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0035829|12",
+      "severity": "info",
+      "player": "Austen Pleasants",
+      "gsis_id": "00-0035829",
+      "pos": "OL",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Austen Pleasants (OL, SF) on IR - designated to return 2026-11-26",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": null,
+        "designated_return_date": "2026-11-26",
+        "on_sheet": false
       }
     },
     {
@@ -2625,14 +2988,14 @@
   "dismissed": [],
   "errors": [],
   "counts": {
+    "inactive_but_projected": 3,
     "status_conflict": 1,
-    "wrong_team": 1,
+    "sheet_line_stale": 8,
+    "market_proj_gap": 25,
+    "sheet_status_stale": 4,
+    "elevated_not_projected": 2,
     "missing_active": 4,
-    "sheet_line_stale": 5,
-    "market_proj_gap": 12,
-    "sheet_status_stale": 12,
-    "elevated_not_projected": 3,
-    "ir_return_window": 38,
+    "ir_return_window": 44,
     "elevation_limit": 36,
     "unconfirmed_report": 19
   }
