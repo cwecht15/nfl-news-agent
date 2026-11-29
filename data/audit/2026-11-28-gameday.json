@@ -4,14 +4,109 @@
   "season": 2026,
   "week": 12,
   "sheet": "primary",
-  "generated_at": "2026-11-28T05:03:31+00:00",
+  "generated_at": "2026-11-29T00:26:38+00:00",
   "inputs": {
-    "snapshot_date": "2026-11-27",
-    "nflverse_date": "2026-11-27",
-    "injury_week_updated": "2026-11-28T03:56:19+00:00",
-    "roster_state_updated": "2026-11-28T05:03:31+00:00"
+    "snapshot_date": "2026-11-28",
+    "nflverse_date": "2026-11-28",
+    "injury_week_updated": "2026-11-28T23:51:28+00:00",
+    "roster_state_updated": "2026-11-29T00:26:38+00:00"
   },
   "alerts": [
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0038794|12",
+      "severity": "error",
+      "player": "Jaleel McLaughlin",
+      "gsis_id": "00-0038794",
+      "pos": "RB",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Jaleel McLaughlin (RB, CLV) is projected Active (0.2 PPR) but roster status is FA (since 2026-11-28)",
+      "evidence": {
+        "roster_status": "FA",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.2,
+        "slot": 3,
+        "earliest_return_week": null
+      }
+    },
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0035891|12",
+      "severity": "error",
+      "player": "Cody White",
+      "gsis_id": "00-0035891",
+      "pos": "WR",
+      "team": "LV",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Cody White (WR, LV) is projected Active (0.7 PPR) but roster status is FA (since 2026-11-28)",
+      "evidence": {
+        "roster_status": "FA",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.7,
+        "slot": 4,
+        "earliest_return_week": null
+      }
+    },
+    {
+      "type": "wrong_team",
+      "key": "wrong_team|00-0036741|12|LA",
+      "severity": "error",
+      "player": "Jack Stoll",
+      "gsis_id": "00-0036741",
+      "pos": "TE",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Jack Stoll (TE) is on the SF sheet but the roster has him on LA",
+      "evidence": {
+        "sheet_team": "SF",
+        "roster_team": "LA",
+        "status_source": "official"
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0040259|12",
+      "severity": "warning",
+      "player": "Gage Larvadain",
+      "gsis_id": "00-0040259",
+      "pos": "WR",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Gage Larvadain (WR, BLT) is on the active roster but has no row on the sheet (OurLads WR #1; signed 2026-11-28)",
+      "evidence": {
+        "ourlads_depth": 1,
+        "ourlads_pos": "WR",
+        "ourlads_stale": false,
+        "nflverse_status": "DEV",
+        "depth_chart_position": "WR",
+        "status_abbr": "P06"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0032394|12",
+      "severity": "warning",
+      "player": "Nick Vannett",
+      "gsis_id": "00-0032394",
+      "pos": "TE",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Nick Vannett (TE, BLT) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "official",
+        "sheet_status": "PS",
+        "ppr": 0.4
+      }
+    },
     {
       "type": "sheet_line_stale",
       "key": "sheet_line_stale|BUF|12|KC@BUF",
@@ -22,7 +117,7 @@
       "team": "BUF",
       "sheet": "primary",
       "week": 12,
-      "message": "KC@BUF: the sheet has -3.0 / 45.5, the market -1.5 / 30.5 (FP-BOTH) (odds pulled 2026-11-28 00:03:21-05:00)",
+      "message": "KC@BUF: the sheet has -3.0 / 45.5, the market -1.5 / 30.5 (FP-BOTH) (odds pulled 2026-11-28 19:26:25-05:00)",
       "evidence": {
         "game": "KC@BUF",
         "fp_flag": "FP-BOTH",
@@ -44,7 +139,7 @@
       "team": "BUF",
       "sheet": "primary",
       "week": 12,
-      "message": "Josh Allen (QB, BUF) Rush Yds: we project 30.9, the market implies 43.6 (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Josh Allen (QB, BUF) Rush Yds: we project 30.9, the market implies 43.6 (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "rush_yds",
         "stats": [
@@ -67,7 +162,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 12,
-      "message": "Caleb Williams (QB, CHI) Pass TD: we project 2.10, the market implies 1.11 (also Completions, Pass Yds) (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Caleb Williams (QB, CHI) Pass TD: we project 2.10, the market implies 1.11 (also Completions, Pass Yds) (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "pass_tds",
         "stats": [
@@ -92,7 +187,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 12,
-      "message": "D'Andre Swift (RB, CHI) Rec Yds: we project 14.6, the market implies 69.6 (also Rec, Rush+Rec Yds) (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "D'Andre Swift (RB, CHI) Rec Yds: we project 14.6, the market implies 69.6 (also Rec, Rush+Rec Yds) (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -117,7 +212,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 12,
-      "message": "Kyle Monangai (RB, CHI) Rush Yds: we project 31.7, the market implies 13.5 (also Rush+Rec Yds) (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Kyle Monangai (RB, CHI) Rush Yds: we project 31.7, the market implies 13.5 (also Rush+Rec Yds) (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "rush_yds",
         "stats": [
@@ -141,7 +236,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 12,
-      "message": "Luther Burden III (WR, CHI) Anytime TD rate: we project 0.51, the market implies 0.08 (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Luther Burden III (WR, CHI) Anytime TD rate: we project 0.51, the market implies 0.08 (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -174,6 +269,46 @@
     },
     {
       "type": "sheet_line_stale",
+      "key": "sheet_line_stale|CLV|12|LV@CLE",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 12,
+      "message": "LV@CLE: the sheet has -4.5 / 39.0, the market -5.5 / 39.0 (FP-SPREAD) (odds pulled 2026-11-28 19:26:25-05:00)",
+      "evidence": {
+        "game": "LV@CLE",
+        "fp_flag": "FP-SPREAD",
+        "sheet_spread": -4.5,
+        "sheet_ou": 39.0,
+        "market_spread": -5.5,
+        "market_total": 39.0,
+        "spread_delta": -1.0,
+        "total_delta": 0.0
+      }
+    },
+    {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0041131|12",
+      "severity": "warning",
+      "player": "Carsen Ryan",
+      "gsis_id": "00-0041131",
+      "pos": "TE",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Carsen Ryan (TE, CLV) was elevated from the practice squad (2026-11-28) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-11-28"
+        ],
+        "elevations_used": 4
+      }
+    },
+    {
+      "type": "sheet_line_stale",
       "key": "sheet_line_stale|DAL|12|PHI@DAL",
       "severity": "warning",
       "player": "",
@@ -182,7 +317,7 @@
       "team": "DAL",
       "sheet": "primary",
       "week": 12,
-      "message": "PHI@DAL: the sheet has -8.5 / 48.0, the market -8.5 / 49.5 (FP-TOTAL) (odds pulled 2026-11-28 00:03:21-05:00)",
+      "message": "PHI@DAL: the sheet has -8.5 / 48.0, the market -8.5 / 49.5 (FP-TOTAL) (odds pulled 2026-11-28 19:26:25-05:00)",
       "evidence": {
         "game": "PHI@DAL",
         "fp_flag": "FP-TOTAL",
@@ -213,6 +348,24 @@
       }
     },
     {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039703|12",
+      "severity": "warning",
+      "player": "Cody Schrader",
+      "gsis_id": "00-0039703",
+      "pos": "RB",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Cody Schrader (RB, DEN) sheet Status is ACTIVE but roster says FA",
+      "evidence": {
+        "roster_status": "FA",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.6
+      }
+    },
+    {
       "type": "sheet_line_stale",
       "key": "sheet_line_stale|DET|12|CHI@DET",
       "severity": "warning",
@@ -222,7 +375,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "CHI@DET: the sheet has 1.5 / 55.5, the market -4.5 / 57.5 (FP-BOTH) (odds pulled 2026-11-28 00:03:21-05:00)",
+      "message": "CHI@DET: the sheet has 1.5 / 55.5, the market -4.5 / 57.5 (FP-BOTH) (odds pulled 2026-11-28 19:26:25-05:00)",
       "evidence": {
         "game": "CHI@DET",
         "fp_flag": "FP-BOTH",
@@ -244,7 +397,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Amon-Ra St. Brown (WR, DET) Anytime TD rate: we project 0.74, the market implies 0.05 (also Rec Yds) (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Amon-Ra St. Brown (WR, DET) Anytime TD rate: we project 0.74, the market implies 0.05 (also Rec Yds) (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -268,7 +421,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Isaac TeSlaa (WR, DET) Rec: we project 1.5, the market implies 0.2 (also Rec Yds) (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Isaac TeSlaa (WR, DET) Rec: we project 1.5, the market implies 0.2 (also Rec Yds) (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "receptions",
         "stats": [
@@ -292,7 +445,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Jahmyr Gibbs (RB, DET) Rush Yds: we project 99.3, the market implies 187.8 (also Rush+Rec Yds) (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Jahmyr Gibbs (RB, DET) Rush Yds: we project 99.3, the market implies 187.8 (also Rush+Rec Yds) (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "rush_yds",
         "stats": [
@@ -316,7 +469,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Jameson Williams (WR, DET) Anytime TD rate: we project 0.41, the market implies 0.04 (also Rec) (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Jameson Williams (WR, DET) Anytime TD rate: we project 0.41, the market implies 0.04 (also Rec) (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -340,7 +493,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Jared Goff (QB, DET) Pass TD: we project 2.10, the market implies 0.71 (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Jared Goff (QB, DET) Pass TD: we project 2.10, the market implies 0.71 (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "pass_tds",
         "stats": [
@@ -363,7 +516,7 @@
       "team": "DET",
       "sheet": "primary",
       "week": 12,
-      "message": "Sam LaPorta (TE, DET) Rec: we project 4.3, the market implies 2.7 (odds pulled 2026-11-27 19:47-05:00)",
+      "message": "Sam LaPorta (TE, DET) Rec: we project 4.3, the market implies 2.7 (odds pulled 2026-11-28 18:50-05:00)",
       "evidence": {
         "stat": "receptions",
         "stats": [
@@ -414,6 +567,42 @@
     },
     {
       "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0041277|12",
+      "severity": "warning",
+      "player": "Davon Booth",
+      "gsis_id": "00-0041277",
+      "pos": "RB",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Davon Booth (RB, IND) was elevated from the practice squad (2026-11-28) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-11-28"
+        ],
+        "elevations_used": 1
+      }
+    },
+    {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0036841|12",
+      "severity": "warning",
+      "player": "Austin Trammell",
+      "gsis_id": "00-0036841",
+      "pos": "WR",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Austin Trammell (WR, JAX) was elevated from the practice squad (2026-11-28) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-11-28"
+        ],
+        "elevations_used": 1
+      }
+    },
+    {
+      "type": "elevated_not_projected",
       "key": "elevated_not_projected|00-0037306|12",
       "severity": "warning",
       "player": "John FitzPatrick",
@@ -440,7 +629,7 @@
       "team": "LA",
       "sheet": "primary",
       "week": 12,
-      "message": "GB@LAR: the sheet has -2.5 / 43.5, the market -6.5 / 46.5 (FP-BOTH) (odds pulled 2026-11-28 00:03:21-05:00)",
+      "message": "GB@LAR: the sheet has -2.5 / 43.5, the market -6.5 / 46.5 (FP-BOTH) (odds pulled 2026-11-28 19:26:25-05:00)",
       "evidence": {
         "game": "GB@LAR",
         "fp_flag": "FP-BOTH",
@@ -465,9 +654,27 @@
       "message": "Brennan Presley (WR, LA) sheet Status is PS but roster says ACT - promoted to the active roster",
       "evidence": {
         "roster_status": "ACT",
-        "status_source": "nflverse",
+        "status_source": "official",
         "sheet_status": "PS",
         "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039074|12",
+      "severity": "warning",
+      "player": "Davis Allen",
+      "gsis_id": "00-0039074",
+      "pos": "TE",
+      "team": "LA",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Davis Allen (TE, LA) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 3.1
       }
     },
     {
@@ -509,6 +716,42 @@
       }
     },
     {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0040488|12",
+      "severity": "warning",
+      "player": "Carter Runyon",
+      "gsis_id": "00-0040488",
+      "pos": "TE",
+      "team": "LV",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Carter Runyon (TE, LV) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "official",
+        "sheet_status": "PS",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0035676|12",
+      "severity": "warning",
+      "player": "A.J. Brown",
+      "gsis_id": "00-0035676",
+      "pos": "WR",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 12,
+      "message": "A.J. Brown (WR, NE) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
       "type": "missing_active",
       "key": "missing_active|00-0039373|12",
       "severity": "warning",
@@ -526,29 +769,6 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "RB",
         "status_abbr": "A01"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0035250|12|rush_yds",
-      "severity": "warning",
-      "player": "Devin Singletary",
-      "gsis_id": "00-0035250",
-      "pos": "RB",
-      "team": "NYG",
-      "sheet": "primary",
-      "week": 12,
-      "message": "Devin Singletary (RB, NYG) Rush Yds: we project 4.5, the market implies 17.7 (odds pulled 2026-11-27 19:47-05:00)",
-      "evidence": {
-        "stat": "rush_yds",
-        "stats": [
-          "rush_yds"
-        ],
-        "ours": 4.5,
-        "market_mean": 17.65018872,
-        "delta": 13.15018872,
-        "pct": 2.922264161,
-        "flag": "RED"
       }
     },
     {
@@ -590,6 +810,42 @@
       }
     },
     {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0037745|12",
+      "severity": "warning",
+      "player": "Velus Jones Jr.",
+      "gsis_id": "00-0037745",
+      "pos": "RB",
+      "team": "SEA",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Velus Jones Jr. (RB, SEA) was elevated from the practice squad (2026-11-28) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-11-28"
+        ],
+        "elevations_used": 4
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0036741|12",
+      "severity": "warning",
+      "player": "Jack Stoll",
+      "gsis_id": "00-0036741",
+      "pos": "TE",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Jack Stoll (TE, SF) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "official",
+        "sheet_status": "PS",
+        "ppr": 0.0
+      }
+    },
+    {
       "type": "ir_return_window",
       "key": "ir_return_window|00-0038640|12",
       "severity": "info",
@@ -617,13 +873,14 @@
       "team": "ARZ",
       "sheet": "primary",
       "week": 12,
-      "message": "Zay Jones (WR, ARZ) has used 3/3 elevations - must be signed to the 53 to play again",
+      "message": "Zay Jones (WR, ARZ) has used 4/3 elevations - must be signed to the 53 to play again",
       "evidence": {
-        "elevations_used": 3,
+        "elevations_used": 4,
         "elevation_dates": [
           "2026-11-14",
           "2026-11-21",
-          "2026-11-23"
+          "2026-11-23",
+          "2026-11-28"
         ]
       }
     },
@@ -662,6 +919,26 @@
           "2026-10-24",
           "2026-10-31",
           "2026-11-05"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0039938|12",
+      "severity": "info",
+      "player": "David Olajiga",
+      "gsis_id": "00-0039938",
+      "pos": "DL",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 12,
+      "message": "David Olajiga (DL, BLT) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-28"
         ]
       }
     },
@@ -723,27 +1000,6 @@
           "source": "news:The Athletic NFL"
         },
         "days_pending": 27
-      }
-    },
-    {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0032394|12",
-      "severity": "info",
-      "player": "Nick Vannett",
-      "gsis_id": "00-0032394",
-      "pos": "TE",
-      "team": "BLT",
-      "sheet": "primary",
-      "week": 12,
-      "message": "Nick Vannett (TE, BLT) has used 3/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 3,
-        "elevation_dates": [
-          "2026-10-07",
-          "2026-11-16",
-          "2026-11-21",
-          "2026-11-23"
-        ]
       }
     },
     {
@@ -981,13 +1237,14 @@
       "team": "CLV",
       "sheet": "primary",
       "week": 12,
-      "message": "Carsen Ryan (TE, CLV) has used 3/3 elevations - must be signed to the 53 to play again",
+      "message": "Carsen Ryan (TE, CLV) has used 4/3 elevations - must be signed to the 53 to play again",
       "evidence": {
-        "elevations_used": 3,
+        "elevations_used": 4,
         "elevation_dates": [
           "2026-10-31",
           "2026-11-04",
-          "2026-11-06"
+          "2026-11-06",
+          "2026-11-28"
         ]
       }
     },
@@ -1043,6 +1300,26 @@
         "earliest_return_week": 12,
         "designated_return_date": null,
         "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0037340|12",
+      "severity": "info",
+      "player": "Zaire Mitchell-Paden",
+      "gsis_id": "00-0037340",
+      "pos": "TE",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Zaire Mitchell-Paden (TE, CLV) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-11-14",
+          "2026-11-16",
+          "2026-11-28"
+        ]
       }
     },
     {
@@ -1657,27 +1934,6 @@
       }
     },
     {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0040488|12",
-      "severity": "info",
-      "player": "Carter Runyon",
-      "gsis_id": "00-0040488",
-      "pos": "TE",
-      "team": "LV",
-      "sheet": "primary",
-      "week": 12,
-      "message": "Carter Runyon (TE, LV) has used 4/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 4,
-        "elevation_dates": [
-          "2026-11-14",
-          "2026-11-16",
-          "2026-11-21",
-          "2026-11-23"
-        ]
-      }
-    },
-    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|carter runyon's|12|ir_designated_return",
       "severity": "info",
@@ -1696,28 +1952,6 @@
           "source": "news:Pro Football Talk"
         },
         "days_pending": 45
-      }
-    },
-    {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0035857|12",
-      "severity": "info",
-      "player": "Chris Williams",
-      "gsis_id": "00-0035857",
-      "pos": "DL",
-      "team": "LV",
-      "sheet": "primary",
-      "week": 12,
-      "message": "Chris Williams (DL, LV) has used 5/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 5,
-        "elevation_dates": [
-          "2026-10-10",
-          "2026-10-17",
-          "2026-10-19",
-          "2026-11-21",
-          "2026-11-23"
-        ]
       }
     },
     {
@@ -1796,6 +2030,26 @@
           "2026-10-10",
           "2026-11-07",
           "2026-11-09"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0034161|12",
+      "severity": "info",
+      "player": "Daniel Carlson",
+      "gsis_id": "00-0034161",
+      "pos": "K",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Daniel Carlson (K, MIA) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-28"
         ]
       }
     },
@@ -2282,13 +2536,14 @@
       "team": "SEA",
       "sheet": "primary",
       "week": 12,
-      "message": "Velus Jones Jr. (RB, SEA) has used 3/3 elevations - must be signed to the 53 to play again",
+      "message": "Velus Jones Jr. (RB, SEA) has used 4/3 elevations - must be signed to the 53 to play again",
       "evidence": {
-        "elevations_used": 3,
+        "elevations_used": 4,
         "elevation_dates": [
           "2026-09-09",
           "2026-09-26",
-          "2026-10-16"
+          "2026-10-16",
+          "2026-11-28"
         ]
       }
     },
@@ -2467,6 +2722,26 @@
       }
     },
     {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0038620|12",
+      "severity": "info",
+      "player": "Erick Hallett",
+      "gsis_id": "00-0038620",
+      "pos": "DB",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 12,
+      "message": "Erick Hallett (DB, TEN) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-09-12",
+          "2026-09-19",
+          "2026-11-28"
+        ]
+      }
+    },
+    {
       "type": "ir_return_window",
       "key": "ir_return_window|00-0040881|12",
       "severity": "info",
@@ -2527,13 +2802,15 @@
   "dismissed": [],
   "errors": [],
   "counts": {
-    "sheet_line_stale": 4,
-    "market_proj_gap": 12,
-    "sheet_status_stale": 6,
-    "elevated_not_projected": 2,
-    "missing_active": 3,
+    "status_conflict": 2,
+    "wrong_team": 1,
+    "missing_active": 4,
+    "sheet_status_stale": 12,
+    "sheet_line_stale": 5,
+    "market_proj_gap": 11,
+    "elevated_not_projected": 6,
     "ir_return_window": 45,
-    "elevation_limit": 35,
+    "elevation_limit": 36,
     "unconfirmed_report": 19
   }
 }
