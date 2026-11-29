@@ -17,3 +17,24 @@
 2026-11-28 05:01:40,811 [INFO] afternoon: Projection audit: 126 open alerts (info=99, warning=27), 0 dismissed
 2026-11-28 05:01:40,820 [WARNING] afternoon: No report for 2026-11-28 and this run is an updater, not a producer — not writing a skeleton. What it collected is saved under data/ (roster, injuries, inactives, audit) and the pages that read those files directly will show it. Run scripts/run_daily.py --date 2026-11-28 to produce the morning report.
 2026-11-28 05:01:40,820 [INFO] afternoon: Injury report refresh complete.
+2026-11-29 02:07:04,283 [INFO] afternoon: ============================================================
+2026-11-29 02:07:04,283 [INFO] afternoon: NFL News Agent - injury report refresh: 2026-11-28 (week 12, Sat)
+2026-11-29 02:07:04,283 [INFO] afternoon: ============================================================
+2026-11-29 02:07:04,349 [INFO] afternoon: Game lines via API skipped: last pulled 2026-11-29T01:56+00:00 (< 60 min ago)
+2026-11-29 02:07:04,349 [INFO] afternoon: Step 2c: Reading market lines...
+2026-11-29 02:07:10,893 [INFO] afternoon: Market lines: week 12, 16 games, 1371 player-stats, 0 changes (none); odds pulled 2026-11-28T20:53-05:00; game lines via API 2026-11-28T20:56:22-05:00
+2026-11-29 02:07:10,893 [INFO] afternoon: Step 5c: Collecting injury reports...
+2026-11-29 02:07:14,144 [INFO] collectors.injury_report_collector: Team-site injury reports: 32 with a table, 0 not posted, 0 mismatched, 0 failed; 692 rows
+2026-11-29 02:07:14,609 [INFO] collectors.injury_report_collector: RotoWire practice report: 353 rows
+2026-11-29 02:07:14,855 [INFO] collectors.injury_report_collector: NFL.com injuries: week 12, 353 rows (practice status dated 2026-11-28)
+2026-11-29 02:07:14,857 [INFO] collectors.injury_report_collector: rotowire: dropped rows for FA — no game this week
+2026-11-29 02:07:14,862 [INFO] collectors.injury_report_collector: Injury report: 3 source conflicts
+2026-11-29 02:07:14,873 [INFO] collectors.injury_report_collector: Injury week file updated: /home/runner/work/nfl-news-agent/nfl-news-agent/data/injuries/2026/wk12.json (32 teams)
+2026-11-29 02:07:14,874 [INFO] collectors.injury_report_collector: Injury report week 12: 362 players, 1 changes
+2026-11-29 02:07:14,881 [INFO] afternoon: Injury report: week 12, 362 rows (nflcom=353, rotowire=352, team_site=346), 1 changes, 3 conflicts, team sites with a table: 32
+2026-11-29 02:07:14,881 [INFO] afternoon: Step 5d: Auditing weekly projections...
+2026-11-29 02:07:15,163 [INFO] afternoon: Projection audit: 141 open alerts (error=3, info=100, warning=38), 0 dismissed
+2026-11-29 02:07:15,192 [INFO] reports.report_builder: Saved JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-11-28.json
+2026-11-29 02:07:15,194 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-11-28.html
+2026-11-29 02:07:15,194 [INFO] afternoon: Report 2026-11-28 updated in place (pm_updated_at=2026-11-29T02:07:15+00:00)
+2026-11-29 02:07:15,194 [INFO] afternoon: Injury report refresh complete.
