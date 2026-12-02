@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 13,
   "sheet": "primary",
-  "generated_at": "2026-12-02T23:03:47+00:00",
+  "generated_at": "2026-12-02T23:48:45+00:00",
   "inputs": {
     "snapshot_date": "2026-12-02",
     "nflverse_date": "2026-12-02",
-    "injury_week_updated": "2026-12-02T17:03:33+00:00",
-    "roster_state_updated": "2026-12-02T23:03:47+00:00"
+    "injury_week_updated": "2026-12-02T23:05:44+00:00",
+    "roster_state_updated": "2026-12-02T23:48:45+00:00"
   },
   "alerts": [
     {
@@ -50,6 +50,28 @@
         "ppr": 4.1,
         "slot": 2,
         "earliest_return_week": 8
+      }
+    },
+    {
+      "type": "out_but_projected",
+      "key": "out_but_projected|00-0040646|13|OUT",
+      "severity": "error",
+      "player": "Jalen Royals",
+      "gsis_id": "00-0040646",
+      "pos": "WR",
+      "team": "KC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jalen Royals (WR, KC) is OUT (Ankle) but projected for 0.8 PPR",
+      "evidence": {
+        "game_status": "OUT",
+        "injury": "Ankle",
+        "practice": {
+          "2026-11-30": "DNP",
+          "2026-12-01": "DNP",
+          "2026-12-02": "DNP"
+        },
+        "ppr": 0.8
       }
     },
     {
@@ -1450,26 +1472,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0040646|13",
-      "severity": "info",
-      "player": "Jalen Royals",
-      "gsis_id": "00-0040646",
-      "pos": "WR",
-      "team": "KC",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Jalen Royals (WR, KC) did not practice on the latest report (Ankle); projected 0.8 PPR",
-      "evidence": {
-        "practice": {
-          "2026-11-30": "DNP",
-          "2026-12-01": "DNP"
-        },
-        "injury": "Ankle",
-        "ppr": 0.8
-      }
-    },
-    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0040547|13",
       "severity": "info",
@@ -2431,6 +2433,7 @@
   "errors": [],
   "counts": {
     "status_conflict": 3,
+    "out_but_projected": 1,
     "missing_active": 6,
     "sheet_status_stale": 10,
     "elevated_not_projected": 1,
@@ -2438,7 +2441,6 @@
     "ir_return_window": 36,
     "elevation_limit": 40,
     "unconfirmed_report": 19,
-    "dnp_but_projected": 1,
     "market_only_player": 1
   }
 }
