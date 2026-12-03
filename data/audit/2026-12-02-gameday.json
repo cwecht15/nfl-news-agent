@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 13,
   "sheet": "primary",
-  "generated_at": "2026-12-03T01:20:33+00:00",
+  "generated_at": "2026-12-03T02:03:38+00:00",
   "inputs": {
     "snapshot_date": "2026-12-02",
     "nflverse_date": "2026-12-02",
     "injury_week_updated": "2026-12-02T23:05:44+00:00",
-    "roster_state_updated": "2026-12-03T01:20:33+00:00"
+    "roster_state_updated": "2026-12-03T02:03:37+00:00"
   },
   "alerts": [
     {
@@ -263,28 +263,6 @@
       }
     },
     {
-      "type": "sheet_line_stale",
-      "key": "sheet_line_stale|LA|13|KC@LAR",
-      "severity": "warning",
-      "player": "",
-      "gsis_id": null,
-      "pos": "",
-      "team": "LA",
-      "sheet": "primary",
-      "week": 13,
-      "message": "KC@LAR: the sheet has 2.5 / 42.8, the market 1.5 / 43.0 (FP-SPREAD) (odds pulled 2026-12-02 20:20:26-05:00)",
-      "evidence": {
-        "game": "KC@LAR",
-        "fp_flag": "FP-SPREAD",
-        "sheet_spread": 2.5,
-        "sheet_ou": 42.8,
-        "market_spread": 1.5,
-        "market_total": 43.0,
-        "spread_delta": -1.0,
-        "total_delta": 0.2
-      }
-    },
-    {
       "type": "sheet_status_stale",
       "key": "sheet_status_stale|00-0039074|13",
       "severity": "warning",
@@ -370,16 +348,16 @@
       "team": "MIA",
       "sheet": "primary",
       "week": 13,
-      "message": "Caleb Douglas (WR, MIA) Rec Yds: we project 65.2, the market implies 42.2 (odds pulled 2026-12-02 15:07-05:00)",
+      "message": "Caleb Douglas (WR, MIA) Rec Yds: we project 65.2, the market implies 43.2 (odds pulled 2026-12-02 20:26-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
           "rec_yds"
         ],
         "ours": 65.2,
-        "market_mean": 42.17076471,
-        "delta": -23.02923529,
-        "pct": -0.3532091302,
+        "market_mean": 43.18906772,
+        "delta": -22.01093228,
+        "pct": -0.3375909859,
         "flag": "RED"
       }
     },
@@ -393,16 +371,16 @@
       "team": "MIA",
       "sheet": "primary",
       "week": 13,
-      "message": "Kyle McCord (QB, MIA) Pass Yds: we project 196.1, the market implies 145.5 (odds pulled 2026-12-02 15:07-05:00)",
+      "message": "Kyle McCord (QB, MIA) Pass Yds: we project 196.1, the market implies 144.5 (odds pulled 2026-12-02 20:26-05:00)",
       "evidence": {
         "stat": "pass_yds",
         "stats": [
           "pass_yds"
         ],
         "ours": 196.1,
-        "market_mean": 145.5335084,
-        "delta": -50.56649158,
-        "pct": -0.2578607424,
+        "market_mean": 144.5387024,
+        "delta": -51.56129763,
+        "pct": -0.2629336952,
         "flag": "RED"
       }
     },
@@ -452,7 +430,7 @@
       "team": "MIN",
       "sheet": "primary",
       "week": 13,
-      "message": "Myles Price (WR, MIN) Rec Yds: we project 36.8, the market implies 22.0 (odds pulled 2026-12-02 15:07-05:00)",
+      "message": "Myles Price (WR, MIN) Rec Yds: we project 36.8, the market implies 22.0 (odds pulled 2026-12-02 20:26-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -462,29 +440,6 @@
         "market_mean": 22.0020352,
         "delta": -14.7979648,
         "pct": -0.4021186086,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0040867|13|rec_yds",
-      "severity": "warning",
-      "player": "Makai Lemon",
-      "gsis_id": "00-0040867",
-      "pos": "WR",
-      "team": "PHI",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Makai Lemon (WR, PHI) Rec Yds: we project 29.6, the market implies 45.6 (odds pulled 2026-12-02 15:07-05:00)",
-      "evidence": {
-        "stat": "rec_yds",
-        "stats": [
-          "rec_yds"
-        ],
-        "ours": 29.6,
-        "market_mean": 45.62465611,
-        "delta": 16.02465611,
-        "pct": 0.5413735172,
         "flag": "RED"
       }
     },
@@ -510,6 +465,30 @@
     },
     {
       "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0034771|13|pass_yds",
+      "severity": "warning",
+      "player": "Mason Rudolph",
+      "gsis_id": "00-0034771",
+      "pos": "QB",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Mason Rudolph (QB, PIT) Pass Yds: we project 210.5, the market implies 163.2 (also Completions) (odds pulled 2026-12-02 20:26-05:00)",
+      "evidence": {
+        "stat": "pass_yds",
+        "stats": [
+          "completions",
+          "pass_yds"
+        ],
+        "ours": 210.5,
+        "market_mean": 163.1841549,
+        "delta": -47.31584507,
+        "pct": -0.2247783614,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
       "key": "market_proj_gap|00-0036252|13|rec_yds",
       "severity": "warning",
       "player": "Michael Pittman",
@@ -518,16 +497,16 @@
       "team": "PIT",
       "sheet": "primary",
       "week": 13,
-      "message": "Michael Pittman (WR, PIT) Rec Yds: we project 34.7, the market implies 21.7 (odds pulled 2026-12-02 15:07-05:00)",
+      "message": "Michael Pittman (WR, PIT) Rec Yds: we project 34.7, the market implies 21.2 (odds pulled 2026-12-02 20:26-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
           "rec_yds"
         ],
         "ours": 34.7,
-        "market_mean": 21.6749657,
-        "delta": -13.0250343,
-        "pct": -0.3753612191,
+        "market_mean": 21.16660669,
+        "delta": -13.53339331,
+        "pct": -0.3900113346,
         "flag": "RED"
       }
     },
@@ -1117,6 +1096,24 @@
         "earliest_return_week": 13,
         "designated_return_date": null,
         "on_sheet": false
+      }
+    },
+    {
+      "type": "market_only_player",
+      "key": "market_only_player|00-0040730|13|rush_yds",
+      "severity": "info",
+      "player": "RJ Harvey",
+      "gsis_id": "00-0040730",
+      "pos": "RB",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "RJ Harvey (RB, DEN) is quoted by the market (Rush Yds 20.4) but has no row on the sheet (odds pulled 2026-12-02 20:26-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "market_mean": 20.44877324,
+        "flag": "MKT-ONLY",
+        "n_books": 2
       }
     },
     {
@@ -1969,7 +1966,7 @@
       "team": "NYG",
       "sheet": "primary",
       "week": 13,
-      "message": "Tyrone Tracy Jr. (RB, NYG) is quoted by the market (Anytime TD rate 0.25) but has no row on the sheet (odds pulled 2026-12-02 15:07-05:00)",
+      "message": "Tyrone Tracy Jr. (RB, NYG) is quoted by the market (Anytime TD rate 0.25) but has no row on the sheet (odds pulled 2026-12-02 20:26-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "market_mean": 0.2523738799,
@@ -2479,11 +2476,10 @@
     "missing_active": 7,
     "sheet_status_stale": 10,
     "elevated_not_projected": 1,
-    "sheet_line_stale": 1,
     "market_proj_gap": 5,
     "ir_return_window": 36,
     "elevation_limit": 40,
     "unconfirmed_report": 19,
-    "market_only_player": 1
+    "market_only_player": 2
   }
 }
