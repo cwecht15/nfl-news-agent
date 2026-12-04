@@ -1,0 +1,2867 @@
+{
+  "date": "2026-12-04",
+  "run": "injuries",
+  "season": 2026,
+  "week": 13,
+  "sheet": "primary",
+  "generated_at": "2026-12-04T10:40:58+00:00",
+  "inputs": {
+    "snapshot_date": "2026-12-03",
+    "nflverse_date": "2026-12-03",
+    "injury_week_updated": "2026-12-04T10:40:58+00:00",
+    "roster_state_updated": "2026-12-03T22:22:08+00:00"
+  },
+  "alerts": [
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0036331|13",
+      "severity": "error",
+      "player": "Devin Duvernay",
+      "gsis_id": "00-0036331",
+      "pos": "WR",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Devin Duvernay (WR, ARZ) is projected Active (1.3 PPR) but roster status is FA (since 2026-12-03)",
+      "evidence": {
+        "roster_status": "FA",
+        "status_source": "nflverse",
+        "sheet_status": "ACTIVE",
+        "ppr": 1.3,
+        "slot": 5,
+        "earliest_return_week": null
+      }
+    },
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0041170|13",
+      "severity": "error",
+      "player": "Hayden Large",
+      "gsis_id": "00-0041170",
+      "pos": "TE",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Hayden Large (TE, CHI) is marked IR on the sheet but still projected (0.4 PPR); roster status is IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "IR",
+        "ppr": 0.4,
+        "slot": 4,
+        "earliest_return_week": 5
+      }
+    },
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0040730|13",
+      "severity": "error",
+      "player": "RJ Harvey",
+      "gsis_id": "00-0040730",
+      "pos": "RB",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "RJ Harvey (RB, DEN) is marked IR on the sheet but still projected (8.9 PPR); roster status is IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "IR",
+        "ppr": 8.9,
+        "slot": 2,
+        "earliest_return_week": 13
+      }
+    },
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0040586|13",
+      "severity": "error",
+      "player": "Jaydon Blue",
+      "gsis_id": "00-0040586",
+      "pos": "RB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jaydon Blue (RB, PHI) is projected Active (0.2 PPR) but roster status is FA (since 2026-12-03)",
+      "evidence": {
+        "roster_status": "FA",
+        "status_source": "nflverse",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.2,
+        "slot": 3,
+        "earliest_return_week": null
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0040534|13",
+      "severity": "warning",
+      "player": "Ke'Shawn Williams",
+      "gsis_id": "00-0040534",
+      "pos": "WR",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Ke'Shawn Williams (WR, ARZ) is on the active roster but has no row on the sheet (OurLads KR #3; promoted from the practice squad 2026-12-02)",
+      "evidence": {
+        "ourlads_depth": 3,
+        "ourlads_pos": "KR",
+        "ourlads_stale": false,
+        "nflverse_status": "ACT",
+        "depth_chart_position": "WR",
+        "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0036510|13",
+      "severity": "warning",
+      "player": "Kenny Yeboah",
+      "gsis_id": "00-0036510",
+      "pos": "TE",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kenny Yeboah (TE, ARZ) sheet Status is IR but roster says FA",
+      "evidence": {
+        "roster_status": "FA",
+        "status_source": "nflverse",
+        "sheet_status": "IR",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039344|13",
+      "severity": "warning",
+      "player": "Jonathon Brooks",
+      "gsis_id": "00-0039344",
+      "pos": "RB",
+      "team": "CAR",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jonathon Brooks (RB, CAR) sheet Status is IR but roster says ACT - activated",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "nflverse",
+        "sheet_status": "IR",
+        "ppr": 3.6
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039342|13",
+      "severity": "warning",
+      "player": "Xavier Legette",
+      "gsis_id": "00-0039342",
+      "pos": "WR",
+      "team": "CAR",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Xavier Legette (WR, CAR) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "ourlads",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0033537|13",
+      "severity": "warning",
+      "player": "Deshaun Watson",
+      "gsis_id": "00-0033537",
+      "pos": "QB",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Deshaun Watson (QB, CLV) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0041342|13",
+      "severity": "warning",
+      "player": "Dillon Bell",
+      "gsis_id": "00-0041342",
+      "pos": "WR",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Dillon Bell (WR, CLV) is on the active roster but has no row on the sheet (OurLads LWR #3; promoted from the practice squad 2026-12-02)",
+      "evidence": {
+        "ourlads_depth": 3,
+        "ourlads_pos": "LWR",
+        "ourlads_stale": false,
+        "nflverse_status": "ACT",
+        "depth_chart_position": "WR",
+        "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0041277|13",
+      "severity": "warning",
+      "player": "Davon Booth",
+      "gsis_id": "00-0041277",
+      "pos": "RB",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Davon Booth (RB, IND) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "nflverse",
+        "sheet_status": "PS",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0040646|13",
+      "severity": "warning",
+      "player": "Jalen Royals",
+      "gsis_id": "00-0040646",
+      "pos": "WR",
+      "team": "KC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jalen Royals (WR, KC) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "ourlads",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0037306|13",
+      "severity": "warning",
+      "player": "John FitzPatrick",
+      "gsis_id": "00-0037306",
+      "pos": "TE",
+      "team": "KC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "John FitzPatrick (TE, KC) was elevated from the practice squad (2026-12-02) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-12-02"
+        ],
+        "elevations_used": 1
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039074|13",
+      "severity": "warning",
+      "player": "Davis Allen",
+      "gsis_id": "00-0039074",
+      "pos": "TE",
+      "team": "LA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Davis Allen (TE, LA) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0036741|13",
+      "severity": "warning",
+      "player": "Jack Stoll",
+      "gsis_id": "00-0036741",
+      "pos": "TE",
+      "team": "LA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jack Stoll (TE, LA) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "nflverse",
+        "sheet_status": "PS",
+        "ppr": 0.3
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0039750|13",
+      "severity": "warning",
+      "player": "Joshua Karty",
+      "gsis_id": "00-0039750",
+      "pos": "K",
+      "team": "LA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Joshua Karty (K, LA) is on the active roster but has no row on the sheet (OurLads KO #1; promoted from the practice squad 2026-11-06)",
+      "evidence": {
+        "ourlads_depth": 1,
+        "ourlads_pos": "KO",
+        "ourlads_stale": false,
+        "nflverse_status": "ACT",
+        "depth_chart_position": "K",
+        "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0038794|13",
+      "severity": "warning",
+      "player": "Jaleel McLaughlin",
+      "gsis_id": "00-0038794",
+      "pos": "RB",
+      "team": "LAC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jaleel McLaughlin (RB, LAC) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "nflverse",
+        "sheet_status": "PS",
+        "ppr": 0.6
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0039391|13",
+      "severity": "warning",
+      "player": "Kimani Vidal",
+      "gsis_id": "00-0039391",
+      "pos": "RB",
+      "team": "LAC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kimani Vidal (RB, LAC) is on the active roster but has no row on the sheet (OurLads KR #3)",
+      "evidence": {
+        "ourlads_depth": 3,
+        "ourlads_pos": "KR",
+        "ourlads_stale": false,
+        "nflverse_status": "ACT",
+        "depth_chart_position": "RB",
+        "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041523|13|rec_yds",
+      "severity": "warning",
+      "player": "Caleb Douglas",
+      "gsis_id": "00-0041523",
+      "pos": "WR",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Caleb Douglas (WR, MIA) Rec Yds: we project 65.4, the market implies 43.6 (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 65.4,
+        "market_mean": 43.62796971,
+        "delta": -21.77203029,
+        "pct": -0.332905662,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040014|13|pass_yds",
+      "severity": "warning",
+      "player": "Kyle McCord",
+      "gsis_id": "00-0040014",
+      "pos": "QB",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kyle McCord (QB, MIA) Pass Yds: we project 197.0, the market implies 145.3 (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "pass_yds",
+        "stats": [
+          "pass_yds"
+        ],
+        "ours": 197.0,
+        "market_mean": 145.3449831,
+        "delta": -51.65501693,
+        "pct": -0.2622082078,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039880|13",
+      "severity": "warning",
+      "player": "Malik Washington",
+      "gsis_id": "00-0039880",
+      "pos": "WR",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Malik Washington (WR, MIA) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0035891|13",
+      "severity": "warning",
+      "player": "Cody White",
+      "gsis_id": "00-0035891",
+      "pos": "WR",
+      "team": "MIN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cody White (WR, MIN) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "nflverse",
+        "sheet_status": "PS",
+        "ppr": 0.1
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040506|13|rec_yds",
+      "severity": "warning",
+      "player": "Myles Price",
+      "gsis_id": "00-0040506",
+      "pos": "WR",
+      "team": "MIN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Myles Price (WR, MIN) Rec Yds: we project 36.9, the market implies 22.7 (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 36.9,
+        "market_mean": 22.68702839,
+        "delta": -14.21297161,
+        "pct": -0.3851753823,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0036567|13",
+      "severity": "warning",
+      "player": "Elijah Mitchell",
+      "gsis_id": "00-0036567",
+      "pos": "RB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Elijah Mitchell (RB, PHI) sheet Status is PS but roster says FA",
+      "evidence": {
+        "roster_status": "FA",
+        "status_source": "nflverse",
+        "sheet_status": "PS",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040867|13|rec_yds",
+      "severity": "warning",
+      "player": "Makai Lemon",
+      "gsis_id": "00-0040867",
+      "pos": "WR",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Makai Lemon (WR, PHI) Rec Yds: we project 29.5, the market implies 46.8 (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 29.5,
+        "market_mean": 46.75688315,
+        "delta": 17.25688315,
+        "pct": 0.58497909,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0035662|13",
+      "severity": "warning",
+      "player": "Marquise Brown",
+      "gsis_id": "00-0035662",
+      "pos": "WR",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Marquise Brown (WR, PHI) is on the active roster but has no row on the sheet (released 2026-11-16)",
+      "evidence": {
+        "ourlads_depth": null,
+        "ourlads_pos": "",
+        "ourlads_stale": false,
+        "nflverse_status": "ACT",
+        "depth_chart_position": "WR",
+        "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0034771|13|pass_yds",
+      "severity": "warning",
+      "player": "Mason Rudolph",
+      "gsis_id": "00-0034771",
+      "pos": "QB",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Mason Rudolph (QB, PIT) Pass Yds: we project 210.0, the market implies 160.5 (also Completions) (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "pass_yds",
+        "stats": [
+          "completions",
+          "pass_yds"
+        ],
+        "ours": 210.0,
+        "market_mean": 160.4921362,
+        "delta": -49.50786378,
+        "pct": -0.2357517323,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036252|13|rec_yds",
+      "severity": "warning",
+      "player": "Michael Pittman",
+      "gsis_id": "00-0036252",
+      "pos": "WR",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Michael Pittman (WR, PIT) Rec Yds: we project 34.7, the market implies 19.9 (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 34.7,
+        "market_mean": 19.88679026,
+        "delta": -14.81320974,
+        "pct": -0.4268936524,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0035704|13",
+      "severity": "warning",
+      "player": "Drew Lock",
+      "gsis_id": "00-0035704",
+      "pos": "QB",
+      "team": "SEA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Drew Lock (QB, SEA) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "ourlads",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0036919|13",
+      "severity": "warning",
+      "player": "Kenny Gainwell",
+      "gsis_id": "00-0036919",
+      "pos": "RB",
+      "team": "TB",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kenny Gainwell (RB, TB) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "ourlads",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0037742|13|rec_yds",
+      "severity": "warning",
+      "player": "Treylon Burks",
+      "gsis_id": "00-0037742",
+      "pos": "WR",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Treylon Burks (WR, WAS) Rec Yds: we project 40.3, the market implies 27.1 (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 40.3,
+        "market_mean": 27.05686868,
+        "delta": -13.24313132,
+        "pct": -0.3286136803,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0041027|13",
+      "severity": "info",
+      "player": "Jeremiyah Love",
+      "gsis_id": "00-0041027",
+      "pos": "RB",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jeremiyah Love (RB, ARZ) on IR - designated to return 2026-12-03 - first eligible Week 13 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": true
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0033307|13",
+      "severity": "info",
+      "player": "Kendrick Bourne",
+      "gsis_id": "00-0033307",
+      "pos": "WR",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kendrick Bourne (WR, ARZ) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0033891|13",
+      "severity": "info",
+      "player": "Zay Jones",
+      "gsis_id": "00-0033891",
+      "pos": "WR",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Zay Jones (WR, ARZ) has used 5/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 5,
+        "elevation_dates": [
+          "2026-11-14",
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-28",
+          "2026-11-30"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0039791|13",
+      "severity": "info",
+      "player": "Adisa Isaac",
+      "gsis_id": "00-0039791",
+      "pos": "LB",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Adisa Isaac (LB, BLT) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-10-24",
+          "2026-10-31",
+          "2026-11-05"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0039624|13",
+      "severity": "info",
+      "player": "Kyle Hergel",
+      "gsis_id": "00-0039624",
+      "pos": "OL",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kyle Hergel (OL, BLT) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-10-03",
+          "2026-10-10",
+          "2026-10-17",
+          "2026-10-19"
+        ]
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|lamar jackson's|13|ir_placed",
+      "severity": "info",
+      "player": "Lamar Jackson's",
+      "gsis_id": null,
+      "pos": "",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Lamar Jackson's: reported ir placed on 2026-11-01 (The Athletic NFL) still unconfirmed after 33 days",
+      "evidence": {
+        "event": {
+          "event_id": "8a1b240ecc87d607",
+          "event_type": "ir_placed",
+          "date": "2026-11-01",
+          "source": "news:The Athletic NFL"
+        },
+        "days_pending": 33
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|sheldrick jackson|13|ps_signed",
+      "severity": "info",
+      "player": "Sheldrick Jackson",
+      "gsis_id": null,
+      "pos": "WR",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Sheldrick Jackson: reported ps signed on 2026-09-23 (SBN Ravens (Baltimore Beatdown)) still unconfirmed after 72 days",
+      "evidence": {
+        "event": {
+          "event_id": "4cb100ab7e99990c",
+          "event_type": "ps_signed",
+          "date": "2026-09-23",
+          "source": "news:SBN Ravens (Baltimore Beatdown)"
+        },
+        "days_pending": 72
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0036988|13",
+      "severity": "info",
+      "player": "Josh Palmer",
+      "gsis_id": "00-0036988",
+      "pos": "WR",
+      "team": "BUF",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Josh Palmer (WR, BUF) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|joshua palmer|13",
+      "severity": "info",
+      "player": "Joshua Palmer",
+      "gsis_id": null,
+      "pos": "",
+      "team": "BUF",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Joshua Palmer (, BUF) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|nintendo wii|13|released",
+      "severity": "info",
+      "player": "Nintendo Wii",
+      "gsis_id": null,
+      "pos": "",
+      "team": "BUF",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Nintendo Wii: reported released on 2026-09-10 (SBN Bills (Buffalo Rumblings)) still unconfirmed after 85 days",
+      "evidence": {
+        "event": {
+          "event_id": "dbe683763185fa5b",
+          "event_type": "released",
+          "date": "2026-09-10",
+          "source": "news:SBN Bills (Buffalo Rumblings)"
+        },
+        "days_pending": 85
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0036968|13",
+      "severity": "info",
+      "player": "Brady Christensen",
+      "gsis_id": "00-0036968",
+      "pos": "OL",
+      "team": "CAR",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Brady Christensen (OL, CAR) on IR - designated to return 2026-11-05 - first eligible Week 6",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 6,
+        "designated_return_date": "2026-11-05",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0039076|13",
+      "severity": "info",
+      "player": "Nick Hampton",
+      "gsis_id": "00-0039076",
+      "pos": "LB",
+      "team": "CAR",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Nick Hampton (LB, CAR) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-10-24",
+          "2026-11-23",
+          "2026-11-30"
+        ]
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|rt taylor|13|ir_placed",
+      "severity": "info",
+      "player": "RT Taylor",
+      "gsis_id": null,
+      "pos": "CB",
+      "team": "CAR",
+      "sheet": "primary",
+      "week": 13,
+      "message": "RT Taylor: reported ir placed on 2026-10-26 (ESPN CAR) still unconfirmed after 39 days",
+      "evidence": {
+        "event": {
+          "event_id": "1a123255633bdf0a",
+          "event_type": "ir_placed",
+          "date": "2026-10-26",
+          "source": "news:ESPN CAR"
+        },
+        "days_pending": 39
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0036290|13",
+      "severity": "info",
+      "player": "Cole Kmet",
+      "gsis_id": "00-0036290",
+      "pos": "TE",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cole Kmet (TE, CHI) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0041170|13",
+      "severity": "info",
+      "player": "Hayden Large",
+      "gsis_id": "00-0041170",
+      "pos": "TE",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Hayden Large (TE, CHI) on IR - designated to return 2026-12-02 - first eligible Week 5 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 5,
+        "designated_return_date": "2026-12-02",
+        "on_sheet": true
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0041546|13",
+      "severity": "info",
+      "player": "Cashius Howell",
+      "gsis_id": "00-0041546",
+      "pos": "DL",
+      "team": "CIN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cashius Howell (DL, CIN) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0034446|13",
+      "severity": "info",
+      "player": "Jalen Davis",
+      "gsis_id": "00-0034446",
+      "pos": "DB",
+      "team": "CIN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jalen Davis (DB, CIN) on IR - designated to return 2026-11-12 - first eligible Week 9",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 9,
+        "designated_return_date": "2026-11-12",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0041131|13",
+      "severity": "info",
+      "player": "Carsen Ryan",
+      "gsis_id": "00-0041131",
+      "pos": "TE",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Carsen Ryan (TE, CLV) has used 5/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 5,
+        "elevation_dates": [
+          "2026-10-31",
+          "2026-11-04",
+          "2026-11-06",
+          "2026-11-28",
+          "2026-11-30"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0037832|13",
+      "severity": "info",
+      "player": "Kalia Davis",
+      "gsis_id": "00-0037832",
+      "pos": "DL",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kalia Davis (DL, CLV) on IR - designated to return 2026-10-06 - first eligible Week 5",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 5,
+        "designated_return_date": "2026-10-06",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0039920|13",
+      "severity": "info",
+      "player": "Malachi Corley",
+      "gsis_id": "00-0039920",
+      "pos": "WR",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Malachi Corley (WR, CLV) did not practice on the latest report (Quad); projected 0.5 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "DNP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Quad",
+        "ppr": 0.5
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0037340|13",
+      "severity": "info",
+      "player": "Zaire Mitchell-Paden",
+      "gsis_id": "00-0037340",
+      "pos": "TE",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Zaire Mitchell-Paden (TE, CLV) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-11-14",
+          "2026-11-16",
+          "2026-11-28",
+          "2026-11-30"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0037842|13",
+      "severity": "info",
+      "player": "Derion Kendrick",
+      "gsis_id": "00-0037842",
+      "pos": "DB",
+      "team": "DAL",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Derion Kendrick (DB, DAL) has used 5/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 5,
+        "elevation_dates": [
+          "2026-10-17",
+          "2026-11-14",
+          "2026-11-16",
+          "2026-11-21",
+          "2026-11-23"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0037410|13",
+      "severity": "info",
+      "player": "Jashaun Corbin",
+      "gsis_id": "00-0037410",
+      "pos": "RB",
+      "team": "DAL",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jashaun Corbin (RB, DAL) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-25",
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0041537|13",
+      "severity": "info",
+      "player": "Malachi Lawrence",
+      "gsis_id": "00-0041537",
+      "pos": "LB",
+      "team": "DAL",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Malachi Lawrence (LB, DAL) on IR - designated to return 2026-12-01 - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": "2026-12-01",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040240|13",
+      "severity": "info",
+      "player": "Caleb Lohner",
+      "gsis_id": "00-0040240",
+      "pos": "TE",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Caleb Lohner (TE, DEN) on IR - designated to return 2026-11-18",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": null,
+        "designated_return_date": "2026-11-18",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0039703|13",
+      "severity": "info",
+      "player": "Cody Schrader",
+      "gsis_id": "00-0039703",
+      "pos": "RB",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cody Schrader (RB, DEN) has used 6/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 6,
+        "elevation_dates": [
+          "2026-10-31",
+          "2026-11-07",
+          "2026-11-09",
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0041297|13",
+      "severity": "info",
+      "player": "Gavin Ortega",
+      "gsis_id": "00-0041297",
+      "pos": "OL",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Gavin Ortega (OL, DEN) has used 5/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 5,
+        "elevation_dates": [
+          "2026-10-31",
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-26",
+          "2026-11-28"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040730|13",
+      "severity": "info",
+      "player": "RJ Harvey",
+      "gsis_id": "00-0040730",
+      "pos": "RB",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "RJ Harvey (RB, DEN) on IR - designated to return 2026-12-03 - first eligible Week 13 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": true
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0040679|13",
+      "severity": "info",
+      "player": "Sean Fresch",
+      "gsis_id": "00-0040679",
+      "pos": "DB",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Sean Fresch (DB, DEN) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-10-10",
+          "2026-10-15",
+          "2026-10-24",
+          "2026-11-07"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0041458|13",
+      "severity": "info",
+      "player": "Anthony Lucas",
+      "gsis_id": "00-0041458",
+      "pos": "DL",
+      "team": "DET",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Anthony Lucas (DL, DET) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-11-07",
+          "2026-11-09",
+          "2026-11-25",
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0037197|13",
+      "severity": "info",
+      "player": "Isiah Pacheco",
+      "gsis_id": "00-0037197",
+      "pos": "RB",
+      "team": "DET",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Isiah Pacheco (RB, DET) on IR - designated to return 2026-12-03 - first eligible Week 5 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 5,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": true
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039018|13",
+      "severity": "info",
+      "player": "Jack Campbell",
+      "gsis_id": "00-0039018",
+      "pos": "LB",
+      "team": "DET",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jack Campbell (LB, DET) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0041442|13",
+      "severity": "info",
+      "player": "Jimmy Rolder",
+      "gsis_id": "00-0041442",
+      "pos": "LB",
+      "team": "DET",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jimmy Rolder (LB, DET) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0038600|13",
+      "severity": "info",
+      "player": "Owen Pappoe",
+      "gsis_id": "00-0038600",
+      "pos": "LB",
+      "team": "DET",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Owen Pappoe (LB, DET) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-11-14",
+          "2026-11-16",
+          "2026-11-21",
+          "2026-11-23"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0037364|13",
+      "severity": "info",
+      "player": "Arron Mosby",
+      "gsis_id": "00-0037364",
+      "pos": "LB",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Arron Mosby (LB, GB) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-10-17",
+          "2026-10-24",
+          "2026-10-29"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0040628|13",
+      "severity": "info",
+      "player": "Drake Dabney",
+      "gsis_id": "00-0040628",
+      "pos": "TE",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Drake Dabney (TE, GB) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-11-07",
+          "2026-11-09",
+          "2026-11-14",
+          "2026-11-16"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039817|13",
+      "severity": "info",
+      "player": "Jacob Monk",
+      "gsis_id": "00-0039817",
+      "pos": "OL",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jacob Monk (OL, GB) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0037094|13",
+      "severity": "info",
+      "player": "Jonathan Ford",
+      "gsis_id": "00-0037094",
+      "pos": "DL",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jonathan Ford (DL, GB) on IR - designated to return 2026-12-03 - first eligible Week 10",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 10,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0036241|13",
+      "severity": "info",
+      "player": "Bryce Hall",
+      "gsis_id": "00-0036241",
+      "pos": "DB",
+      "team": "HST",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Bryce Hall (DB, HST) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-10-10",
+          "2026-10-17",
+          "2026-10-19",
+          "2026-10-24"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0037811|13",
+      "severity": "info",
+      "player": "Chad Muma",
+      "gsis_id": "00-0037811",
+      "pos": "LB",
+      "team": "HST",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Chad Muma (LB, HST) has used 5/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 5,
+        "elevation_dates": [
+          "2026-11-07",
+          "2026-11-09",
+          "2026-11-14",
+          "2026-11-16",
+          "2026-11-19"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0034091|13",
+      "severity": "info",
+      "player": "George Odum",
+      "gsis_id": "00-0034091",
+      "pos": "DB",
+      "team": "HST",
+      "sheet": "primary",
+      "week": 13,
+      "message": "George Odum (DB, HST) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-09-12",
+          "2026-09-19",
+          "2026-09-26"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040138|13",
+      "severity": "info",
+      "player": "Jaylin Noel",
+      "gsis_id": "00-0040138",
+      "pos": "WR",
+      "team": "HST",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jaylin Noel (WR, HST) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|kenneth murray|13|ps_elevated",
+      "severity": "info",
+      "player": "Kenneth Murray",
+      "gsis_id": null,
+      "pos": "QB",
+      "team": "HST",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kenneth Murray: reported ps elevated on 2026-10-03 (cbs_transactions) still unconfirmed after 62 days",
+      "evidence": {
+        "event": {
+          "event_id": "66b05abbecbccd60",
+          "event_type": "ps_elevated",
+          "date": "2026-10-03",
+          "source": "cbs_transactions"
+        },
+        "days_pending": 62
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0039849|13",
+      "severity": "info",
+      "player": "Marvin Harrison Jr.",
+      "gsis_id": "00-0039849",
+      "pos": "WR",
+      "team": "HST",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Marvin Harrison Jr. (WR, HST) did not practice on the latest report (Hamstring); projected 7.0 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "LP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Hamstring",
+        "ppr": 7.0
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0038519|13",
+      "severity": "info",
+      "player": "Nikko Remigio",
+      "gsis_id": "00-0038519",
+      "pos": "WR",
+      "team": "HST",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Nikko Remigio (WR, HST) did not practice on the latest report (Concussion); projected 0.2 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "DNP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Concussion",
+        "ppr": 0.2
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|ed dodds|13|ps_signed",
+      "severity": "info",
+      "player": "Ed Dodds",
+      "gsis_id": null,
+      "pos": "",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Ed Dodds: reported ps signed on 2026-10-21 (SBN Colts (Stampede Blue)) still unconfirmed after 44 days",
+      "evidence": {
+        "event": {
+          "event_id": "ac51f0cebb6b080f",
+          "event_type": "ps_signed",
+          "date": "2026-10-21",
+          "source": "news:SBN Colts (Stampede Blue)"
+        },
+        "days_pending": 44
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040329|13",
+      "severity": "info",
+      "player": "BJ Green II",
+      "gsis_id": "00-0040329",
+      "pos": "DL",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 13,
+      "message": "BJ Green II (DL, JAX) on IR - designated to return 2026-11-12 - first eligible Week 6",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 6,
+        "designated_return_date": "2026-11-12",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040145|13",
+      "severity": "info",
+      "player": "Caleb Ransaw",
+      "gsis_id": "00-0040145",
+      "pos": "DB",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Caleb Ransaw (DB, JAX) on IR - designated to return 2026-12-03 - first eligible Week 10",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 10,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0036262|13",
+      "severity": "info",
+      "player": "DaVon Hamilton",
+      "gsis_id": "00-0036262",
+      "pos": "DL",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 13,
+      "message": "DaVon Hamilton (DL, JAX) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0033038|13",
+      "severity": "info",
+      "player": "Eric Murray",
+      "gsis_id": "00-0033038",
+      "pos": "DB",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Eric Murray (DB, JAX) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0040336|13",
+      "severity": "info",
+      "player": "Jabbar Muhammad",
+      "gsis_id": "00-0040336",
+      "pos": "DB",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jabbar Muhammad (DB, JAX) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-10-03",
+          "2026-10-10",
+          "2026-10-17",
+          "2026-10-19"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0035112|13",
+      "severity": "info",
+      "player": "Patrick Mekari",
+      "gsis_id": "00-0035112",
+      "pos": "OL",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Patrick Mekari (OL, JAX) on IR - designated to return 2026-11-25",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": null,
+        "designated_return_date": "2026-11-25",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0035900|13",
+      "severity": "info",
+      "player": "Cole Christiansen",
+      "gsis_id": "00-0035900",
+      "pos": "LB",
+      "team": "KC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cole Christiansen (LB, KC) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-09-19",
+          "2026-09-26",
+          "2026-10-03"
+        ]
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0037306|13",
+      "severity": "info",
+      "player": "John FitzPatrick",
+      "gsis_id": "00-0037306",
+      "pos": "TE",
+      "team": "KC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "John FitzPatrick (TE, KC) is on the active roster but has no row on the sheet (OurLads TE #4; promoted from the practice squad 2026-12-03)",
+      "evidence": {
+        "ourlads_depth": 4,
+        "ourlads_pos": "TE",
+        "ourlads_stale": false,
+        "nflverse_status": "ACT",
+        "depth_chart_position": "TE",
+        "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0040547|13",
+      "severity": "info",
+      "player": "Nate Carter",
+      "gsis_id": "00-0040547",
+      "pos": "RB",
+      "team": "KC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Nate Carter (RB, KC) has used 5/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 5,
+        "elevation_dates": [
+          "2026-11-14",
+          "2026-11-16",
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-26"
+        ]
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|aj jackson|13|suspended",
+      "severity": "info",
+      "player": "A.J. Jackson",
+      "gsis_id": null,
+      "pos": "",
+      "team": "LA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "A.J. Jackson: reported suspended on 2026-10-13 (SBN Rams (Turf Show Times)) still unconfirmed after 52 days",
+      "evidence": {
+        "event": {
+          "event_id": "e59ae1f8051b21c9",
+          "event_type": "suspended",
+          "date": "2026-10-13",
+          "source": "news:SBN Rams (Turf Show Times)"
+        },
+        "days_pending": 52
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|lt alaric|13|suspended",
+      "severity": "info",
+      "player": "LT Alaric",
+      "gsis_id": null,
+      "pos": "",
+      "team": "LA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "LT Alaric: reported suspended on 2026-10-13 (Pro Football Talk) still unconfirmed after 52 days",
+      "evidence": {
+        "event": {
+          "event_id": "10bfd26cbe51ce62",
+          "event_type": "suspended",
+          "date": "2026-10-13",
+          "source": "news:Pro Football Talk"
+        },
+        "days_pending": 52
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040737|13",
+      "severity": "info",
+      "player": "Terrance Ferguson",
+      "gsis_id": "00-0040737",
+      "pos": "TE",
+      "team": "LA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Terrance Ferguson (TE, LA) on IR - designated to return 2026-11-05 - first eligible Week 8",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 8,
+        "designated_return_date": "2026-11-05",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0038573|13",
+      "severity": "info",
+      "player": "Derius Davis",
+      "gsis_id": "00-0038573",
+      "pos": "WR",
+      "team": "LAC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Derius Davis (WR, LAC) did not practice on the latest report (Concussion); projected 0.1 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "DNP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Concussion",
+        "ppr": 0.1
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|marquez valdez-scantling|13|ps_signed",
+      "severity": "info",
+      "player": "Marquez Valdez-Scantling",
+      "gsis_id": null,
+      "pos": "",
+      "team": "LAC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Marquez Valdez-Scantling: reported ps signed on 2026-09-16 (SBN Chargers (Bolts From The Blue)) still unconfirmed after 79 days",
+      "evidence": {
+        "event": {
+          "event_id": "a1a155d9e0e05ae7",
+          "event_type": "ps_signed",
+          "date": "2026-09-16",
+          "source": "news:SBN Chargers (Bolts From The Blue)"
+        },
+        "days_pending": 79
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|marquez valdez-scantling|13|ps_promoted",
+      "severity": "info",
+      "player": "Marquez Valdez-Scantling",
+      "gsis_id": null,
+      "pos": "",
+      "team": "LAC",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Marquez Valdez-Scantling: reported ps promoted on 2026-09-23 (SBN Chargers (Bolts From The Blue)) still unconfirmed after 72 days",
+      "evidence": {
+        "event": {
+          "event_id": "6699951c49f939af",
+          "event_type": "ps_promoted",
+          "date": "2026-09-23",
+          "source": "news:SBN Chargers (Bolts From The Blue)"
+        },
+        "days_pending": 72
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|carter runyon's|13|ir_designated_return",
+      "severity": "info",
+      "player": "Carter Runyon's",
+      "gsis_id": null,
+      "pos": "",
+      "team": "LV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Carter Runyon's: reported ir designated return on 2026-10-14 (Pro Football Talk) still unconfirmed after 51 days",
+      "evidence": {
+        "event": {
+          "event_id": "0cf2169c06637481",
+          "event_type": "ir_designated_return",
+          "date": "2026-10-14",
+          "source": "news:Pro Football Talk"
+        },
+        "days_pending": 51
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|cian sloan|13|ps_elevated",
+      "severity": "info",
+      "player": "Cian Sloan",
+      "gsis_id": null,
+      "pos": "",
+      "team": "LV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cian Sloan: reported ps elevated on 2026-10-18 (SBN Raiders (Silver and Black Pride)) still unconfirmed after 47 days",
+      "evidence": {
+        "event": {
+          "event_id": "e5013358df502491",
+          "event_type": "ps_elevated",
+          "date": "2026-10-18",
+          "source": "news:SBN Raiders (Silver and Black Pride)"
+        },
+        "days_pending": 47
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0041006|13",
+      "severity": "info",
+      "player": "Cian Slone",
+      "gsis_id": "00-0041006",
+      "pos": "LB",
+      "team": "LV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cian Slone (LB, LV) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-10-17",
+          "2026-10-24",
+          "2026-10-31"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0038930|13",
+      "severity": "info",
+      "player": "Carlos Washington",
+      "gsis_id": "00-0038930",
+      "pos": "RB",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Carlos Washington (RB, MIA) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-10-10",
+          "2026-11-07",
+          "2026-11-09"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0034161|13",
+      "severity": "info",
+      "player": "Daniel Carlson",
+      "gsis_id": "00-0034161",
+      "pos": "K",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Daniel Carlson (K, MIA) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-28",
+          "2026-11-30"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0041531|13",
+      "severity": "info",
+      "player": "Max Llewellyn",
+      "gsis_id": "00-0041531",
+      "pos": "DL",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Max Llewellyn (DL, MIA) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-09-19",
+          "2026-10-24",
+          "2026-10-31",
+          "2026-11-18"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0041104|13",
+      "severity": "info",
+      "player": "Demond Claiborne",
+      "gsis_id": "00-0041104",
+      "pos": "RB",
+      "team": "MIN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Demond Claiborne (RB, MIN) on IR - first eligible Week 13 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": true
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|kevin o'connell|13|ps_signed",
+      "severity": "info",
+      "player": "Kevin O'Connell",
+      "gsis_id": null,
+      "pos": "",
+      "team": "MIN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kevin O'Connell: reported ps signed on 2026-10-07 (ESPN MIN) still unconfirmed after 58 days",
+      "evidence": {
+        "event": {
+          "event_id": "f065861db53d4426",
+          "event_type": "ps_signed",
+          "date": "2026-10-07",
+          "source": "news:ESPN MIN"
+        },
+        "days_pending": 58
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0040506|13",
+      "severity": "info",
+      "player": "Myles Price",
+      "gsis_id": "00-0040506",
+      "pos": "WR",
+      "team": "MIN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Myles Price (WR, MIN) did not practice on the latest report (Groin); projected 8.6 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "LP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Groin",
+        "ppr": 8.6
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|aj brown’s|13|ir_designated_return",
+      "severity": "info",
+      "player": "A.J. Brown’s",
+      "gsis_id": null,
+      "pos": "",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 13,
+      "message": "A.J. Brown’s: reported ir designated return on 2026-10-14 (SBN Patriots (Pats Pulpit)) still unconfirmed after 51 days",
+      "evidence": {
+        "event": {
+          "event_id": "ed79d4164bdcb03b",
+          "event_type": "ir_designated_return",
+          "date": "2026-10-14",
+          "source": "news:SBN Patriots (Pats Pulpit)"
+        },
+        "days_pending": 51
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0040537|13",
+      "severity": "info",
+      "player": "Elliott Davison",
+      "gsis_id": "00-0040537",
+      "pos": "DB",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Elliott Davison (DB, NE) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-10-10",
+          "2026-10-17",
+          "2026-10-19"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0037816|13",
+      "severity": "info",
+      "player": "Romeo Doubs",
+      "gsis_id": "00-0037816",
+      "pos": "WR",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Romeo Doubs (WR, NE) on IR - designated to return 2026-11-26 - first eligible Week 12 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 12,
+        "designated_return_date": "2026-11-26",
+        "on_sheet": true
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0038979|13",
+      "severity": "info",
+      "player": "Cedric Tillman",
+      "gsis_id": "00-0038979",
+      "pos": "WR",
+      "team": "NO",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cedric Tillman (WR, NO) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-10-10",
+          "2026-10-17",
+          "2026-10-19",
+          "2026-10-24"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0037231|13",
+      "severity": "info",
+      "player": "Kevin Austin Jr.",
+      "gsis_id": "00-0037231",
+      "pos": "WR",
+      "team": "NO",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Kevin Austin Jr. (WR, NO) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-09-12",
+          "2026-09-19",
+          "2026-09-26"
+        ]
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0040715|13",
+      "severity": "info",
+      "player": "Cam Skattebo",
+      "gsis_id": "00-0040715",
+      "pos": "RB",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cam Skattebo (RB, NYG) did not practice on the latest report (Calf); projected 13.4 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "DNP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Calf",
+        "ppr": 13.4
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040243|13",
+      "severity": "info",
+      "player": "Korie Black",
+      "gsis_id": "00-0040243",
+      "pos": "DB",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Korie Black (DB, NYG) on IR - designated to return 2026-12-03",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": null,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0039337|13",
+      "severity": "info",
+      "player": "Malik Nabers",
+      "gsis_id": "00-0039337",
+      "pos": "WR",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Malik Nabers (WR, NYG) did not practice on the latest report (Heel); projected 16.4 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "DNP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Heel",
+        "ppr": 16.4
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0040021|13",
+      "severity": "info",
+      "player": "Phil Mafah",
+      "gsis_id": "00-0040021",
+      "pos": "RB",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Phil Mafah (RB, NYG) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-11-07",
+          "2026-11-09",
+          "2026-11-21",
+          "2026-11-23"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039384|13",
+      "severity": "info",
+      "player": "Tyrone Tracy Jr.",
+      "gsis_id": "00-0039384",
+      "pos": "RB",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Tyrone Tracy Jr. (RB, NYG) on IR - designated to return 2026-12-03 - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "market_only_player",
+      "key": "market_only_player|00-0039384|13|anytime_td",
+      "severity": "info",
+      "player": "Tyrone Tracy Jr.",
+      "gsis_id": "00-0039384",
+      "pos": "RB",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Tyrone Tracy Jr. (RB, NYG) is quoted by the market (Anytime TD rate 0.41) but has no row on the sheet (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "anytime_td",
+        "market_mean": 0.4146332991,
+        "flag": "MKT-ONLY",
+        "n_books": 3
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0040034|13",
+      "severity": "info",
+      "player": "Brant Banks",
+      "gsis_id": "00-0040034",
+      "pos": "OL",
+      "team": "NYJ",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Brant Banks (OL, NYJ) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-10-24",
+          "2026-10-31",
+          "2026-11-07",
+          "2026-11-09"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0033051|13",
+      "severity": "info",
+      "player": "David Onyemata",
+      "gsis_id": "00-0033051",
+      "pos": "DL",
+      "team": "NYJ",
+      "sheet": "primary",
+      "week": 13,
+      "message": "David Onyemata (DL, NYJ) on IR - designated to return 2026-11-18 - first eligible Week 7",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 7,
+        "designated_return_date": "2026-11-18",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0032385|13",
+      "severity": "info",
+      "player": "Sterling Shepard",
+      "gsis_id": "00-0032385",
+      "pos": "WR",
+      "team": "NYJ",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Sterling Shepard (WR, NYJ) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-09-27",
+          "2026-10-03",
+          "2026-11-21",
+          "2026-11-23"
+        ]
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|hollywood brown|13|released",
+      "severity": "info",
+      "player": "Hollywood Brown",
+      "gsis_id": null,
+      "pos": "WR",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Hollywood Brown: reported released on 2026-11-13 (SBN Eagles (Bleeding Green Nation)) still unconfirmed after 21 days",
+      "evidence": {
+        "event": {
+          "event_id": "bc8ec56f50196737",
+          "event_type": "released",
+          "date": "2026-11-13",
+          "source": "news:SBN Eagles (Bleeding Green Nation)"
+        },
+        "days_pending": 21
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0041162|13",
+      "severity": "info",
+      "player": "Mason Reiger",
+      "gsis_id": "00-0041162",
+      "pos": "LB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Mason Reiger (LB, PHI) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-10-31",
+          "2026-11-25",
+          "2026-11-27"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0038555|13",
+      "severity": "info",
+      "player": "Tank Bigsby",
+      "gsis_id": "00-0038555",
+      "pos": "RB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Tank Bigsby (RB, PHI) on IR - designated to return 2026-12-03 - first eligible Week 9",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 9,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "market_only_player",
+      "key": "market_only_player|00-0038555|13|anytime_td",
+      "severity": "info",
+      "player": "Tank Bigsby",
+      "gsis_id": "00-0038555",
+      "pos": "RB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Tank Bigsby (RB, PHI) is quoted by the market (Anytime TD rate 0.22) but has no row on the sheet (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "anytime_td",
+        "market_mean": 0.2190989245,
+        "flag": "MKT-ONLY",
+        "n_books": 3
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0037382|13",
+      "severity": "info",
+      "player": "Brandon Johnson",
+      "gsis_id": "00-0037382",
+      "pos": "WR",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Brandon Johnson (WR, PIT) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-10-17",
+          "2026-10-24",
+          "2026-10-31"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0036775|13",
+      "severity": "info",
+      "player": "Brandon Smith",
+      "gsis_id": "00-0036775",
+      "pos": "WR",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Brandon Smith (WR, PIT) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-10-10",
+          "2026-10-17",
+          "2026-10-19",
+          "2026-10-24",
+          "2026-10-31"
+        ]
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0039716|13",
+      "severity": "info",
+      "player": "Doug Nester",
+      "gsis_id": "00-0039716",
+      "pos": "OL",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Doug Nester (OL, PIT) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-26",
+          "2026-11-28"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0041396|13",
+      "severity": "info",
+      "player": "Gennings Dunker",
+      "gsis_id": "00-0041396",
+      "pos": "OL",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Gennings Dunker (OL, PIT) on IR - designated to return 2026-11-18 - first eligible Week 7",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 7,
+        "designated_return_date": "2026-11-18",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|joe mixon|13|ps_signed",
+      "severity": "info",
+      "player": "Joe Mixon",
+      "gsis_id": null,
+      "pos": "",
+      "team": "SEA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Joe Mixon: reported ps signed on 2026-10-05 (SBN Seahawks (Field Gulls)) still unconfirmed after 60 days",
+      "evidence": {
+        "event": {
+          "event_id": "c3e444fa2a90e91b",
+          "event_type": "ps_signed",
+          "date": "2026-10-05",
+          "source": "news:SBN Seahawks (Field Gulls)"
+        },
+        "days_pending": 60
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0040621|13",
+      "severity": "info",
+      "player": "Montorie Foster Jr",
+      "gsis_id": "00-0040621",
+      "pos": "WR",
+      "team": "SEA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Montorie Foster Jr (WR, SEA) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-11-02",
+          "2026-11-07",
+          "2026-11-09"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0034775|13",
+      "severity": "info",
+      "player": "Christian Kirk",
+      "gsis_id": "00-0034775",
+      "pos": "WR",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Christian Kirk (WR, SF) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0034854|13",
+      "severity": "info",
+      "player": "KhaDarel Hodge",
+      "gsis_id": "00-0034854",
+      "pos": "WR",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 13,
+      "message": "KhaDarel Hodge (WR, SF) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-09-10",
+          "2026-11-07",
+          "2026-11-09"
+        ]
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0031408|13",
+      "severity": "info",
+      "player": "Mike Evans",
+      "gsis_id": "00-0031408",
+      "pos": "WR",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Mike Evans (WR, SF) did not practice on the latest report (Achilles); projected 13.8 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "DNP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Achilles",
+        "ppr": 13.8
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|robert beal|13|ps_signed",
+      "severity": "info",
+      "player": "Robert Beal",
+      "gsis_id": null,
+      "pos": "",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Robert Beal: reported ps signed on 2026-11-03 (SBN 49ers (Niners Nation)) still unconfirmed after 31 days",
+      "evidence": {
+        "event": {
+          "event_id": "a70ddd6d3e210291",
+          "event_type": "ps_signed",
+          "date": "2026-11-03",
+          "source": "news:SBN 49ers (Niners Nation)"
+        },
+        "days_pending": 31
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|xavier thomas|13|suspended",
+      "severity": "info",
+      "player": "Xavier Thomas",
+      "gsis_id": null,
+      "pos": "",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Xavier Thomas: reported suspended on 2026-09-11 (Pro Football Talk) still unconfirmed after 84 days",
+      "evidence": {
+        "event": {
+          "event_id": "e9e6dda68a40e203",
+          "event_type": "suspended",
+          "date": "2026-09-11",
+          "source": "news:Pro Football Talk"
+        },
+        "days_pending": 84
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039855|13",
+      "severity": "info",
+      "player": "Jalen McMillan",
+      "gsis_id": "00-0039855",
+      "pos": "WR",
+      "team": "TB",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jalen McMillan (WR, TB) on IR - designated to return 2026-11-25 - first eligible Week 8 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 8,
+        "designated_return_date": "2026-11-25",
+        "on_sheet": true
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039051|13",
+      "severity": "info",
+      "player": "Josh Hayes",
+      "gsis_id": "00-0039051",
+      "pos": "DB",
+      "team": "TB",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Josh Hayes (DB, TB) on IR - designated to return 2026-11-19",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": null,
+        "designated_return_date": "2026-11-19",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0040705|13",
+      "severity": "info",
+      "player": "Chimere Dike",
+      "gsis_id": "00-0040705",
+      "pos": "WR",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Chimere Dike (WR, TEN) did not practice on the latest report (Shoulder); projected 9.6 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "DNP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Shoulder",
+        "ppr": 9.6
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0038620|13",
+      "severity": "info",
+      "player": "Erick Hallett",
+      "gsis_id": "00-0038620",
+      "pos": "DB",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Erick Hallett (DB, TEN) has used 4/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 4,
+        "elevation_dates": [
+          "2026-09-12",
+          "2026-09-19",
+          "2026-11-28",
+          "2026-11-30"
+        ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040881|13",
+      "severity": "info",
+      "player": "Fernando Carmona",
+      "gsis_id": "00-0040881",
+      "pos": "OL",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Fernando Carmona (OL, TEN) on IR - designated to return 2026-11-22 - first eligible Week 8",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 8,
+        "designated_return_date": "2026-11-22",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040190|13",
+      "severity": "info",
+      "player": "Jackson Slater",
+      "gsis_id": "00-0040190",
+      "pos": "OL",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jackson Slater (OL, TEN) on IR - designated to return 2026-12-03 - first eligible Week 8",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 8,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "unconfirmed_report",
+      "key": "unconfirmed_report|jordan elliott’s|13|released",
+      "severity": "info",
+      "player": "Jordan Elliott’s",
+      "gsis_id": null,
+      "pos": "",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jordan Elliott’s: reported released on 2026-10-21 (r/nfl) still unconfirmed after 44 days",
+      "evidence": {
+        "event": {
+          "event_id": "81b61d57e418749c",
+          "event_type": "released",
+          "date": "2026-10-21",
+          "source": "news:r/nfl"
+        },
+        "days_pending": 44
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0033699|13",
+      "severity": "info",
+      "player": "Austin Ekeler",
+      "gsis_id": "00-0033699",
+      "pos": "RB",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Austin Ekeler (RB, WAS) did not practice on the latest report (Knee); projected 6.4 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "LP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Knee",
+        "ppr": 6.4
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0034333|13",
+      "severity": "info",
+      "player": "Daron Payne",
+      "gsis_id": "00-0034333",
+      "pos": "DL",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Daron Payne (DL, WAS) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0036626|13",
+      "severity": "info",
+      "player": "Dyami Brown",
+      "gsis_id": "00-0036626",
+      "pos": "WR",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Dyami Brown (WR, WAS) on IR - designated to return 2026-12-03 - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": "2026-12-03",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "market_only_player",
+      "key": "market_only_player|00-0036626|13|receptions",
+      "severity": "info",
+      "player": "Dyami Brown",
+      "gsis_id": "00-0036626",
+      "pos": "WR",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Dyami Brown (WR, WAS) is quoted by the market (Rec 1.6) but has no row on the sheet (odds pulled 2026-12-03 19:03-05:00)",
+      "evidence": {
+        "stat": "receptions",
+        "market_mean": 1.649209847,
+        "flag": "MKT-ONLY",
+        "n_books": 3
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0036260|13",
+      "severity": "info",
+      "player": "Javon Kinlaw",
+      "gsis_id": "00-0036260",
+      "pos": "DL",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Javon Kinlaw (DL, WAS) on IR - first eligible Week 13",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0033955|13",
+      "severity": "info",
+      "player": "Jeremy McNichols",
+      "gsis_id": "00-0033955",
+      "pos": "RB",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jeremy McNichols (RB, WAS) on IR - first eligible Week 13 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 13,
+        "designated_return_date": null,
+        "on_sheet": true
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0039355|13",
+      "severity": "info",
+      "player": "Luke McCaffrey",
+      "gsis_id": "00-0039355",
+      "pos": "WR",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Luke McCaffrey (WR, WAS) did not practice on the latest report (Neck); projected 1.0 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-02": "DNP",
+          "2026-12-03": "DNP"
+        },
+        "injury": "Neck",
+        "ppr": 1.0
+      }
+    }
+  ],
+  "dismissed": [],
+  "errors": [],
+  "counts": {
+    "status_conflict": 4,
+    "missing_active": 6,
+    "sheet_status_stale": 14,
+    "elevated_not_projected": 1,
+    "market_proj_gap": 7,
+    "ir_return_window": 41,
+    "elevation_limit": 38,
+    "unconfirmed_report": 19,
+    "dnp_but_projected": 11,
+    "market_only_player": 3
+  }
+}
