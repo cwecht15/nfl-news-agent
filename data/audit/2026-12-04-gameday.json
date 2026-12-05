@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 13,
   "sheet": "primary",
-  "generated_at": "2026-12-04T11:43:12+00:00",
+  "generated_at": "2026-12-05T04:48:53+00:00",
   "inputs": {
     "snapshot_date": "2026-12-04",
     "nflverse_date": "2026-12-04",
-    "injury_week_updated": "2026-12-04T10:50:53+00:00",
-    "roster_state_updated": "2026-12-04T11:43:11+00:00"
+    "injury_week_updated": "2026-12-05T03:40:55+00:00",
+    "roster_state_updated": "2026-12-05T04:48:53+00:00"
   },
   "alerts": [
     {
@@ -42,13 +42,53 @@
       "team": "DEN",
       "sheet": "primary",
       "week": 13,
-      "message": "RJ Harvey (RB, DEN) is marked IR on the sheet but still projected (8.9 PPR); roster status is IR",
+      "message": "RJ Harvey (RB, DEN) is marked IR on the sheet but still projected (8.7 PPR); roster status is IR",
       "evidence": {
         "roster_status": "IR",
         "status_source": "nflverse",
         "sheet_status": "IR",
-        "ppr": 8.9,
+        "ppr": 8.7,
         "slot": 2,
+        "earliest_return_week": 13
+      }
+    },
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0037816|13",
+      "severity": "error",
+      "player": "Romeo Doubs",
+      "gsis_id": "00-0037816",
+      "pos": "WR",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Romeo Doubs (WR, NE) is marked IR on the sheet but still projected (7.0 PPR); roster status is IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "IR",
+        "ppr": 7.0,
+        "slot": 1,
+        "earliest_return_week": 12
+      }
+    },
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0036626|13",
+      "severity": "error",
+      "player": "Dyami Brown",
+      "gsis_id": "00-0036626",
+      "pos": "WR",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Dyami Brown (WR, WAS) is marked IR on the sheet but still projected (4.3 PPR); roster status is IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "IR",
+        "ppr": 4.3,
+        "slot": 5,
         "earliest_return_week": 13
       }
     },
@@ -87,7 +127,7 @@
         "roster_status": "ACT",
         "status_source": "nflverse",
         "sheet_status": "IR",
-        "ppr": 3.6
+        "ppr": 3.1
       }
     },
     {
@@ -127,8 +167,8 @@
       }
     },
     {
-      "type": "missing_active",
-      "key": "missing_active|00-0041342|13",
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0041342|13",
       "severity": "warning",
       "player": "Dillon Bell",
       "gsis_id": "00-0041342",
@@ -136,14 +176,35 @@
       "team": "CLV",
       "sheet": "primary",
       "week": 13,
-      "message": "Dillon Bell (WR, CLV) is on the active roster but has no row on the sheet (OurLads LWR #3; promoted from the practice squad 2026-12-02)",
+      "message": "Dillon Bell (WR, CLV) sheet Status is PS but roster says ACT - promoted to the active roster",
       "evidence": {
-        "ourlads_depth": 3,
-        "ourlads_pos": "LWR",
-        "ourlads_stale": false,
-        "nflverse_status": "ACT",
-        "depth_chart_position": "WR",
-        "status_abbr": "A01"
+        "roster_status": "ACT",
+        "status_source": "nflverse",
+        "sheet_status": "PS",
+        "ppr": 0.2
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036407|13|rec_yds",
+      "severity": "warning",
+      "player": "Jerry Jeudy",
+      "gsis_id": "00-0036407",
+      "pos": "WR",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jerry Jeudy (WR, CLV) Rec Yds: we project 37.3, the market implies 24.8 (odds pulled 2026-12-04 18:54-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 37.3,
+        "market_mean": 24.78483347,
+        "delta": -12.51516653,
+        "pct": -0.3355272527,
+        "flag": "RED"
       }
     },
     {
@@ -199,7 +260,7 @@
         "roster_status": "ACT",
         "status_source": "nflverse",
         "sheet_status": "PS",
-        "ppr": 1.0
+        "ppr": 1.1
       }
     },
     {
@@ -223,26 +284,21 @@
       }
     },
     {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0041523|13|rec_yds",
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0041562|13",
       "severity": "warning",
-      "player": "Caleb Douglas",
-      "gsis_id": "00-0041523",
-      "pos": "WR",
-      "team": "MIA",
+      "player": "Fernando Mendoza",
+      "gsis_id": "00-0041562",
+      "pos": "QB",
+      "team": "LV",
       "sheet": "primary",
       "week": 13,
-      "message": "Caleb Douglas (WR, MIA) Rec Yds: we project 65.4, the market implies 43.6 (odds pulled 2026-12-03 19:03-05:00)",
+      "message": "Fernando Mendoza (QB, LV) sheet Status is ACTIVE but roster says IR",
       "evidence": {
-        "stat": "rec_yds",
-        "stats": [
-          "rec_yds"
-        ],
-        "ours": 65.4,
-        "market_mean": 43.62796971,
-        "delta": -21.77203029,
-        "pct": -0.332905662,
-        "flag": "RED"
+        "roster_status": "IR",
+        "status_source": "news",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
       }
     },
     {
@@ -261,29 +317,6 @@
         "status_source": "official",
         "sheet_status": "PS",
         "ppr": 0.4
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0040014|13|pass_yds",
-      "severity": "warning",
-      "player": "Kyle McCord",
-      "gsis_id": "00-0040014",
-      "pos": "QB",
-      "team": "MIA",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Kyle McCord (QB, MIA) Pass Yds: we project 197.0, the market implies 145.3 (odds pulled 2026-12-03 19:03-05:00)",
-      "evidence": {
-        "stat": "pass_yds",
-        "stats": [
-          "pass_yds"
-        ],
-        "ours": 197.0,
-        "market_mean": 145.3449831,
-        "delta": -51.65501693,
-        "pct": -0.2622082078,
-        "flag": "RED"
       }
     },
     {
@@ -319,52 +352,30 @@
         "roster_status": "ACT",
         "status_source": "nflverse",
         "sheet_status": "PS",
-        "ppr": 0.1
+        "ppr": 0.0
       }
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0040506|13|rec_yds",
+      "key": "market_proj_gap|00-0036309|13|receptions",
       "severity": "warning",
-      "player": "Myles Price",
-      "gsis_id": "00-0040506",
+      "player": "Darnell Mooney",
+      "gsis_id": "00-0036309",
       "pos": "WR",
-      "team": "MIN",
+      "team": "NYG",
       "sheet": "primary",
       "week": 13,
-      "message": "Myles Price (WR, MIN) Rec Yds: we project 36.9, the market implies 22.7 (odds pulled 2026-12-03 19:03-05:00)",
+      "message": "Darnell Mooney (WR, NYG) Rec: we project 3.5, the market implies 1.8 (also Rec Yds) (odds pulled 2026-12-04 18:54-05:00)",
       "evidence": {
-        "stat": "rec_yds",
+        "stat": "receptions",
         "stats": [
-          "rec_yds"
+          "rec_yds",
+          "receptions"
         ],
-        "ours": 36.9,
-        "market_mean": 22.68702839,
-        "delta": -14.21297161,
-        "pct": -0.3851753823,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0040867|13|rec_yds",
-      "severity": "warning",
-      "player": "Makai Lemon",
-      "gsis_id": "00-0040867",
-      "pos": "WR",
-      "team": "PHI",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Makai Lemon (WR, PHI) Rec Yds: we project 29.5, the market implies 46.8 (odds pulled 2026-12-03 19:03-05:00)",
-      "evidence": {
-        "stat": "rec_yds",
-        "stats": [
-          "rec_yds"
-        ],
-        "ours": 29.5,
-        "market_mean": 46.75688315,
-        "delta": 17.25688315,
-        "pct": 0.58497909,
+        "ours": 3.5,
+        "market_mean": 1.839122473,
+        "delta": -1.660877527,
+        "pct": -0.4745364363,
         "flag": "RED"
       }
     },
@@ -386,53 +397,6 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "WR",
         "status_abbr": "A01"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0034771|13|pass_yds",
-      "severity": "warning",
-      "player": "Mason Rudolph",
-      "gsis_id": "00-0034771",
-      "pos": "QB",
-      "team": "PIT",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Mason Rudolph (QB, PIT) Pass Yds: we project 210.0, the market implies 160.5 (also Completions) (odds pulled 2026-12-03 19:03-05:00)",
-      "evidence": {
-        "stat": "pass_yds",
-        "stats": [
-          "completions",
-          "pass_yds"
-        ],
-        "ours": 210.0,
-        "market_mean": 160.4921362,
-        "delta": -49.50786378,
-        "pct": -0.2357517323,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0036252|13|rec_yds",
-      "severity": "warning",
-      "player": "Michael Pittman",
-      "gsis_id": "00-0036252",
-      "pos": "WR",
-      "team": "PIT",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Michael Pittman (WR, PIT) Rec Yds: we project 34.7, the market implies 19.9 (odds pulled 2026-12-03 19:03-05:00)",
-      "evidence": {
-        "stat": "rec_yds",
-        "stats": [
-          "rec_yds"
-        ],
-        "ours": 34.7,
-        "market_mean": 19.88679026,
-        "delta": -14.81320974,
-        "pct": -0.4268936524,
-        "flag": "RED"
       }
     },
     {
@@ -473,25 +437,45 @@
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0037742|13|rec_yds",
+      "key": "market_proj_gap|00-0040170|13|rec_yds",
       "severity": "warning",
-      "player": "Treylon Burks",
-      "gsis_id": "00-0037742",
+      "player": "Elic Ayomanor",
+      "gsis_id": "00-0040170",
       "pos": "WR",
-      "team": "WAS",
+      "team": "TEN",
       "sheet": "primary",
       "week": 13,
-      "message": "Treylon Burks (WR, WAS) Rec Yds: we project 40.3, the market implies 27.1 (odds pulled 2026-12-03 19:03-05:00)",
+      "message": "Elic Ayomanor (WR, TEN) Rec Yds: we project 46.3, the market implies 30.0 (odds pulled 2026-12-04 18:54-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
           "rec_yds"
         ],
-        "ours": 40.3,
-        "market_mean": 27.05686868,
-        "delta": -13.24313132,
-        "pct": -0.3286136803,
+        "ours": 46.3,
+        "market_mean": 30.04641497,
+        "delta": -16.25358503,
+        "pct": -0.3510493526,
         "flag": "RED"
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0041040|13",
+      "severity": "warning",
+      "player": "Antonio Williams",
+      "gsis_id": "00-0041040",
+      "pos": "WR",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Antonio Williams (WR, WAS) is on the active roster but has no row on the sheet (OurLads PR #2)",
+      "evidence": {
+        "ourlads_depth": 2,
+        "ourlads_pos": "PR",
+        "ourlads_stale": false,
+        "nflverse_status": "ACT",
+        "depth_chart_position": "WR",
+        "status_abbr": "A01"
       }
     },
     {
@@ -846,26 +830,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0039920|13",
-      "severity": "info",
-      "player": "Malachi Corley",
-      "gsis_id": "00-0039920",
-      "pos": "WR",
-      "team": "CLV",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Malachi Corley (WR, CLV) did not practice on the latest report (Quad); projected 0.4 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-02": "DNP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Quad",
-        "ppr": 0.4
-      }
-    },
-    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0037340|13",
       "severity": "info",
@@ -947,6 +911,26 @@
           "2026-10-08",
           "2026-10-17"
         ]
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0037801|13",
+      "severity": "info",
+      "player": "KaVontae Turpin",
+      "gsis_id": "00-0037801",
+      "pos": "WR",
+      "team": "DAL",
+      "sheet": "primary",
+      "week": 13,
+      "message": "KaVontae Turpin (WR, DAL) did not practice on the latest report (Toe); projected 2.7 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-03": "DNP",
+          "2026-12-04": "DNP"
+        },
+        "injury": "Toe",
+        "ppr": 2.7
       }
     },
     {
@@ -1345,46 +1329,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0039849|13",
-      "severity": "info",
-      "player": "Marvin Harrison Jr.",
-      "gsis_id": "00-0039849",
-      "pos": "WR",
-      "team": "HST",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Marvin Harrison Jr. (WR, HST) did not practice on the latest report (Hamstring); projected 6.5 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-02": "LP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Hamstring",
-        "ppr": 6.5
-      }
-    },
-    {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0038519|13",
-      "severity": "info",
-      "player": "Nikko Remigio",
-      "gsis_id": "00-0038519",
-      "pos": "WR",
-      "team": "HST",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Nikko Remigio (WR, HST) did not practice on the latest report (Concussion); projected 0.2 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-02": "DNP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Concussion",
-        "ppr": 0.2
-      }
-    },
-    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|ed dodds|13|ps_signed",
       "severity": "info",
@@ -1420,24 +1364,6 @@
         "status": "IR",
         "earliest_return_week": 6,
         "designated_return_date": "2026-11-12",
-        "on_sheet": false
-      }
-    },
-    {
-      "type": "ir_return_window",
-      "key": "ir_return_window|00-0040145|13",
-      "severity": "info",
-      "player": "Caleb Ransaw",
-      "gsis_id": "00-0040145",
-      "pos": "DB",
-      "team": "JAX",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Caleb Ransaw (DB, JAX) on IR - designated to return 2026-12-03 - first eligible Week 10",
-      "evidence": {
-        "status": "IR",
-        "earliest_return_week": 10,
-        "designated_return_date": "2026-12-03",
         "on_sheet": false
       }
     },
@@ -1496,24 +1422,6 @@
           "2026-10-17",
           "2026-10-19"
         ]
-      }
-    },
-    {
-      "type": "ir_return_window",
-      "key": "ir_return_window|00-0035112|13",
-      "severity": "info",
-      "player": "Patrick Mekari",
-      "gsis_id": "00-0035112",
-      "pos": "OL",
-      "team": "JAX",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Patrick Mekari (OL, JAX) on IR - designated to return 2026-11-25",
-      "evidence": {
-        "status": "IR",
-        "earliest_return_week": null,
-        "designated_return_date": "2026-11-25",
-        "on_sheet": false
       }
     },
     {
@@ -1844,26 +1752,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0040506|13",
-      "severity": "info",
-      "player": "Myles Price",
-      "gsis_id": "00-0040506",
-      "pos": "WR",
-      "team": "MIN",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Myles Price (WR, MIN) did not practice on the latest report (Groin); projected 8.6 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-02": "LP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Groin",
-        "ppr": 8.6
-      }
-    },
-    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|aj brown’s|13|ir_designated_return",
       "severity": "info",
@@ -1964,26 +1852,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0040715|13",
-      "severity": "info",
-      "player": "Cam Skattebo",
-      "gsis_id": "00-0040715",
-      "pos": "RB",
-      "team": "NYG",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Cam Skattebo (RB, NYG) did not practice on the latest report (Calf); projected 13.4 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-02": "DNP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Calf",
-        "ppr": 13.4
-      }
-    },
-    {
       "type": "ir_return_window",
       "key": "ir_return_window|00-0040243|13",
       "severity": "info",
@@ -1999,26 +1867,6 @@
         "earliest_return_week": null,
         "designated_return_date": "2026-12-03",
         "on_sheet": false
-      }
-    },
-    {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0039337|13",
-      "severity": "info",
-      "player": "Malik Nabers",
-      "gsis_id": "00-0039337",
-      "pos": "WR",
-      "team": "NYG",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Malik Nabers (WR, NYG) did not practice on the latest report (Heel); projected 16.4 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-02": "DNP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Heel",
-        "ppr": 16.4
       }
     },
     {
@@ -2058,24 +1906,6 @@
         "earliest_return_week": 13,
         "designated_return_date": "2026-12-03",
         "on_sheet": false
-      }
-    },
-    {
-      "type": "market_only_player",
-      "key": "market_only_player|00-0039384|13|anytime_td",
-      "severity": "info",
-      "player": "Tyrone Tracy Jr.",
-      "gsis_id": "00-0039384",
-      "pos": "RB",
-      "team": "NYG",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Tyrone Tracy Jr. (RB, NYG) is quoted by the market (Anytime TD rate 0.41) but has no row on the sheet (odds pulled 2026-12-03 19:03-05:00)",
-      "evidence": {
-        "stat": "anytime_td",
-        "market_mean": 0.4146332991,
-        "flag": "MKT-ONLY",
-        "n_books": 3
       }
     },
     {
@@ -2279,6 +2109,46 @@
       }
     },
     {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0033908|13",
+      "severity": "info",
+      "player": "Cooper Kupp",
+      "gsis_id": "00-0033908",
+      "pos": "WR",
+      "team": "SEA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Cooper Kupp (WR, SEA) did not practice on the latest report (Hip); projected 7.6 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-03": "LP",
+          "2026-12-04": "DNP"
+        },
+        "injury": "Hip",
+        "ppr": 7.6
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0041512|13",
+      "severity": "info",
+      "player": "Jadarian Price",
+      "gsis_id": "00-0041512",
+      "pos": "RB",
+      "team": "SEA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jadarian Price (RB, SEA) did not practice on the latest report (Knee); projected 8.3 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-03": "LP",
+          "2026-12-04": "DNP"
+        },
+        "injury": "Knee",
+        "ppr": 8.3
+      }
+    },
+    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|joe mixon|13|ps_signed",
       "severity": "info",
@@ -2355,26 +2225,6 @@
           "2026-11-07",
           "2026-11-09"
         ]
-      }
-    },
-    {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0031408|13",
-      "severity": "info",
-      "player": "Mike Evans",
-      "gsis_id": "00-0031408",
-      "pos": "WR",
-      "team": "SF",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Mike Evans (WR, SF) did not practice on the latest report (Achilles); projected 13.8 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-02": "DNP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Achilles",
-        "ppr": 13.8
       }
     },
     {
@@ -2456,26 +2306,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0040705|13",
-      "severity": "info",
-      "player": "Chimere Dike",
-      "gsis_id": "00-0040705",
-      "pos": "WR",
-      "team": "TEN",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Chimere Dike (WR, TEN) did not practice on the latest report (Shoulder); projected 9.5 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-02": "DNP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Shoulder",
-        "ppr": 9.5
-      }
-    },
-    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0038620|13",
       "severity": "info",
@@ -2554,23 +2384,21 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0033699|13",
+      "type": "market_only_player",
+      "key": "market_only_player|00-0041040|13|anytime_td",
       "severity": "info",
-      "player": "Austin Ekeler",
-      "gsis_id": "00-0033699",
-      "pos": "RB",
+      "player": "Antonio Williams",
+      "gsis_id": "00-0041040",
+      "pos": "WR",
       "team": "WAS",
       "sheet": "primary",
       "week": 13,
-      "message": "Austin Ekeler (RB, WAS) did not practice on the latest report (Knee); projected 6.4 PPR",
+      "message": "Antonio Williams (WR, WAS) is quoted by the market (Anytime TD rate 0.41) but has no row on the sheet (odds pulled 2026-12-04 18:54-05:00)",
       "evidence": {
-        "practice": {
-          "2026-12-02": "LP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Knee",
-        "ppr": 6.4
+        "stat": "anytime_td",
+        "market_mean": 0.4063643489,
+        "flag": "MKT-ONLY",
+        "n_books": 2
       }
     },
     {
@@ -2601,30 +2429,12 @@
       "team": "WAS",
       "sheet": "primary",
       "week": 13,
-      "message": "Dyami Brown (WR, WAS) on IR - designated to return 2026-12-03 - first eligible Week 13",
+      "message": "Dyami Brown (WR, WAS) on IR - designated to return 2026-12-03 - first eligible Week 13 (already on the sheet)",
       "evidence": {
         "status": "IR",
         "earliest_return_week": 13,
         "designated_return_date": "2026-12-03",
-        "on_sheet": false
-      }
-    },
-    {
-      "type": "market_only_player",
-      "key": "market_only_player|00-0036626|13|receptions",
-      "severity": "info",
-      "player": "Dyami Brown",
-      "gsis_id": "00-0036626",
-      "pos": "WR",
-      "team": "WAS",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Dyami Brown (WR, WAS) is quoted by the market (Rec 1.6) but has no row on the sheet (odds pulled 2026-12-03 19:03-05:00)",
-      "evidence": {
-        "stat": "receptions",
-        "market_mean": 1.649209847,
-        "flag": "MKT-ONLY",
-        "n_books": 3
+        "on_sheet": true
       }
     },
     {
@@ -2662,39 +2472,19 @@
         "designated_return_date": null,
         "on_sheet": true
       }
-    },
-    {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0039355|13",
-      "severity": "info",
-      "player": "Luke McCaffrey",
-      "gsis_id": "00-0039355",
-      "pos": "WR",
-      "team": "WAS",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Luke McCaffrey (WR, WAS) did not practice on the latest report (Neck); projected 1.0 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-02": "DNP",
-          "2026-12-03": "DNP"
-        },
-        "injury": "Neck",
-        "ppr": 1.0
-      }
     }
   ],
   "dismissed": [],
   "errors": [],
   "counts": {
-    "status_conflict": 2,
+    "status_conflict": 4,
     "missing_active": 5,
-    "sheet_status_stale": 10,
-    "market_proj_gap": 7,
-    "ir_return_window": 40,
+    "sheet_status_stale": 12,
+    "market_proj_gap": 3,
+    "ir_return_window": 38,
     "elevation_limit": 40,
     "unconfirmed_report": 19,
-    "dnp_but_projected": 10,
-    "market_only_player": 2
+    "dnp_but_projected": 3,
+    "market_only_player": 1
   }
 }

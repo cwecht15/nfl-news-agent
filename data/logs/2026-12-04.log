@@ -585,23 +585,26 @@
 2026-12-05 03:40:55,591 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-04.html
 2026-12-05 03:40:55,591 [INFO] afternoon: Report 2026-12-04 updated in place (pm_updated_at=2026-12-05T03:40:55+00:00)
 2026-12-05 03:40:55,592 [INFO] afternoon: Injury report refresh complete.
-2026-12-05 04:46:45,621 [INFO] afternoon: ============================================================
-2026-12-05 04:46:45,621 [INFO] afternoon: NFL News Agent - injury report refresh: 2026-12-04 (week 13, Fri)
-2026-12-05 04:46:45,621 [INFO] afternoon: ============================================================
-2026-12-05 04:46:47,196 [INFO] afternoon: Game lines via API: 9 credits, 93404 remaining (13 games, 2 changes)
-2026-12-05 04:46:47,206 [INFO] afternoon: Step 2c: Reading market lines...
-2026-12-05 04:47:00,216 [INFO] afternoon: Market lines: week 13, 14 games, 1082 player-stats, 0 changes (none); odds pulled 2026-12-04T18:54-05:00; game lines via API 2026-12-04T23:46:45-05:00
-2026-12-05 04:47:00,217 [INFO] afternoon: Step 5c: Collecting injury reports...
-2026-12-05 04:47:02,196 [INFO] collectors.injury_report_collector: Team-site injury reports: 28 with a table, 4 not posted, 0 mismatched, 0 failed; 672 rows
-2026-12-05 04:47:02,649 [INFO] collectors.injury_report_collector: RotoWire practice report: 349 rows
-2026-12-05 04:47:02,899 [INFO] collectors.injury_report_collector: NFL.com injuries: week 13, 348 rows (practice status dated 2026-12-04)
-2026-12-05 04:47:02,904 [INFO] collectors.injury_report_collector: Injury report: 3 source conflicts
-2026-12-05 04:47:02,910 [INFO] collectors.injury_report_collector: Injury week file updated: /home/runner/work/nfl-news-agent/nfl-news-agent/data/injuries/2026/wk13.json (28 teams)
-2026-12-05 04:47:02,911 [INFO] collectors.injury_report_collector: Injury report week 13: 354 players, 0 changes
-2026-12-05 04:47:02,917 [INFO] afternoon: Injury report: week 13, 354 rows (nflcom=348, rotowire=349, team_site=344), 0 changes, 3 conflicts, team sites with a table: 28
-2026-12-05 04:47:02,917 [INFO] afternoon: Step 5d: Auditing weekly projections...
-2026-12-05 04:47:03,090 [INFO] afternoon: Projection audit: 125 open alerts (error=4, info=101, warning=20), 0 dismissed
-2026-12-05 04:47:03,119 [INFO] reports.report_builder: Saved JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-04.json
-2026-12-05 04:47:03,121 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-04.html
-2026-12-05 04:47:03,121 [INFO] afternoon: Report 2026-12-04 updated in place (pm_updated_at=2026-12-05T04:47:03+00:00)
-2026-12-05 04:47:03,122 [INFO] afternoon: Injury report refresh complete.
+2026-12-05 04:48:48,231 [INFO] afternoon: ============================================================
+2026-12-05 04:48:48,231 [INFO] afternoon: NFL News Agent - game-day inactives: 2026-12-04 (week 13, Fri)
+2026-12-05 04:48:48,231 [INFO] afternoon: ============================================================
+2026-12-05 04:48:49,387 [INFO] afternoon: Game lines via API: 9 credits, 93395 remaining (13 games, 2 changes)
+2026-12-05 04:48:49,387 [INFO] afternoon: Step 2c: Reading market lines...
+2026-12-05 04:48:52,839 [INFO] afternoon: Market lines: week 13, 14 games, 1082 player-stats, 0 changes (none); odds pulled 2026-12-04T18:54-05:00; game lines via API 2026-12-04T23:48:48-05:00
+2026-12-05 04:48:52,984 [INFO] collectors.espn_transactions_collector: ESPN elevations: 2 in the last 4 days (28 parsed from 100 rows, newest row 2026-12-04); practice-squad promotions: 12
+2026-12-05 04:48:52,985 [INFO] afternoon: Step 5f: 2 practice-squad elevations from ESPN (CAR, TB)
+2026-12-05 04:48:52,985 [INFO] afternoon: Step 5f: 12 practice-squad promotions from ESPN (ARI, CHI, CLE, DAL, HOU, KC, NYG, PHI, PIT, SEA, TB)
+2026-12-05 04:48:53,329 [INFO] collectors.cbs_transactions_collector: CBS elevations: 2 not yet in ESPN (10 move rows since 2026-12-02, 409 rows on the page, newest 2026-12-04)
+2026-12-05 04:48:53,330 [INFO] afternoon: Step 5f: 2 more elevations from CBS, pending ESPN confirmation (KC)
+2026-12-05 04:48:53,449 [INFO] processing.roster_events: Saved roster state: 3134 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/state.json
+2026-12-05 04:48:53,481 [INFO] processing.roster_events: Roster step 2026-12-04: {"nflverse_transitions": 17, "nflverse_events": 5, "espn_elevations": 16, "appended": 0, "ledger": 6404, "confirmed_new": 0}
+2026-12-05 04:48:53,484 [INFO] afternoon: Elevations merged into the ledger: 0 new events
+2026-12-05 04:48:53,485 [INFO] afternoon: Step 5e: Checking game-day inactives...
+2026-12-05 04:48:53,582 [INFO] collectors.inactives_collector: Inactives week 13: 1 games polled, 2 teams published, 0 changed
+2026-12-05 04:48:53,584 [INFO] afternoon: Inactives: week 13, 1 games polled, 2 teams published, 0 newly published/changed
+2026-12-05 04:48:53,584 [INFO] afternoon: Step 5d: Auditing weekly projections...
+2026-12-05 04:48:53,718 [INFO] afternoon: Projection audit: 125 open alerts (error=4, info=101, warning=20), 0 dismissed
+2026-12-05 04:48:53,775 [INFO] reports.report_builder: Saved JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-04.json
+2026-12-05 04:48:53,777 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-04.html
+2026-12-05 04:48:53,777 [INFO] afternoon: Report 2026-12-04 updated in place (pm_updated_at=2026-12-05T04:48:53+00:00)
+2026-12-05 04:48:53,777 [INFO] afternoon: Game-day inactives run complete.
