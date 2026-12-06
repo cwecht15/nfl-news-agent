@@ -4,14 +4,31 @@
   "season": 2026,
   "week": 13,
   "sheet": "primary",
-  "generated_at": "2026-12-06T21:16:30+00:00",
+  "generated_at": "2026-12-06T22:45:30+00:00",
   "inputs": {
     "snapshot_date": "2026-12-06",
     "nflverse_date": "2026-12-06",
     "injury_week_updated": "2026-12-06T13:36:12+00:00",
-    "roster_state_updated": "2026-12-06T21:16:29+00:00"
+    "roster_state_updated": "2026-12-06T22:45:29+00:00"
   },
   "alerts": [
+    {
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0039901|13",
+      "severity": "error",
+      "player": "Keon Coleman",
+      "gsis_id": "00-0039901",
+      "pos": "WR",
+      "team": "BUF",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Keon Coleman (WR, BUF) is INACTIVE for BUF @ NE (postgame) but projected for 5.3 PPR",
+      "evidence": {
+        "game": "BUF @ NE",
+        "phase": "postgame",
+        "ppr": 5.3
+      }
+    },
     {
       "type": "inactive_but_projected",
       "key": "inactive_but_projected|00-0036410|13",
@@ -123,6 +140,23 @@
       }
     },
     {
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0040506|13",
+      "severity": "error",
+      "player": "Myles Price",
+      "gsis_id": "00-0040506",
+      "pos": "WR",
+      "team": "MIN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Myles Price (WR, MIN) is INACTIVE for CAR @ MIN (postgame) but projected for 5.1 PPR",
+      "evidence": {
+        "game": "CAR @ MIN",
+        "phase": "postgame",
+        "ppr": 5.1
+      }
+    },
+    {
       "type": "status_conflict",
       "key": "status_conflict|00-0037816|13",
       "severity": "error",
@@ -192,16 +226,16 @@
       "team": "ARZ",
       "sheet": "primary",
       "week": 13,
-      "message": "PHI@ARI: the sheet has 4.0 / 38.0, the market 1.5 / 41.5 (FP-BOTH) (odds pulled 2026-12-06 16:16:15-05:00)",
+      "message": "PHI@ARI: the sheet has 4.0 / 38.0, the market 12.5 / 63.5 (FP-BOTH) (odds pulled 2026-12-06 17:45:10-05:00)",
       "evidence": {
         "game": "PHI@ARI",
         "fp_flag": "FP-BOTH",
         "sheet_spread": 4.0,
         "sheet_ou": 38.0,
-        "market_spread": 1.5,
-        "market_total": 41.5,
-        "spread_delta": -2.5,
-        "total_delta": 3.5
+        "market_spread": 12.5,
+        "market_total": 63.5,
+        "spread_delta": 8.5,
+        "total_delta": 25.5
       }
     },
     {
@@ -214,7 +248,7 @@
       "team": "ATL",
       "sheet": "primary",
       "week": 13,
-      "message": "DET@ATL: the sheet has 6.5 / 54.0, the market 8.5 / 32.5 (FP-BOTH) (odds pulled 2026-12-06 16:16:15-05:00)",
+      "message": "DET@ATL: the sheet has 6.5 / 54.0, the market 8.5 / 32.5 (FP-BOTH) (odds pulled 2026-12-06 17:45:10-05:00)",
       "evidence": {
         "game": "DET@ATL",
         "fp_flag": "FP-BOTH",
@@ -256,7 +290,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 13,
-      "message": "JAX@CHI: the sheet has -3.0 / 42.5, the market -17.5 / 36.5 (FP-BOTH) (odds pulled 2026-12-06 16:16:15-05:00)",
+      "message": "JAX@CHI: the sheet has -3.0 / 42.5, the market -17.5 / 36.5 (FP-BOTH) (odds pulled 2026-12-06 17:45:10-05:00)",
       "evidence": {
         "game": "JAX@CHI",
         "fp_flag": "FP-BOTH",
@@ -393,7 +427,7 @@
       "team": "CLV",
       "sheet": "primary",
       "week": 13,
-      "message": "CIN@CLE: the sheet has 7.0 / 40.0, the market -16.5 / 37.5 (FP-BOTH) (odds pulled 2026-12-06 16:16:15-05:00)",
+      "message": "CIN@CLE: the sheet has 7.0 / 40.0, the market -16.5 / 37.5 (FP-BOTH) (odds pulled 2026-12-06 17:45:10-05:00)",
       "evidence": {
         "game": "CIN@CLE",
         "fp_flag": "FP-BOTH",
@@ -449,6 +483,28 @@
         "delta": 29.89769459,
         "pct": 1.261506101,
         "flag": "RED"
+      }
+    },
+    {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|DEN|13|MIA@DEN",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "MIA@DEN: the sheet has -17.0 / 36.5, the market -23.5 / 39.5 (FP-BOTH) (odds pulled 2026-12-06 17:45:10-05:00)",
+      "evidence": {
+        "game": "MIA@DEN",
+        "fp_flag": "FP-BOTH",
+        "sheet_spread": -17.0,
+        "sheet_ou": 36.5,
+        "market_spread": -23.5,
+        "market_total": 39.5,
+        "spread_delta": -6.5,
+        "total_delta": 3.0
       }
     },
     {
@@ -727,6 +783,50 @@
     },
     {
       "type": "sheet_line_stale",
+      "key": "sheet_line_stale|MIN|13|CAR@MIN",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "MIN",
+      "sheet": "primary",
+      "week": 13,
+      "message": "CAR@MIN: the sheet has -7.0 / 44.5, the market -20.5 / 40.5 (FP-BOTH) (odds pulled 2026-12-06 17:45:10-05:00)",
+      "evidence": {
+        "game": "CAR@MIN",
+        "fp_flag": "FP-BOTH",
+        "sheet_spread": -7.0,
+        "sheet_ou": 44.5,
+        "market_spread": -20.5,
+        "market_total": 40.5,
+        "spread_delta": -13.5,
+        "total_delta": -4.0
+      }
+    },
+    {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|NE|13|BUF@NE",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 13,
+      "message": "BUF@NE: the sheet has 9.0 / 44.0, the market -2.5 / 54.5 (FP-BOTH) (odds pulled 2026-12-06 17:45:10-05:00)",
+      "evidence": {
+        "game": "BUF@NE",
+        "fp_flag": "FP-BOTH",
+        "sheet_spread": 9.0,
+        "sheet_ou": 44.0,
+        "market_spread": -2.5,
+        "market_total": 54.5,
+        "spread_delta": -11.5,
+        "total_delta": 10.5
+      }
+    },
+    {
+      "type": "sheet_line_stale",
       "key": "sheet_line_stale|NO|13|GB@NO",
       "severity": "warning",
       "player": "",
@@ -735,7 +835,7 @@
       "team": "NO",
       "sheet": "primary",
       "week": 13,
-      "message": "GB@NO: the sheet has 6.0 / 43.5, the market 13.5 / 53.5 (FP-BOTH) (odds pulled 2026-12-06 16:16:15-05:00)",
+      "message": "GB@NO: the sheet has 6.0 / 43.5, the market 13.5 / 53.5 (FP-BOTH) (odds pulled 2026-12-06 17:45:10-05:00)",
       "evidence": {
         "game": "GB@NO",
         "fp_flag": "FP-BOTH",
@@ -827,7 +927,7 @@
       "team": "NYG",
       "sheet": "primary",
       "week": 13,
-      "message": "SF@NYG: the sheet has 7.5 / 47.5, the market 9.5 / 56.5 (FP-BOTH) (odds pulled 2026-12-06 16:16:15-05:00)",
+      "message": "SF@NYG: the sheet has 7.5 / 47.5, the market 9.5 / 56.5 (FP-BOTH) (odds pulled 2026-12-06 17:45:10-05:00)",
       "evidence": {
         "game": "SF@NYG",
         "fp_flag": "FP-BOTH",
@@ -3021,10 +3121,10 @@
   "dismissed": [],
   "errors": [],
   "counts": {
-    "inactive_but_projected": 4,
+    "inactive_but_projected": 6,
     "out_but_projected": 1,
     "status_conflict": 5,
-    "sheet_line_stale": 6,
+    "sheet_line_stale": 9,
     "missing_active": 6,
     "market_proj_gap": 25,
     "elevated_not_projected": 1,
