@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 13,
   "sheet": "primary",
-  "generated_at": "2026-12-06T01:14:19+00:00",
+  "generated_at": "2026-12-06T01:33:00+00:00",
   "inputs": {
     "snapshot_date": "2026-12-05",
     "nflverse_date": "2026-12-05",
     "injury_week_updated": "2026-12-06T00:29:46+00:00",
-    "roster_state_updated": "2026-12-06T01:14:19+00:00"
+    "roster_state_updated": "2026-12-06T01:33:00+00:00"
   },
   "alerts": [
     {
@@ -487,6 +487,28 @@
         "status_source": "news",
         "sheet_status": "IR",
         "ppr": 7.0
+      }
+    },
+    {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|NYG|13|SF@NYG",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 13,
+      "message": "SF@NYG: the sheet has 6.5 / 46.0, the market 7.5 / 47.0 (FP-SPREAD) (odds pulled 2026-12-05 20:32:42-05:00)",
+      "evidence": {
+        "game": "SF@NYG",
+        "fp_flag": "FP-SPREAD",
+        "sheet_spread": 6.5,
+        "sheet_ou": 46.0,
+        "market_spread": 7.5,
+        "market_total": 47.0,
+        "spread_delta": 1.0,
+        "total_delta": 1.0
       }
     },
     {
@@ -2541,6 +2563,7 @@
     "elevated_not_projected": 6,
     "sheet_status_stale": 12,
     "market_proj_gap": 3,
+    "sheet_line_stale": 1,
     "ir_return_window": 37,
     "elevation_limit": 39,
     "unconfirmed_report": 19,
