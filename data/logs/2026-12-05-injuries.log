@@ -16,3 +16,24 @@
 2026-12-05 05:29:55,065 [INFO] afternoon: Projection audit: 125 open alerts (error=4, info=101, warning=20), 0 dismissed
 2026-12-05 05:29:55,081 [WARNING] afternoon: No report for 2026-12-05 and this run is an updater, not a producer — not writing a skeleton. What it collected is saved under data/ (roster, injuries, inactives, audit) and the pages that read those files directly will show it. Run scripts/run_daily.py --date 2026-12-05 to produce the morning report.
 2026-12-05 05:29:55,081 [INFO] afternoon: Injury report refresh complete.
+2026-12-06 00:29:38,469 [INFO] afternoon: ============================================================
+2026-12-06 00:29:38,469 [INFO] afternoon: NFL News Agent - injury report refresh: 2026-12-05 (week 13, Sat)
+2026-12-06 00:29:38,469 [INFO] afternoon: ============================================================
+2026-12-06 00:29:39,782 [INFO] afternoon: Game lines via API: 9 credits, 92844 remaining (13 games, 4 changes)
+2026-12-06 00:29:39,783 [INFO] afternoon: Step 2c: Reading market lines...
+2026-12-06 00:29:43,118 [INFO] afternoon: Market lines: week 13, 14 games, 1082 player-stats, 0 changes (none); odds pulled 2026-12-04T19:02-05:00; game lines via API 2026-12-05T19:29:38-05:00
+2026-12-06 00:29:43,118 [INFO] afternoon: Step 5c: Collecting injury reports...
+2026-12-06 00:29:45,908 [INFO] collectors.injury_report_collector: Team-site injury reports: 27 with a table, 5 not posted, 0 mismatched, 0 failed; 665 rows
+2026-12-06 00:29:46,487 [INFO] collectors.injury_report_collector: RotoWire practice report: 349 rows
+2026-12-06 00:29:46,814 [INFO] collectors.injury_report_collector: NFL.com injuries: week 13, 348 rows (practice status dated 2026-12-05)
+2026-12-06 00:29:46,820 [WARNING] collectors.injury_report_collector: SEA Leonard Williams: same-source practice disagreement on 2026-12-04: FP vs LP (team_site)
+2026-12-06 00:29:46,821 [INFO] collectors.injury_report_collector: Injury report: 5 source conflicts
+2026-12-06 00:29:46,833 [INFO] collectors.injury_report_collector: Injury week file updated: /home/runner/work/nfl-news-agent/nfl-news-agent/data/injuries/2026/wk13.json (28 teams)
+2026-12-06 00:29:46,833 [INFO] collectors.injury_report_collector: Injury report week 13: 354 players, 21 changes
+2026-12-06 00:29:46,841 [INFO] afternoon: Injury report: week 13, 354 rows (nflcom=348, rotowire=349, team_site=344), 21 changes, 5 conflicts, team sites with a table: 27
+2026-12-06 00:29:46,841 [INFO] afternoon: Step 5d: Auditing weekly projections...
+2026-12-06 00:29:47,074 [INFO] afternoon: Projection audit: 123 open alerts (error=6, info=96, warning=21), 0 dismissed
+2026-12-06 00:29:47,105 [INFO] reports.report_builder: Saved JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-05.json
+2026-12-06 00:29:47,108 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-05.html
+2026-12-06 00:29:47,108 [INFO] afternoon: Report 2026-12-05 updated in place (pm_updated_at=2026-12-06T00:29:47+00:00)
+2026-12-06 00:29:47,108 [INFO] afternoon: Injury report refresh complete.
