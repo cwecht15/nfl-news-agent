@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 13,
   "sheet": "primary",
-  "generated_at": "2026-12-06T00:31:48+00:00",
+  "generated_at": "2026-12-06T01:14:19+00:00",
   "inputs": {
     "snapshot_date": "2026-12-05",
     "nflverse_date": "2026-12-05",
-    "injury_week_updated": "2026-12-05T19:14:47+00:00",
-    "roster_state_updated": "2026-12-06T00:31:47+00:00"
+    "injury_week_updated": "2026-12-06T00:29:46+00:00",
+    "roster_state_updated": "2026-12-06T01:14:19+00:00"
   },
   "alerts": [
     {
@@ -33,6 +33,28 @@
       }
     },
     {
+      "type": "out_but_projected",
+      "key": "out_but_projected|00-0037801|13|OUT",
+      "severity": "error",
+      "player": "KaVontae Turpin",
+      "gsis_id": "00-0037801",
+      "pos": "WR",
+      "team": "DAL",
+      "sheet": "primary",
+      "week": 13,
+      "message": "KaVontae Turpin (WR, DAL) is OUT (Toe) but projected for 2.7 PPR",
+      "evidence": {
+        "game_status": "OUT",
+        "injury": "Toe",
+        "practice": {
+          "2026-12-03": "DNP",
+          "2026-12-04": "DNP",
+          "2026-12-05": "DNP"
+        },
+        "ppr": 2.7
+      }
+    },
+    {
       "type": "status_conflict",
       "key": "status_conflict|00-0040730|13",
       "severity": "error",
@@ -50,6 +72,28 @@
         "ppr": 8.7,
         "slot": 2,
         "earliest_return_week": 13
+      }
+    },
+    {
+      "type": "out_but_projected",
+      "key": "out_but_projected|00-0041512|13|OUT",
+      "severity": "error",
+      "player": "Jadarian Price",
+      "gsis_id": "00-0041512",
+      "pos": "RB",
+      "team": "SEA",
+      "sheet": "primary",
+      "week": 13,
+      "message": "Jadarian Price (RB, SEA) is OUT (Knee) but projected for 8.3 PPR",
+      "evidence": {
+        "game_status": "OUT",
+        "injury": "Knee",
+        "practice": {
+          "2026-12-03": "LP",
+          "2026-12-04": "DNP",
+          "2026-12-05": "DNP"
+        },
+        "ppr": 8.3
       }
     },
     {
@@ -248,16 +292,16 @@
       "team": "CLV",
       "sheet": "primary",
       "week": 13,
-      "message": "Jerry Jeudy (WR, CLV) Rec Yds: we project 37.3, the market implies 24.8 (odds pulled 2026-12-04 19:02-05:00)",
+      "message": "Jerry Jeudy (WR, CLV) Rec Yds: we project 40.2, the market implies 26.7 (odds pulled 2026-12-05 19:36-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
           "rec_yds"
         ],
-        "ours": 37.3,
-        "market_mean": 24.78483347,
-        "delta": -12.51516653,
-        "pct": -0.3355272527,
+        "ours": 40.2,
+        "market_mean": 26.73286382,
+        "delta": -13.46713618,
+        "pct": -0.3350033876,
         "flag": "RED"
       }
     },
@@ -446,30 +490,8 @@
       }
     },
     {
-      "type": "sheet_line_stale",
-      "key": "sheet_line_stale|NYG|13|SF@NYG",
-      "severity": "warning",
-      "player": "",
-      "gsis_id": null,
-      "pos": "",
-      "team": "NYG",
-      "sheet": "primary",
-      "week": 13,
-      "message": "SF@NYG: the sheet has 6.5 / 46.0, the market 7.5 / 46.5 (FP-SPREAD) (odds pulled 2026-12-05 19:31:29-05:00)",
-      "evidence": {
-        "game": "SF@NYG",
-        "fp_flag": "FP-SPREAD",
-        "sheet_spread": 6.5,
-        "sheet_ou": 46.0,
-        "market_spread": 7.5,
-        "market_total": 46.5,
-        "spread_delta": 1.0,
-        "total_delta": 0.5
-      }
-    },
-    {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0036309|13|receptions",
+      "key": "market_proj_gap|00-0036309|13|rec_yds",
       "severity": "warning",
       "player": "Darnell Mooney",
       "gsis_id": "00-0036309",
@@ -477,17 +499,17 @@
       "team": "NYG",
       "sheet": "primary",
       "week": 13,
-      "message": "Darnell Mooney (WR, NYG) Rec: we project 3.5, the market implies 1.8 (also Rec Yds) (odds pulled 2026-12-04 19:02-05:00)",
+      "message": "Darnell Mooney (WR, NYG) Rec Yds: we project 43.9, the market implies 23.3 (also Rec) (odds pulled 2026-12-05 19:36-05:00)",
       "evidence": {
-        "stat": "receptions",
+        "stat": "rec_yds",
         "stats": [
           "rec_yds",
           "receptions"
         ],
-        "ours": 3.5,
-        "market_mean": 1.839122473,
-        "delta": -1.660877527,
-        "pct": -0.4745364363,
+        "ours": 43.9,
+        "market_mean": 23.34813483,
+        "delta": -20.55186517,
+        "pct": -0.4681518262,
         "flag": "RED"
       }
     },
@@ -557,16 +579,16 @@
       "team": "TEN",
       "sheet": "primary",
       "week": 13,
-      "message": "Elic Ayomanor (WR, TEN) Rec Yds: we project 46.3, the market implies 30.0 (odds pulled 2026-12-04 19:02-05:00)",
+      "message": "Elic Ayomanor (WR, TEN) Rec Yds: we project 46.8, the market implies 30.0 (odds pulled 2026-12-05 19:36-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
           "rec_yds"
         ],
-        "ours": 46.3,
-        "market_mean": 30.04641497,
-        "delta": -16.25358503,
-        "pct": -0.3510493526,
+        "ours": 46.8,
+        "market_mean": 29.9912687,
+        "delta": -16.8087313,
+        "pct": -0.3591609252,
         "flag": "RED"
       }
     },
@@ -1043,26 +1065,6 @@
           "2026-10-08",
           "2026-10-17"
         ]
-      }
-    },
-    {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0037801|13",
-      "severity": "info",
-      "player": "KaVontae Turpin",
-      "gsis_id": "00-0037801",
-      "pos": "WR",
-      "team": "DAL",
-      "sheet": "primary",
-      "week": 13,
-      "message": "KaVontae Turpin (WR, DAL) did not practice on the latest report (Toe); projected 2.7 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-03": "DNP",
-          "2026-12-04": "DNP"
-        },
-        "injury": "Toe",
-        "ppr": 2.7
       }
     },
     {
@@ -2204,46 +2206,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0033908|13",
-      "severity": "info",
-      "player": "Cooper Kupp",
-      "gsis_id": "00-0033908",
-      "pos": "WR",
-      "team": "SEA",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Cooper Kupp (WR, SEA) did not practice on the latest report (Hip); projected 7.6 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-03": "LP",
-          "2026-12-04": "DNP"
-        },
-        "injury": "Hip",
-        "ppr": 7.6
-      }
-    },
-    {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0041512|13",
-      "severity": "info",
-      "player": "Jadarian Price",
-      "gsis_id": "00-0041512",
-      "pos": "RB",
-      "team": "SEA",
-      "sheet": "primary",
-      "week": 13,
-      "message": "Jadarian Price (RB, SEA) did not practice on the latest report (Knee); projected 8.3 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-03": "LP",
-          "2026-12-04": "DNP"
-        },
-        "injury": "Knee",
-        "ppr": 8.3
-      }
-    },
-    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|joe mixon|13|ps_signed",
       "severity": "info",
@@ -2489,10 +2451,10 @@
       "team": "WAS",
       "sheet": "primary",
       "week": 13,
-      "message": "Antonio Williams (WR, WAS) is quoted by the market (Anytime TD rate 0.41) but has no row on the sheet (odds pulled 2026-12-04 19:02-05:00)",
+      "message": "Antonio Williams (WR, WAS) is quoted by the market (Anytime TD rate 0.41) but has no row on the sheet (odds pulled 2026-12-05 19:36-05:00)",
       "evidence": {
         "stat": "anytime_td",
-        "market_mean": 0.4063643489,
+        "market_mean": 0.4068259081,
         "flag": "MKT-ONLY",
         "n_books": 2
       }
@@ -2574,15 +2536,14 @@
   "errors": [],
   "counts": {
     "status_conflict": 4,
+    "out_but_projected": 2,
     "missing_active": 5,
     "elevated_not_projected": 6,
     "sheet_status_stale": 12,
     "market_proj_gap": 3,
-    "sheet_line_stale": 1,
     "ir_return_window": 37,
     "elevation_limit": 39,
     "unconfirmed_report": 19,
-    "dnp_but_projected": 3,
     "market_only_player": 1
   }
 }
