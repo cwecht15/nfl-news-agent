@@ -15,38 +15,38 @@
         "at": "2026-12-01T07:19:57-05:00"
       },
       "current": {
-        "spread_home": -6.5,
+        "spread_home": -6.0,
         "total": 51.5,
-        "home_ml": -278.5,
-        "away_ml": 224.5,
+        "home_ml": -266.5,
+        "away_ml": 219.0,
         "n_books": 41,
-        "at": "2026-12-07T11:01:51-05:00"
+        "at": "2026-12-07T19:09:35-05:00"
       },
       "best": {
-        "home_spread": "-6 (-111)",
-        "away_spread": "+6.5 (-104)",
-        "over": "51.5 (-101)",
-        "under": "52 (-110)",
-        "home_ml": "-244",
-        "away_ml": "250"
+        "home_spread": "-5.5 (-120)",
+        "away_spread": "+6.5 (-108)",
+        "over": "50.5 (-114)",
+        "under": "51.5 (-110)",
+        "home_ml": "-238",
+        "away_ml": "235"
       },
       "sharp": {
         "book": "pinnacle",
-        "spread_home": -6.5,
+        "spread_home": -6.0,
         "total": 51.5,
-        "home_ml": -258.0,
-        "home_p": 0.701
+        "home_ml": -266.0,
+        "home_p": 0.707
       },
       "sheet": {
         "spread_home": -7.0,
         "ou": 51.5,
-        "fp_spread_delta": 0.5,
+        "fp_spread_delta": 1.0,
         "fp_total_delta": 0.0,
-        "fp_flag": ""
+        "fp_flag": "FP-SPREAD"
       },
       "implied": {
-        "home": 29.0,
-        "away": 22.5
+        "home": 28.8,
+        "away": 22.8
       },
       "history": [
         {
@@ -184,6 +184,14 @@
           "away_ml": 224.5,
           "n_books": 41,
           "at": "2026-12-07T11:01:51-05:00"
+        },
+        {
+          "spread_home": -6.0,
+          "total": 51.5,
+          "home_ml": -266.5,
+          "away_ml": 219.0,
+          "n_books": 41,
+          "at": "2026-12-07T19:09:35-05:00"
         }
       ]
     },
@@ -88323,6 +88331,7 @@
     }
   },
   "flags_seen": {
+    "sheet_drift|DAL@SEA": "FP-SPREAD",
     "market_only|00-0037157|anytime_td": true,
     "market_only|00-0040126|anytime_td": true,
     "market_only|00-0033537|anytime_td": true,
@@ -88341,19 +88350,42 @@
     "market_only|00-0027973|pass_tds": true,
     "market_only|00-0027973|rush_yds": true
   },
-  "changes": [],
-  "changes_seen_at": "2026-12-07T16:01:52+00:00",
-  "pull_log": [
+  "changes": [
     {
-      "pulled_at": "2026-12-03T19:03-05:00",
-      "props_pull_id": "2026-12-03T23:57:19+00:00",
-      "seen_at": "2026-12-04T11:42:57+00:00",
-      "changes": [],
-      "source": "api",
-      "games_at": "2026-12-04T06:42:57-05:00",
-      "credits_used": 9,
-      "credits_remaining": 96131
+      "type": "spread_move",
+      "team": "SEA",
+      "player": "",
+      "gsis_id": "",
+      "pos": "",
+      "stat": "",
+      "stat_label": "",
+      "game": "DAL@SEA",
+      "basis": "since the previous pull",
+      "ours": null,
+      "old": -6.5,
+      "new": -6.0,
+      "magnitude": 1.0,
+      "message": "**DAL@SEA** SEA -6 (was -6.5) — 0.5 toward DAL"
     },
+    {
+      "type": "sheet_drift",
+      "team": "SEA",
+      "player": "",
+      "gsis_id": "",
+      "pos": "",
+      "stat": "",
+      "stat_label": "",
+      "game": "DAL@SEA",
+      "basis": "vs the sheet",
+      "ours": null,
+      "old": -7.0,
+      "new": -6.0,
+      "magnitude": 1.0,
+      "message": "**DAL@SEA**: your sheet has -7 / 51.5, market -6 / 51.5 (FP-SPREAD)"
+    }
+  ],
+  "changes_seen_at": "2026-12-08T00:09:35+00:00",
+  "pull_log": [
     {
       "pulled_at": "2026-12-03T19:03-05:00",
       "props_pull_id": "2026-12-03T23:57:19+00:00",
@@ -97668,6 +97700,49 @@
       "changes": [],
       "source": "sheet",
       "games_at": "2026-12-07T11:01:51-05:00"
+    },
+    {
+      "pulled_at": "2026-12-06T19:33-05:00",
+      "props_pull_id": "2026-12-07T00:33:01+00:00",
+      "seen_at": "2026-12-08T00:09:35+00:00",
+      "changes": [
+        {
+          "type": "spread_move",
+          "team": "SEA",
+          "player": "",
+          "gsis_id": "",
+          "pos": "",
+          "stat": "",
+          "stat_label": "",
+          "game": "DAL@SEA",
+          "basis": "since the previous pull",
+          "ours": null,
+          "old": -6.5,
+          "new": -6.0,
+          "magnitude": 1.0,
+          "message": "**DAL@SEA** SEA -6 (was -6.5) — 0.5 toward DAL"
+        },
+        {
+          "type": "sheet_drift",
+          "team": "SEA",
+          "player": "",
+          "gsis_id": "",
+          "pos": "",
+          "stat": "",
+          "stat_label": "",
+          "game": "DAL@SEA",
+          "basis": "vs the sheet",
+          "ours": null,
+          "old": -7.0,
+          "new": -6.0,
+          "magnitude": 1.0,
+          "message": "**DAL@SEA**: your sheet has -7 / 51.5, market -6 / 51.5 (FP-SPREAD)"
+        }
+      ],
+      "source": "api",
+      "games_at": "2026-12-07T19:09:35-05:00",
+      "credits_used": 9,
+      "credits_remaining": 89809
     }
   ],
   "pull": {
@@ -97675,11 +97750,11 @@
     "props_pull_id": "2026-12-07T00:33:01+00:00",
     "week_reported": 13,
     "stale_reason": "",
-    "age_hours": 15.5,
-    "games_at": "2026-12-07T11:01:51-05:00",
+    "age_hours": 23.6,
+    "games_at": "2026-12-07T19:09:35-05:00",
     "games_source": "api",
     "games_age_hours": 0.0,
     "games_stale_reason": ""
   },
-  "updated_at": "2026-12-07T16:01:52+00:00"
+  "updated_at": "2026-12-08T00:09:35+00:00"
 }
