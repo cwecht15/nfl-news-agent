@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 14,
   "sheet": "primary",
-  "generated_at": "2026-12-10T01:45:35+00:00",
+  "generated_at": "2026-12-10T02:28:45+00:00",
   "inputs": {
     "snapshot_date": "2026-12-09",
     "nflverse_date": "2026-12-09",
-    "injury_week_updated": "2026-12-09T06:07:16+00:00",
-    "roster_state_updated": "2026-12-10T01:45:35+00:00"
+    "injury_week_updated": "2026-12-10T01:43:48+00:00",
+    "roster_state_updated": "2026-12-10T02:28:45+00:00"
   },
   "alerts": [
     {
@@ -216,16 +216,16 @@
       "team": "DET",
       "sheet": "primary",
       "week": 14,
-      "message": "Sione Vaki (RB, DET) Anytime TD rate: we project 0.20, the market implies 1.01 (odds pulled 2026-12-09 15:06-05:00)",
+      "message": "Sione Vaki (RB, DET) Anytime TD rate: we project 0.20, the market implies 1.01 (odds pulled 2026-12-09 20:42-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
           "anytime_td"
         ],
         "ours": 0.2,
-        "market_mean": 1.01472852,
-        "delta": 0.8147285198,
-        "pct": 4.073642599,
+        "market_mean": 1.014726887,
+        "delta": 0.8147268872,
+        "pct": 4.073634436,
         "flag": "RED"
       }
     },
@@ -245,6 +245,31 @@
         "status_source": "nflverse",
         "sheet_status": "PS",
         "ppr": 0.3
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040583|14|rush_yds",
+      "severity": "warning",
+      "player": "Woody Marks",
+      "gsis_id": "00-0040583",
+      "pos": "RB",
+      "team": "HST",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Woody Marks (RB, HST) Rush Yds: we project 36.4, the market implies 61.1 (also Rush Att, Rush+Rec Yds) (odds pulled 2026-12-09 20:42-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "rush_att",
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 36.4,
+        "market_mean": 61.07139067,
+        "delta": 24.67139067,
+        "pct": 0.6777854579,
+        "flag": "RED"
       }
     },
     {
@@ -353,16 +378,16 @@
       "team": "MIA",
       "sheet": "primary",
       "week": 14,
-      "message": "Jaylen Wright (RB, MIA) Anytime TD rate: we project 0.05, the market implies 0.36 (odds pulled 2026-12-09 15:06-05:00)",
+      "message": "Jaylen Wright (RB, MIA) Anytime TD rate: we project 0.05, the market implies 0.47 (odds pulled 2026-12-09 20:42-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
           "anytime_td"
         ],
         "ours": 0.05,
-        "market_mean": 0.3610518519,
-        "delta": 0.3110518519,
-        "pct": 6.221037038,
+        "market_mean": 0.4744241758,
+        "delta": 0.4244241758,
+        "pct": 8.488483517,
         "flag": "RED"
       }
     },
@@ -2188,10 +2213,10 @@
       "team": "WAS",
       "sheet": "primary",
       "week": 14,
-      "message": "Marcus Mariota (QB, WAS) is quoted by the market (Anytime TD rate 0.29) but has no row on the sheet (odds pulled 2026-12-09 15:06-05:00)",
+      "message": "Marcus Mariota (QB, WAS) is quoted by the market (Anytime TD rate 0.29) but has no row on the sheet (odds pulled 2026-12-09 20:42-05:00)",
       "evidence": {
         "stat": "anytime_td",
-        "market_mean": 0.28581425,
+        "market_mean": 0.2858139449,
         "flag": "MKT-ONLY",
         "n_books": 2
       }
@@ -2204,7 +2229,7 @@
     "status_conflict": 3,
     "sheet_status_stale": 12,
     "sheet_line_stale": 2,
-    "market_proj_gap": 2,
+    "market_proj_gap": 3,
     "ir_return_window": 33,
     "elevation_limit": 32,
     "unconfirmed_report": 21,
