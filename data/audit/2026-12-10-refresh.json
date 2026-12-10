@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 14,
   "sheet": "primary",
-  "generated_at": "2026-12-10T18:42:19+00:00",
+  "generated_at": "2026-12-10T23:59:37+00:00",
   "inputs": {
     "snapshot_date": "2026-12-10",
     "nflverse_date": "2026-12-10",
-    "injury_week_updated": "2026-12-10T18:42:19+00:00",
-    "roster_state_updated": "2026-12-10T18:42:17+00:00"
+    "injury_week_updated": "2026-12-10T23:59:37+00:00",
+    "roster_state_updated": "2026-12-10T23:59:34+00:00"
   },
   "alerts": [
     {
@@ -30,26 +30,6 @@
         "ppr": 9.3,
         "slot": 1,
         "earliest_return_week": 18
-      }
-    },
-    {
-      "type": "status_conflict",
-      "key": "status_conflict|00-0036182|14",
-      "severity": "error",
-      "player": "Nick Westbrook-Ikhine",
-      "gsis_id": "00-0036182",
-      "pos": "WR",
-      "team": "IND",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Nick Westbrook-Ikhine (WR, IND) is projected Active (0.5 PPR) but roster status is FA (since 2026-12-10)",
-      "evidence": {
-        "roster_status": "FA",
-        "status_source": "nflverse",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.5,
-        "slot": 1,
-        "earliest_return_week": null
       }
     },
     {
@@ -167,6 +147,24 @@
       }
     },
     {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0035406|14",
+      "severity": "warning",
+      "player": "Lil'Jordan Humphrey",
+      "gsis_id": "00-0035406",
+      "pos": "WR",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Lil'Jordan Humphrey (WR, DEN) sheet Status is ACTIVE but roster says FA",
+      "evidence": {
+        "roster_status": "FA",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
       "type": "market_proj_gap",
       "key": "market_proj_gap|00-0039364|14|anytime_td",
       "severity": "warning",
@@ -176,42 +174,37 @@
       "team": "DET",
       "sheet": "primary",
       "week": 14,
-      "message": "Sione Vaki (RB, DET) Anytime TD rate: we project 0.20, the market implies 1.02 (odds pulled 2026-12-10 08:01-05:00)",
+      "message": "Sione Vaki (RB, DET) Anytime TD rate: we project 0.19, the market implies 1.01 (odds pulled 2026-12-10 16:07-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
           "anytime_td"
         ],
-        "ours": 0.2,
-        "market_mean": 1.017723355,
-        "delta": 0.8177233554,
-        "pct": 4.088616777,
+        "ours": 0.19,
+        "market_mean": 1.014970459,
+        "delta": 0.8249704588,
+        "pct": 4.341949783,
         "flag": "RED"
       }
     },
     {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0040583|14|rush_yds",
+      "type": "status_conflict",
+      "key": "status_conflict|00-0036182|14",
       "severity": "warning",
-      "player": "Woody Marks",
-      "gsis_id": "00-0040583",
-      "pos": "RB",
-      "team": "HST",
+      "player": "Nick Westbrook-Ikhine",
+      "gsis_id": "00-0036182",
+      "pos": "WR",
+      "team": "IND",
       "sheet": "primary",
       "week": 14,
-      "message": "Woody Marks (RB, HST) Rush Yds: we project 36.4, the market implies 61.1 (also Rush Att, Rush+Rec Yds) (odds pulled 2026-12-10 08:01-05:00)",
+      "message": "Nick Westbrook-Ikhine (WR, IND) is projected Active (0.5 PPR) but roster status is PS (since 2026-12-10)",
       "evidence": {
-        "stat": "rush_yds",
-        "stats": [
-          "rush_att",
-          "rush_rec_yds",
-          "rush_yds"
-        ],
-        "ours": 36.4,
-        "market_mean": 61.07139067,
-        "delta": 24.67139067,
-        "pct": 0.6777854579,
-        "flag": "RED"
+        "roster_status": "PS",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.5,
+        "slot": 1,
+        "earliest_return_week": null
       }
     },
     {
@@ -302,16 +295,16 @@
       "team": "MIA",
       "sheet": "primary",
       "week": 14,
-      "message": "Jaylen Wright (RB, MIA) Anytime TD rate: we project 0.05, the market implies 0.47 (odds pulled 2026-12-10 08:01-05:00)",
+      "message": "Jaylen Wright (RB, MIA) Anytime TD rate: we project 0.05, the market implies 0.43 (odds pulled 2026-12-10 16:07-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
           "anytime_td"
         ],
         "ours": 0.05,
-        "market_mean": 0.4744241758,
-        "delta": 0.4244241758,
-        "pct": 8.488483517,
+        "market_mean": 0.4261171091,
+        "delta": 0.3761171091,
+        "pct": 7.522342182,
         "flag": "RED"
       }
     },
@@ -333,6 +326,53 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "WR",
         "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041489|14|rec_yds",
+      "severity": "warning",
+      "player": "Germie Bernard",
+      "gsis_id": "00-0041489",
+      "pos": "WR",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Germie Bernard (WR, PIT) Rec Yds: we project 35.9, the market implies 23.1 (odds pulled 2026-12-10 16:07-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 35.9,
+        "market_mean": 23.11383459,
+        "delta": -12.78616541,
+        "pct": -0.3561605963,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0037228|14|rush_rec_yds",
+      "severity": "warning",
+      "player": "Jaylen Warren",
+      "gsis_id": "00-0037228",
+      "pos": "RB",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Jaylen Warren (RB, PIT) Rush+Rec Yds: we project 134.2, the market implies 89.4 (also Rush Yds) (odds pulled 2026-12-10 16:07-05:00)",
+      "evidence": {
+        "stat": "rush_rec_yds",
+        "stats": [
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 134.2,
+        "market_mean": 89.44103306,
+        "delta": -44.75896694,
+        "pct": -0.3335243438,
+        "flag": "RED"
       }
     },
     {
@@ -511,6 +551,26 @@
       }
     },
     {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0036970|14",
+      "severity": "info",
+      "player": "Kyle Pitts",
+      "gsis_id": "00-0036970",
+      "pos": "TE",
+      "team": "ATL",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Kyle Pitts (TE, ATL) did not practice on the latest report (Foot); projected 7.2 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-09": "LP",
+          "2026-12-10": "DNP"
+        },
+        "injury": "Foot",
+        "ppr": 7.2
+      }
+    },
+    {
       "type": "ir_return_window",
       "key": "ir_return_window|00-0033945|14",
       "severity": "info",
@@ -627,6 +687,26 @@
           "source": "news:The Athletic NFL"
         },
         "days_pending": 39
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0036550|14",
+      "severity": "info",
+      "player": "Rashod Bateman",
+      "gsis_id": "00-0036550",
+      "pos": "WR",
+      "team": "BLT",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Rashod Bateman (WR, BLT) did not practice on the latest report (Illness); projected 7.0 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-09": "DNP",
+          "2026-12-10": "DNP"
+        },
+        "injury": "Illness",
+        "ppr": 7.0
       }
     },
     {
@@ -875,6 +955,26 @@
       }
     },
     {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0040784|14",
+      "severity": "info",
+      "player": "Quinshon Judkins",
+      "gsis_id": "00-0040784",
+      "pos": "RB",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Quinshon Judkins (RB, CLV) did not practice on the latest report (Concussion); projected 12.6 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-09": "DNP",
+          "2026-12-10": "DNP"
+        },
+        "injury": "Concussion",
+        "ppr": 12.6
+      }
+    },
+    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0037842|14",
       "severity": "info",
@@ -1079,6 +1179,26 @@
       }
     },
     {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0039139|14",
+      "severity": "info",
+      "player": "Jahmyr Gibbs",
+      "gsis_id": "00-0039139",
+      "pos": "RB",
+      "team": "DET",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Jahmyr Gibbs (RB, DET) did not practice on the latest report (Ankle); projected 27.7 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-09": "DNP",
+          "2026-12-10": "DNP"
+        },
+        "injury": "Ankle",
+        "ppr": 27.7
+      }
+    },
+    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0038600|14",
       "severity": "info",
@@ -1195,6 +1315,26 @@
       }
     },
     {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0038090|14",
+      "severity": "info",
+      "player": "Skyy Moore",
+      "gsis_id": "00-0038090",
+      "pos": "WR",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Skyy Moore (WR, GB) did not practice on the latest report (Rib); projected 0.9 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-09": "DNP",
+          "2026-12-10": "DNP"
+        },
+        "injury": "Rib",
+        "ppr": 0.9
+      }
+    },
+    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0036241|14",
       "severity": "info",
@@ -1278,26 +1418,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0038977|14",
-      "severity": "info",
-      "player": "Tank Dell",
-      "gsis_id": "00-0038977",
-      "pos": "WR",
-      "team": "HST",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Tank Dell (WR, HST) did not practice on the latest report (Shoulder); projected 10.2 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-09": "DNP",
-          "2026-12-10": "DNP"
-        },
-        "injury": "Shoulder",
-        "ppr": 10.2
-      }
-    },
-    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|ed dodds|14|ps_signed",
       "severity": "info",
@@ -1334,6 +1454,47 @@
         "earliest_return_week": 7,
         "designated_return_date": "2026-12-10",
         "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0036182|14",
+      "severity": "info",
+      "player": "Nick Westbrook-Ikhine",
+      "gsis_id": "00-0036182",
+      "pos": "WR",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Nick Westbrook-Ikhine (WR, IND) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-09-26",
+          "2026-10-03",
+          "2026-10-10",
+          "2026-11-10"
+        ]
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0038394|14",
+      "severity": "info",
+      "player": "Will Mallory",
+      "gsis_id": "00-0038394",
+      "pos": "TE",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Will Mallory (TE, IND) did not practice on the latest report (Hamstring); projected 0.9 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-09": "DNP",
+          "2026-12-10": "DNP"
+        },
+        "injury": "Hamstring",
+        "ppr": 0.9
       }
     },
     {
@@ -1597,6 +1758,26 @@
       }
     },
     {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0040311|14",
+      "severity": "info",
+      "player": "Theo Wease Jr.",
+      "gsis_id": "00-0040311",
+      "pos": "WR",
+      "team": "LAC",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Theo Wease Jr. (WR, LAC) did not practice on the latest report (Groin); projected 0.3 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-09": "LP",
+          "2026-12-10": "DNP"
+        },
+        "injury": "Groin",
+        "ppr": 0.3
+      }
+    },
+    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|carter runyon's|14|ir_designated_return",
       "severity": "info",
@@ -1715,6 +1896,26 @@
           "2026-12-05",
           "2026-12-07"
         ]
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0040198|14",
+      "severity": "info",
+      "player": "Ollie Gordon II",
+      "gsis_id": "00-0040198",
+      "pos": "RB",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Ollie Gordon II (RB, MIA) did not practice on the latest report (Ankle); projected 13.0 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-09": "DNP",
+          "2026-12-10": "DNP"
+        },
+        "injury": "Ankle",
+        "ppr": 13.0
       }
     },
     {
@@ -1874,26 +2075,6 @@
           "2026-10-17",
           "2026-10-19"
         ]
-      }
-    },
-    {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0033906|14",
-      "severity": "info",
-      "player": "Alvin Kamara",
-      "gsis_id": "00-0033906",
-      "pos": "RB",
-      "team": "NO",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Alvin Kamara (RB, NO) did not practice on the latest report (Not injury related (rest)); projected 3.8 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-09": "DNP",
-          "2026-12-10": "DNP"
-        },
-        "injury": "Not injury related (rest)",
-        "ppr": 3.8
       }
     },
     {
@@ -2152,6 +2333,26 @@
       }
     },
     {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0039265|14",
+      "severity": "info",
+      "player": "Gabe Hall",
+      "gsis_id": "00-0039265",
+      "pos": "DL",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Gabe Hall (DL, PHI) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-11-21",
+          "2026-11-23",
+          "2026-11-25"
+        ]
+      }
+    },
+    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|hollywood brown|14|released",
       "severity": "info",
@@ -2170,28 +2371,6 @@
           "source": "news:SBN Eagles (Bleeding Green Nation)"
         },
         "days_pending": 27
-      }
-    },
-    {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0041162|14",
-      "severity": "info",
-      "player": "Mason Reiger",
-      "gsis_id": "00-0041162",
-      "pos": "LB",
-      "team": "PHI",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Mason Reiger (LB, PHI) has used 5/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 5,
-        "elevation_dates": [
-          "2026-10-31",
-          "2026-11-25",
-          "2026-11-27",
-          "2026-12-05",
-          "2026-12-07"
-        ]
       }
     },
     {
@@ -2394,6 +2573,26 @@
           "2026-11-07",
           "2026-11-09"
         ]
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0031408|14",
+      "severity": "info",
+      "player": "Mike Evans",
+      "gsis_id": "00-0031408",
+      "pos": "WR",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Mike Evans (WR, SF) did not practice on the latest report (Achilles); projected 13.8 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-09": "DNP",
+          "2026-12-10": "DNP"
+        },
+        "injury": "Achilles",
+        "ppr": 13.8
       }
     },
     {
@@ -2623,10 +2822,10 @@
       "team": "WAS",
       "sheet": "primary",
       "week": 14,
-      "message": "Marcus Mariota (QB, WAS) is quoted by the market (Anytime TD rate 0.28) but has no row on the sheet (odds pulled 2026-12-10 08:01-05:00)",
+      "message": "Marcus Mariota (QB, WAS) is quoted by the market (Anytime TD rate 0.28) but has no row on the sheet (odds pulled 2026-12-10 16:07-05:00)",
       "evidence": {
         "stat": "anytime_td",
-        "market_mean": 0.279632494,
+        "market_mean": 0.2795852549,
         "flag": "MKT-ONLY",
         "n_books": 2
       }
@@ -2636,13 +2835,13 @@
   "errors": [],
   "counts": {
     "status_conflict": 5,
-    "sheet_status_stale": 6,
+    "sheet_status_stale": 7,
     "missing_active": 6,
-    "market_proj_gap": 3,
+    "market_proj_gap": 4,
     "ir_return_window": 39,
-    "elevation_limit": 49,
+    "elevation_limit": 50,
+    "dnp_but_projected": 9,
     "unconfirmed_report": 21,
-    "dnp_but_projected": 2,
     "market_only_player": 1
   }
 }
