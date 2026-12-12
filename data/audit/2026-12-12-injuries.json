@@ -4,80 +4,14 @@
   "season": 2026,
   "week": 14,
   "sheet": "primary",
-  "generated_at": "2026-12-12T10:46:08+00:00",
+  "generated_at": "2026-12-12T11:52:44+00:00",
   "inputs": {
-    "snapshot_date": "2026-12-11",
-    "nflverse_date": "2026-12-11",
-    "injury_week_updated": "2026-12-12T10:46:08+00:00",
-    "roster_state_updated": "2026-12-11T12:22:36+00:00"
+    "snapshot_date": "2026-12-12",
+    "nflverse_date": "2026-12-12",
+    "injury_week_updated": "2026-12-12T11:52:44+00:00",
+    "roster_state_updated": "2026-12-12T11:29:37+00:00"
   },
   "alerts": [
-    {
-      "type": "out_but_projected",
-      "key": "out_but_projected|00-0040784|14|OUT",
-      "severity": "error",
-      "player": "Quinshon Judkins",
-      "gsis_id": "00-0040784",
-      "pos": "RB",
-      "team": "CLV",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Quinshon Judkins (RB, CLV) is OUT (Concussion) but projected for 12.3 PPR",
-      "evidence": {
-        "game_status": "OUT",
-        "injury": "Concussion",
-        "practice": {
-          "2026-12-09": "DNP",
-          "2026-12-10": "DNP",
-          "2026-12-11": "DNP"
-        },
-        "ppr": 12.3
-      }
-    },
-    {
-      "type": "out_but_projected",
-      "key": "out_but_projected|00-0038090|14|OUT",
-      "severity": "error",
-      "player": "Skyy Moore",
-      "gsis_id": "00-0038090",
-      "pos": "WR",
-      "team": "GB",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Skyy Moore (WR, GB) is OUT (Rib) but projected for 0.9 PPR",
-      "evidence": {
-        "game_status": "OUT",
-        "injury": "Rib",
-        "practice": {
-          "2026-12-09": "DNP",
-          "2026-12-10": "DNP",
-          "2026-12-11": "DNP"
-        },
-        "ppr": 0.9
-      }
-    },
-    {
-      "type": "out_but_projected",
-      "key": "out_but_projected|00-0038394|14|OUT",
-      "severity": "error",
-      "player": "Will Mallory",
-      "gsis_id": "00-0038394",
-      "pos": "TE",
-      "team": "IND",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Will Mallory (TE, IND) is OUT (Hamstring) but projected for 0.9 PPR",
-      "evidence": {
-        "game_status": "OUT",
-        "injury": "Hamstring",
-        "practice": {
-          "2026-12-09": "DNP",
-          "2026-12-10": "DNP",
-          "2026-12-11": "DNP"
-        },
-        "ppr": 0.9
-      }
-    },
     {
       "type": "status_conflict",
       "key": "status_conflict|00-0041579|14",
@@ -88,11 +22,11 @@
       "team": "MIA",
       "sheet": "primary",
       "week": 14,
-      "message": "Seydou Traore (TE, MIA) is projected Active (0.3 PPR) but roster status is IR (since 2026-12-11); eligible Wk 18",
+      "message": "Seydou Traore (TE, MIA) is marked IR on the sheet but still projected (0.3 PPR); roster status is IR",
       "evidence": {
         "roster_status": "IR",
         "status_source": "nflverse",
-        "sheet_status": "ACTIVE",
+        "sheet_status": "IR",
         "ppr": 0.3,
         "slot": 3,
         "earliest_return_week": 18
@@ -108,14 +42,34 @@
       "team": "NYG",
       "sheet": "primary",
       "week": 14,
-      "message": "Tyrone Tracy Jr. (RB, NYG) is projected Active (6.8 PPR) but roster status is IR (since 2026-12-11); eligible Wk 13",
+      "message": "Tyrone Tracy Jr. (RB, NYG) is marked IR on the sheet but still projected (6.2 PPR); roster status is IR",
       "evidence": {
         "roster_status": "IR",
         "status_source": "nflverse",
-        "sheet_status": "ACTIVE",
-        "ppr": 6.8,
+        "sheet_status": "IR",
+        "ppr": 6.2,
         "slot": 4,
         "earliest_return_week": 13
+      }
+    },
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0038555|14",
+      "severity": "error",
+      "player": "Tank Bigsby",
+      "gsis_id": "00-0038555",
+      "pos": "RB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Tank Bigsby (RB, PHI) is marked IR on the sheet but still projected (4.8 PPR); roster status is IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "IR",
+        "ppr": 4.8,
+        "slot": 3,
+        "earliest_return_week": 9
       }
     },
     {
@@ -155,46 +109,6 @@
       }
     },
     {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0039917|14",
-      "severity": "warning",
-      "player": "Michael Penix Jr.",
-      "gsis_id": "00-0039917",
-      "pos": "QB",
-      "team": "ATL",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Michael Penix Jr. (QB, ATL) sheet Status is ACTIVE but roster says IR",
-      "evidence": {
-        "roster_status": "IR",
-        "status_source": "nflverse",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.0
-      }
-    },
-    {
-      "type": "out_but_projected",
-      "key": "out_but_projected|00-0036550|14|D",
-      "severity": "warning",
-      "player": "Rashod Bateman",
-      "gsis_id": "00-0036550",
-      "pos": "WR",
-      "team": "BLT",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Rashod Bateman (WR, BLT) is Doubtful (Illness) but projected for 6.8 PPR",
-      "evidence": {
-        "game_status": "D",
-        "injury": "Illness",
-        "practice": {
-          "2026-12-09": "DNP",
-          "2026-12-10": "DNP",
-          "2026-12-11": "DNP"
-        },
-        "ppr": 6.8
-      }
-    },
-    {
       "type": "missing_active",
       "key": "missing_active|00-0041342|14",
       "severity": "warning",
@@ -212,42 +126,6 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "WR",
         "status_abbr": "A01"
-      }
-    },
-    {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0035406|14",
-      "severity": "warning",
-      "player": "Lil'Jordan Humphrey",
-      "gsis_id": "00-0035406",
-      "pos": "WR",
-      "team": "DEN",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Lil'Jordan Humphrey (WR, DEN) sheet Status is ACTIVE but roster says FA",
-      "evidence": {
-        "roster_status": "FA",
-        "status_source": "official",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.0
-      }
-    },
-    {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0035685|14",
-      "severity": "warning",
-      "player": "David Montgomery",
-      "gsis_id": "00-0035685",
-      "pos": "RB",
-      "team": "HST",
-      "sheet": "primary",
-      "week": 14,
-      "message": "David Montgomery (RB, HST) sheet Status is ACTIVE but roster says IR",
-      "evidence": {
-        "roster_status": "IR",
-        "status_source": "nflverse",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.0
       }
     },
     {
@@ -291,24 +169,6 @@
       }
     },
     {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0041550|14",
-      "severity": "warning",
-      "player": "Brenen Thompson",
-      "gsis_id": "00-0041550",
-      "pos": "WR",
-      "team": "LAC",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Brenen Thompson (WR, LAC) sheet Status is ACTIVE but roster says IR",
-      "evidence": {
-        "roster_status": "IR",
-        "status_source": "nflverse",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.0
-      }
-    },
-    {
       "type": "missing_active",
       "key": "missing_active|00-0039391|14",
       "severity": "warning",
@@ -329,25 +189,39 @@
       }
     },
     {
-      "type": "out_but_projected",
-      "key": "out_but_projected|00-0040198|14|D",
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0041326|14",
       "severity": "warning",
-      "player": "Ollie Gordon II",
-      "gsis_id": "00-0040198",
+      "player": "CJ Donaldson",
+      "gsis_id": "00-0041326",
       "pos": "RB",
-      "team": "MIA",
+      "team": "NO",
       "sheet": "primary",
       "week": 14,
-      "message": "Ollie Gordon II (RB, MIA) is Doubtful (Ankle) but projected for 13.0 PPR",
+      "message": "CJ Donaldson (RB, NO) sheet Status is ACTIVE but roster says IR",
       "evidence": {
-        "game_status": "D",
-        "injury": "Ankle",
-        "practice": {
-          "2026-12-09": "DNP",
-          "2026-12-10": "DNP",
-          "2026-12-11": "DNP"
-        },
-        "ppr": 13.0
+        "roster_status": "IR",
+        "status_source": "ourlads",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0038979|14",
+      "severity": "warning",
+      "player": "Cedric Tillman",
+      "gsis_id": "00-0038979",
+      "pos": "WR",
+      "team": "NO",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Cedric Tillman (WR, NO) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "nflverse",
+        "sheet_status": "PS",
+        "ppr": 0.0
       }
     },
     {
@@ -415,46 +289,6 @@
         "delta": -35.99799369,
         "pct": -0.3532678478,
         "flag": "RED"
-      }
-    },
-    {
-      "type": "sheet_line_stale",
-      "key": "sheet_line_stale|SEA|14|NYG@SEA",
-      "severity": "warning",
-      "player": "",
-      "gsis_id": null,
-      "pos": "",
-      "team": "SEA",
-      "sheet": "primary",
-      "week": 14,
-      "message": "NYG@SEA: the sheet has -8.0 / 40.0, the market -9.5 / 39.5 (FP-SPREAD) (odds pulled 2026-12-12 05:45:54-05:00)",
-      "evidence": {
-        "game": "NYG@SEA",
-        "fp_flag": "FP-SPREAD",
-        "sheet_spread": -8.0,
-        "sheet_ou": 40.0,
-        "market_spread": -9.5,
-        "market_total": 39.5,
-        "spread_delta": -1.5,
-        "total_delta": -0.5
-      }
-    },
-    {
-      "type": "sheet_status_stale",
-      "key": "sheet_status_stale|00-0041512|14",
-      "severity": "warning",
-      "player": "Jadarian Price",
-      "gsis_id": "00-0041512",
-      "pos": "RB",
-      "team": "SEA",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Jadarian Price (RB, SEA) sheet Status is ACTIVE but roster says IR",
-      "evidence": {
-        "roster_status": "IR",
-        "status_source": "nflverse",
-        "sheet_status": "ACTIVE",
-        "ppr": 0.0
       }
     },
     {
@@ -1902,27 +1736,6 @@
       }
     },
     {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0038979|14",
-      "severity": "info",
-      "player": "Cedric Tillman",
-      "gsis_id": "00-0038979",
-      "pos": "WR",
-      "team": "NO",
-      "sheet": "primary",
-      "week": 14,
-      "message": "Cedric Tillman (WR, NO) has used 4/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 4,
-        "elevation_dates": [
-          "2026-10-10",
-          "2026-10-17",
-          "2026-10-19",
-          "2026-10-24"
-        ]
-      }
-    },
-    {
       "type": "ir_return_window",
       "key": "ir_return_window|00-0041390|14",
       "severity": "info",
@@ -2009,7 +1822,7 @@
       "team": "NYG",
       "sheet": "primary",
       "week": 14,
-      "message": "Malik Nabers (WR, NYG) did not practice on the latest report (Heel/Finger); projected 12.5 PPR",
+      "message": "Malik Nabers (WR, NYG) did not practice on the latest report (Heel/Finger); projected 11.9 PPR",
       "evidence": {
         "practice": {
           "2026-12-09": "LP",
@@ -2017,7 +1830,7 @@
           "2026-12-11": "DNP"
         },
         "injury": "Heel/Finger",
-        "ppr": 12.5
+        "ppr": 11.9
       }
     },
     {
@@ -2635,14 +2448,12 @@
   "dismissed": [],
   "errors": [],
   "counts": {
-    "out_but_projected": 5,
-    "status_conflict": 2,
-    "sheet_status_stale": 7,
+    "status_conflict": 3,
+    "sheet_status_stale": 4,
     "missing_active": 6,
     "market_proj_gap": 2,
-    "sheet_line_stale": 1,
     "ir_return_window": 40,
-    "elevation_limit": 47,
+    "elevation_limit": 46,
     "unconfirmed_report": 20,
     "dnp_but_projected": 1,
     "market_only_player": 1
