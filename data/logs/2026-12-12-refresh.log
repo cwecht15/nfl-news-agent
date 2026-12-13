@@ -1,0 +1,24 @@
+2026-12-13 00:02:54,270 [INFO] afternoon: ============================================================
+2026-12-13 00:02:54,270 [INFO] afternoon: NFL News Agent - on-demand refresh: 2026-12-12 (week 14, Sat)
+2026-12-13 00:02:54,270 [INFO] afternoon: ============================================================
+2026-12-13 00:02:54,475 [INFO] collectors.espn_transactions_collector: ESPN elevations: 12 in the last 4 days (15 parsed from 100 rows, newest row 2026-12-12); practice-squad promotions: 16
+2026-12-13 00:02:54,475 [INFO] afternoon: Step 5f: 12 practice-squad elevations from ESPN (CHI, CLE, DET, GB, HOU, IND, NO)
+2026-12-13 00:02:54,475 [INFO] afternoon: Step 5f: 16 practice-squad promotions from ESPN (ATL, CLE, DET, HOU, MIA, SEA, SF, TB)
+2026-12-13 00:02:55,142 [INFO] collectors.cbs_transactions_collector: CBS elevations: 25 not yet in ESPN (43 move rows since 2026-12-10, 466 rows on the page, newest 2026-12-12)
+2026-12-13 00:02:55,143 [INFO] afternoon: Step 5f: 25 more elevations from CBS, pending ESPN confirmation (ATL, BAL, HOU, LAC, LAR, LV, MIA, MIN, NE, NYJ, PHI, SEA, SF, TEN, WAS)
+2026-12-13 00:02:55,144 [INFO] afternoon: Step 5b: Updating roster events/state...
+2026-12-13 00:02:55,184 [INFO] collectors.nflverse_roster_collector: Fetching nflverse roster: https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv
+2026-12-13 00:02:55,448 [INFO] collectors.nflverse_roster_collector: nflverse roster: 3100 rows (1010601 bytes)
+2026-12-13 00:02:55,458 [WARNING] collectors.nflverse_roster_collector: nflverse: unknown reserve abbr 'A01' (status RES) — treating as IR
+2026-12-13 00:02:55,461 [WARNING] collectors.nflverse_roster_collector: nflverse: unknown reserve abbr 'R33' (status RES) — treating as IR
+2026-12-13 00:02:55,468 [INFO] collectors.nflverse_roster_collector: nflverse normalize: 2 rows without gsis_id skipped, 0 duplicate gsis rows
+2026-12-13 00:02:55,493 [INFO] collectors.nflverse_roster_collector: Saved nflverse snapshot: 3098 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/nflverse/2026-12-12.json
+2026-12-13 00:02:55,671 [INFO] processing.roster_events: Saved roster state: 3141 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/state.json
+2026-12-13 00:02:55,722 [INFO] processing.roster_events: Roster step 2026-12-12: {"nflverse_transitions": 25, "nflverse_events": 24, "espn_elevations": 53, "appended": 37, "ledger": 6911, "confirmed_new": 0}
+2026-12-13 00:02:55,727 [INFO] afternoon: Roster events: 37 new (appended=37, confirmed_new=0, espn_elevations=53, ledger=6911, nflverse_events=24, nflverse_transitions=25, status={'ACT': 1704, 'EXE': 1, 'FA': 432, 'IR': 338, 'NFI': 5, 'PS': 603, 'PUP': 14, 'RET': 21, 'SUS': 4, 'UNKNOWN': 19}); state covers 3141 players
+2026-12-13 00:02:55,728 [INFO] afternoon: Step 5d: Auditing weekly projections...
+2026-12-13 00:02:56,452 [INFO] afternoon: Projection audit: 135 open alerts (error=3, info=112, warning=20), 0 dismissed
+2026-12-13 00:02:56,513 [INFO] reports.report_builder: Saved JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-12.json
+2026-12-13 00:02:56,514 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-12.html
+2026-12-13 00:02:56,514 [INFO] afternoon: Report 2026-12-12 updated in place (pm_updated_at=2026-12-13T00:02:56+00:00)
+2026-12-13 00:02:56,514 [INFO] afternoon: Refresh complete (elevations, roster).
