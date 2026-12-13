@@ -4,14 +4,36 @@
   "season": 2026,
   "week": 14,
   "sheet": "primary",
-  "generated_at": "2026-12-12T12:32:28+00:00",
+  "generated_at": "2026-12-13T00:47:25+00:00",
   "inputs": {
     "snapshot_date": "2026-12-12",
     "nflverse_date": "2026-12-12",
-    "injury_week_updated": "2026-12-12T11:52:44+00:00",
-    "roster_state_updated": "2026-12-12T12:32:27+00:00"
+    "injury_week_updated": "2026-12-13T00:04:28+00:00",
+    "roster_state_updated": "2026-12-13T00:47:25+00:00"
   },
   "alerts": [
+    {
+      "type": "out_but_projected",
+      "key": "out_but_projected|00-0038606|14|OUT",
+      "severity": "error",
+      "player": "Parker Washington",
+      "gsis_id": "00-0038606",
+      "pos": "WR",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Parker Washington (WR, JAX) is OUT (Shoulder) but projected for 0.4 PPR",
+      "evidence": {
+        "game_status": "OUT",
+        "injury": "Shoulder",
+        "practice": {
+          "2026-12-10": "LP",
+          "2026-12-11": "LP",
+          "2026-12-12": "LP"
+        },
+        "ppr": 0.4
+      }
+    },
     {
       "type": "status_conflict",
       "key": "status_conflict|00-0041579|14",
@@ -109,6 +131,24 @@
       }
     },
     {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0035710|14",
+      "severity": "warning",
+      "player": "Daniel Jones",
+      "gsis_id": "00-0035710",
+      "pos": "QB",
+      "team": "ATL",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Daniel Jones (QB, ATL) was elevated from the practice squad (2026-12-12) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-12-12"
+        ],
+        "elevations_used": 0
+      }
+    },
+    {
       "type": "missing_active",
       "key": "missing_active|00-0041342|14",
       "severity": "warning",
@@ -126,6 +166,60 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "WR",
         "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0040241|14",
+      "severity": "warning",
+      "player": "Dominic Lovett",
+      "gsis_id": "00-0040241",
+      "pos": "WR",
+      "team": "DET",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Dominic Lovett (WR, DET) was elevated from the practice squad (2026-12-12) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-12-12"
+        ],
+        "elevations_used": 1
+      }
+    },
+    {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0040352|14",
+      "severity": "warning",
+      "player": "Coleman Owen",
+      "gsis_id": "00-0040352",
+      "pos": "WR",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Coleman Owen (WR, GB) was elevated from the practice squad (2026-12-12) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-12-12"
+        ],
+        "elevations_used": 2
+      }
+    },
+    {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0036232|14",
+      "severity": "warning",
+      "player": "Harrison Bryant",
+      "gsis_id": "00-0036232",
+      "pos": "TE",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Harrison Bryant (TE, IND) was elevated from the practice squad (2026-12-12) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-12-12"
+        ],
+        "elevations_used": 1
       }
     },
     {
@@ -189,6 +283,64 @@
       }
     },
     {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0040461|14",
+      "severity": "warning",
+      "player": "Luke Grimm",
+      "gsis_id": "00-0040461",
+      "pos": "WR",
+      "team": "LAC",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Luke Grimm (WR, LAC) was elevated from the practice squad (2026-12-12) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-12-12"
+        ],
+        "elevations_used": 0
+      }
+    },
+    {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0037487|14",
+      "severity": "warning",
+      "player": "Deven Thompkins",
+      "gsis_id": "00-0037487",
+      "pos": "WR",
+      "team": "LV",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Deven Thompkins (WR, LV) was elevated from the practice squad (2026-12-12) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-12-12"
+        ],
+        "elevations_used": 1
+      }
+    },
+    {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|MIA|14|CHI@MIA",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 14,
+      "message": "CHI@MIA: the sheet has 15.5 / 40.5, the market 16.5 / 40.5 (FP-SPREAD) (odds pulled 2026-12-12 19:04:16-05:00)",
+      "evidence": {
+        "game": "CHI@MIA",
+        "fp_flag": "FP-SPREAD",
+        "sheet_spread": 15.5,
+        "sheet_ou": 40.5,
+        "market_spread": 16.5,
+        "market_total": 40.5,
+        "spread_delta": 1.0,
+        "total_delta": 0.0
+      }
+    },
+    {
       "type": "sheet_status_stale",
       "key": "sheet_status_stale|00-0041326|14",
       "severity": "warning",
@@ -222,6 +374,24 @@
         "status_source": "nflverse",
         "sheet_status": "PS",
         "ppr": 0.0
+      }
+    },
+    {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0038740|14",
+      "severity": "warning",
+      "player": "Jalen Cropper",
+      "gsis_id": "00-0038740",
+      "pos": "WR",
+      "team": "NO",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Jalen Cropper (WR, NO) was elevated from the practice squad (2026-12-12) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-12-12"
+        ],
+        "elevations_used": 2
       }
     },
     {
@@ -309,6 +479,24 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "WR",
         "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "elevated_not_projected",
+      "key": "elevated_not_projected|00-0041176|14",
+      "severity": "warning",
+      "player": "Jaden Bradley",
+      "gsis_id": "00-0041176",
+      "pos": "WR",
+      "team": "WAS",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Jaden Bradley (WR, WAS) was elevated from the practice squad (2026-12-12) but has no row on the sheet",
+      "evidence": {
+        "elevation_dates": [
+          "2026-12-12"
+        ],
+        "elevations_used": 2
       }
     },
     {
@@ -462,7 +650,8 @@
           "2026-11-21",
           "2026-11-23",
           "2026-11-28",
-          "2026-11-30"
+          "2026-11-30",
+          "2026-12-12"
         ]
       }
     },
@@ -715,6 +904,26 @@
         "earliest_return_week": 14,
         "designated_return_date": null,
         "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0039843|14",
+      "severity": "info",
+      "player": "Qadir Ismail",
+      "gsis_id": "00-0039843",
+      "pos": "TE",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Qadir Ismail (TE, CHI) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-12-05",
+          "2026-12-07",
+          "2026-12-12"
+        ]
       }
     },
     {
@@ -1063,13 +1272,14 @@
       "team": "GB",
       "sheet": "primary",
       "week": 14,
-      "message": "Mazi Smith (DL, GB) has used 3/3 elevations - must be signed to the 53 to play again",
+      "message": "Mazi Smith (DL, GB) has used 4/3 elevations - must be signed to the 53 to play again",
       "evidence": {
-        "elevations_used": 3,
+        "elevations_used": 4,
         "elevation_dates": [
           "2026-10-03",
           "2026-12-05",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-12"
         ]
       }
     },
@@ -1115,6 +1325,26 @@
       }
     },
     {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0040049|14",
+      "severity": "info",
+      "player": "Josh Kelly",
+      "gsis_id": "00-0040049",
+      "pos": "WR",
+      "team": "HST",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Josh Kelly (WR, HST) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-12-05",
+          "2026-12-07",
+          "2026-12-12"
+        ]
+      }
+    },
+    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|kenneth murray|14|ps_elevated",
       "severity": "info",
@@ -1133,6 +1363,26 @@
           "source": "cbs_transactions"
         },
         "days_pending": 70
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0041277|14",
+      "severity": "info",
+      "player": "Davon Booth",
+      "gsis_id": "00-0041277",
+      "pos": "RB",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Davon Booth (RB, IND) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-11-28",
+          "2026-11-30",
+          "2026-12-12"
+        ]
       }
     },
     {
@@ -1409,7 +1659,8 @@
           "2026-11-28",
           "2026-11-30",
           "2026-12-05",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-12"
         ]
       }
     },
@@ -1533,7 +1784,8 @@
         "elevation_dates": [
           "2026-10-10",
           "2026-11-07",
-          "2026-11-09"
+          "2026-11-09",
+          "2026-12-12"
         ]
       }
     },
@@ -1572,7 +1824,8 @@
           "2026-11-28",
           "2026-11-30",
           "2026-12-05",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-12"
         ]
       }
     },
@@ -1751,6 +2004,26 @@
         "earliest_return_week": 14,
         "designated_return_date": null,
         "on_sheet": false
+      }
+    },
+    {
+      "type": "elevation_limit",
+      "key": "elevation_limit|00-0039725|14",
+      "severity": "info",
+      "player": "Jayden Price",
+      "gsis_id": "00-0039725",
+      "pos": "DB",
+      "team": "NO",
+      "sheet": "primary",
+      "week": 14,
+      "message": "Jayden Price (DB, NO) has used 3/3 elevations - must be signed to the 53 to play again",
+      "evidence": {
+        "elevations_used": 3,
+        "elevation_dates": [
+          "2026-12-05",
+          "2026-12-07",
+          "2026-12-12"
+        ]
       }
     },
     {
@@ -2386,7 +2659,8 @@
         "elevation_dates": [
           "2026-10-24",
           "2026-12-05",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-12"
         ]
       }
     },
@@ -2448,12 +2722,15 @@
   "dismissed": [],
   "errors": [],
   "counts": {
+    "out_but_projected": 1,
     "status_conflict": 3,
     "sheet_status_stale": 4,
+    "elevated_not_projected": 8,
     "missing_active": 6,
+    "sheet_line_stale": 1,
     "market_proj_gap": 2,
     "ir_return_window": 40,
-    "elevation_limit": 46,
+    "elevation_limit": 50,
     "unconfirmed_report": 20,
     "dnp_but_projected": 1,
     "market_only_player": 1
