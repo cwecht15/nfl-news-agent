@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 15,
   "sheet": "primary",
-  "generated_at": "2026-12-16T21:17:14+00:00",
+  "generated_at": "2026-12-16T22:01:44+00:00",
   "inputs": {
     "snapshot_date": "2026-12-16",
     "nflverse_date": "2026-12-16",
     "injury_week_updated": "2026-12-16T09:39:35+00:00",
-    "roster_state_updated": "2026-12-16T21:17:14+00:00"
+    "roster_state_updated": "2026-12-16T22:01:44+00:00"
   },
   "alerts": [
     {
@@ -53,6 +53,29 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0037263|15|anytime_td",
+      "severity": "warning",
+      "player": "Tyler Allgeier",
+      "gsis_id": "00-0037263",
+      "pos": "RB",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Tyler Allgeier (RB, ARZ) Anytime TD rate: we project 0.29, the market implies 0.59 (odds pulled 2026-12-16 16:16-05:00)",
+      "evidence": {
+        "stat": "anytime_td",
+        "stats": [
+          "anytime_td"
+        ],
+        "ours": 0.29,
+        "market_mean": 0.5906642306,
+        "delta": 0.3006642306,
+        "pct": 1.036773209,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "missing_active",
       "key": "missing_active|00-0036816|15",
       "severity": "warning",
@@ -82,7 +105,7 @@
       "team": "BUF",
       "sheet": "primary",
       "week": 15,
-      "message": "Josh Allen (QB, BUF) Rush Yds: we project 34.5, the market implies 47.0 (odds pulled 2026-12-16 15:06-05:00)",
+      "message": "Josh Allen (QB, BUF) Rush Yds: we project 34.5, the market implies 47.0 (odds pulled 2026-12-16 16:16-05:00)",
       "evidence": {
         "stat": "rush_yds",
         "stats": [
@@ -105,7 +128,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 15,
-      "message": "Kyle Monangai (RB, CHI) Rush Yds: we project 82.4, the market implies 46.4 (also Anytime TD rate, Rush Att, Rush+Rec Yds) (odds pulled 2026-12-16 15:06-05:00)",
+      "message": "Kyle Monangai (RB, CHI) Rush Yds: we project 82.4, the market implies 46.4 (also Anytime TD rate, Rush Att, Rush+Rec Yds) (odds pulled 2026-12-16 16:16-05:00)",
       "evidence": {
         "stat": "rush_yds",
         "stats": [
@@ -335,7 +358,7 @@
       "team": "NO",
       "sheet": "primary",
       "week": 15,
-      "message": "Spencer Rattler (QB, NO) INT: we project 1.10, the market implies 0.75 (odds pulled 2026-12-16 15:06-05:00)",
+      "message": "Spencer Rattler (QB, NO) INT: we project 1.10, the market implies 0.75 (odds pulled 2026-12-16 16:16-05:00)",
       "evidence": {
         "stat": "ints",
         "stats": [
@@ -378,7 +401,7 @@
       "team": "TB",
       "sheet": "primary",
       "week": 15,
-      "message": "Josh Williams (RB, TB) Anytime TD rate: we project 0.02, the market implies 0.42 (odds pulled 2026-12-16 15:06-05:00)",
+      "message": "Josh Williams (RB, TB) Anytime TD rate: we project 0.02, the market implies 0.42 (odds pulled 2026-12-16 16:16-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -401,7 +424,7 @@
       "team": "TB",
       "sheet": "primary",
       "week": 15,
-      "message": "Sean Tucker (RB, TB) Anytime TD rate: we project 0.11, the market implies 0.76 (odds pulled 2026-12-16 15:06-05:00)",
+      "message": "Sean Tucker (RB, TB) Anytime TD rate: we project 0.11, the market implies 0.76 (odds pulled 2026-12-16 16:16-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -3011,8 +3034,8 @@
   "errors": [],
   "counts": {
     "status_conflict": 2,
+    "market_proj_gap": 6,
     "missing_active": 6,
-    "market_proj_gap": 5,
     "sheet_status_stale": 8,
     "sheet_line_stale": 1,
     "ir_return_window": 50,
