@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 15,
   "sheet": "primary",
-  "generated_at": "2026-12-16T09:39:36+00:00",
+  "generated_at": "2026-12-17T01:57:23+00:00",
   "inputs": {
     "snapshot_date": "2026-12-16",
     "nflverse_date": "2026-12-16",
-    "injury_week_updated": "2026-12-16T09:39:35+00:00",
-    "roster_state_updated": "2026-12-16T09:39:33+00:00"
+    "injury_week_updated": "2026-12-17T01:57:23+00:00",
+    "roster_state_updated": "2026-12-17T01:57:19+00:00"
   },
   "alerts": [
     {
@@ -22,12 +22,12 @@
       "team": "ARZ",
       "sheet": "primary",
       "week": 15,
-      "message": "Jeremiyah Love (RB, ARZ) is marked IR on the sheet but still projected (9.9 PPR); roster status is IR",
+      "message": "Jeremiyah Love (RB, ARZ) is marked IR on the sheet but still projected (9.8 PPR); roster status is IR",
       "evidence": {
         "roster_status": "IR",
         "status_source": "nflverse",
         "sheet_status": "IR",
-        "ppr": 9.9,
+        "ppr": 9.8,
         "slot": 1,
         "earliest_return_week": 13
       }
@@ -42,14 +42,31 @@
       "team": "MIA",
       "sheet": "primary",
       "week": 15,
-      "message": "Malik Willis (QB, MIA) is marked IR on the sheet but still projected (13.1 PPR); roster status is IR",
+      "message": "Malik Willis (QB, MIA) is marked IR on the sheet but still projected (14.0 PPR); roster status is IR",
       "evidence": {
         "roster_status": "IR",
         "status_source": "nflverse",
         "sheet_status": "IR",
-        "ppr": 13.1,
+        "ppr": 14.0,
         "slot": 1,
         "earliest_return_week": 14
+      }
+    },
+    {
+      "type": "wrong_team",
+      "key": "wrong_team|00-0041314|15|GB",
+      "severity": "error",
+      "player": "Tanner Arkin",
+      "gsis_id": "00-0041314",
+      "pos": "TE",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Tanner Arkin (TE) is on the NE sheet but the roster has him on GB",
+      "evidence": {
+        "sheet_team": "NE",
+        "roster_team": "GB",
+        "status_source": "official"
       }
     },
     {
@@ -62,16 +79,16 @@
       "team": "ARZ",
       "sheet": "primary",
       "week": 15,
-      "message": "Tyler Allgeier (RB, ARZ) Anytime TD rate: we project 0.28, the market implies 0.91 (odds pulled 2026-12-15 09:07-05:00)",
+      "message": "Tyler Allgeier (RB, ARZ) Anytime TD rate: we project 0.29, the market implies 0.59 (odds pulled 2026-12-16 16:16-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
           "anytime_td"
         ],
-        "ours": 0.28,
-        "market_mean": 0.9103806023,
-        "delta": 0.6303806023,
-        "pct": 2.251359294,
+        "ours": 0.29,
+        "market_mean": 0.5906642306,
+        "delta": 0.3006642306,
+        "pct": 1.036773209,
         "flag": "RED"
       }
     },
@@ -105,16 +122,16 @@
       "team": "BUF",
       "sheet": "primary",
       "week": 15,
-      "message": "Josh Allen (QB, BUF) Rush Yds: we project 34.3, the market implies 48.5 (odds pulled 2026-12-15 09:07-05:00)",
+      "message": "Josh Allen (QB, BUF) Rush Yds: we project 34.5, the market implies 47.0 (odds pulled 2026-12-16 16:16-05:00)",
       "evidence": {
         "stat": "rush_yds",
         "stats": [
           "rush_yds"
         ],
-        "ours": 34.3,
-        "market_mean": 48.54653605,
-        "delta": 14.24653605,
-        "pct": 0.4153509053,
+        "ours": 34.5,
+        "market_mean": 47.01703795,
+        "delta": 12.51703795,
+        "pct": 0.3628126941,
         "flag": "RED"
       }
     },
@@ -128,7 +145,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 15,
-      "message": "Kyle Monangai (RB, CHI) Rush Yds: we project 82.8, the market implies 46.4 (also Anytime TD rate, Rush Att, Rush+Rec Yds) (odds pulled 2026-12-15 09:07-05:00)",
+      "message": "Kyle Monangai (RB, CHI) Rush Yds: we project 82.4, the market implies 46.4 (also Anytime TD rate, Rush Att, Rush+Rec Yds) (odds pulled 2026-12-16 16:16-05:00)",
       "evidence": {
         "stat": "rush_yds",
         "stats": [
@@ -137,10 +154,10 @@
           "rush_rec_yds",
           "rush_yds"
         ],
-        "ours": 82.8,
-        "market_mean": 46.37111306,
-        "delta": -36.42888694,
-        "pct": -0.4399624026,
+        "ours": 82.4,
+        "market_mean": 46.371511,
+        "delta": -36.028489,
+        "pct": -0.4372389441,
         "flag": "RED"
       }
     },
@@ -182,6 +199,42 @@
     },
     {
       "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0038996|15",
+      "severity": "warning",
+      "player": "Tucker Kraft",
+      "gsis_id": "00-0038996",
+      "pos": "TE",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Tucker Kraft (TE, GB) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0036232|15",
+      "severity": "warning",
+      "player": "Harrison Bryant",
+      "gsis_id": "00-0036232",
+      "pos": "TE",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Harrison Bryant (TE, IND) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "official",
+        "sheet_status": "PS",
+        "ppr": 0.1
+      }
+    },
+    {
+      "type": "sheet_status_stale",
       "key": "sheet_status_stale|00-0036841|15",
       "severity": "warning",
       "player": "Austin Trammell",
@@ -208,9 +261,9 @@
       "team": "KC",
       "sheet": "primary",
       "week": 15,
-      "message": "Harrison Butker (K, KC) is on the active roster but has no row on the sheet (OurLads KO #1)",
+      "message": "Harrison Butker (K, KC) is on the active roster but has no row on the sheet (OurLads KO #2)",
       "evidence": {
-        "ourlads_depth": 1,
+        "ourlads_depth": 2,
         "ourlads_pos": "KO",
         "ourlads_stale": false,
         "nflverse_status": "ACT",
@@ -278,6 +331,24 @@
     },
     {
       "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039754|15",
+      "severity": "warning",
+      "player": "Devin Culp",
+      "gsis_id": "00-0039754",
+      "pos": "TE",
+      "team": "MIN",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Devin Culp (TE, MIN) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "official",
+        "sheet_status": "PS",
+        "ppr": 0.6
+      }
+    },
+    {
+      "type": "sheet_status_stale",
       "key": "sheet_status_stale|00-0040215|15",
       "severity": "warning",
       "player": "Gavin Bartholomew",
@@ -291,6 +362,24 @@
         "roster_status": "IR",
         "status_source": "ourlads",
         "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0041314|15",
+      "severity": "warning",
+      "player": "Tanner Arkin",
+      "gsis_id": "00-0041314",
+      "pos": "TE",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Tanner Arkin (TE, NE) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "official",
+        "sheet_status": "PS",
         "ppr": 0.0
       }
     },
@@ -331,6 +420,49 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0039376|15|ints",
+      "severity": "warning",
+      "player": "Spencer Rattler",
+      "gsis_id": "00-0039376",
+      "pos": "QB",
+      "team": "NO",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Spencer Rattler (QB, NO) INT: we project 1.10, the market implies 0.75 (odds pulled 2026-12-16 16:16-05:00)",
+      "evidence": {
+        "stat": "ints",
+        "stats": [
+          "ints"
+        ],
+        "ours": 1.1,
+        "market_mean": 0.7455608428,
+        "delta": -0.3544391572,
+        "pct": -0.3222174156,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0041145|15",
+      "severity": "warning",
+      "player": "Dominic Zvada",
+      "gsis_id": "00-0041145",
+      "pos": "K",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Dominic Zvada (K, NYG) is on the active roster but has no row on the sheet (OurLads KO #1)",
+      "evidence": {
+        "ourlads_depth": 1,
+        "ourlads_pos": "KO",
+        "ourlads_stale": false,
+        "nflverse_status": "ACT",
+        "depth_chart_position": "K",
+        "status_abbr": "A01"
+      }
+    },
+    {
       "type": "missing_active",
       "key": "missing_active|00-0035662|15",
       "severity": "warning",
@@ -348,6 +480,92 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "WR",
         "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0035594|15",
+      "severity": "warning",
+      "player": "Travis Homer",
+      "gsis_id": "00-0035594",
+      "pos": "RB",
+      "team": "PIT",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Travis Homer (RB, PIT) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040429|15|anytime_td",
+      "severity": "warning",
+      "player": "Josh Williams",
+      "gsis_id": "00-0040429",
+      "pos": "RB",
+      "team": "TB",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Josh Williams (RB, TB) Anytime TD rate: we project 0.02, the market implies 0.42 (odds pulled 2026-12-16 16:16-05:00)",
+      "evidence": {
+        "stat": "anytime_td",
+        "stats": [
+          "anytime_td"
+        ],
+        "ours": 0.02,
+        "market_mean": 0.4230421508,
+        "delta": 0.4030421508,
+        "pct": 20.15210754,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0038951|15|anytime_td",
+      "severity": "warning",
+      "player": "Sean Tucker",
+      "gsis_id": "00-0038951",
+      "pos": "RB",
+      "team": "TB",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Sean Tucker (RB, TB) Anytime TD rate: we project 0.11, the market implies 0.76 (odds pulled 2026-12-16 16:16-05:00)",
+      "evidence": {
+        "stat": "anytime_td",
+        "stats": [
+          "anytime_td"
+        ],
+        "ours": 0.11,
+        "market_mean": 0.7579086825,
+        "delta": 0.6479086825,
+        "pct": 5.890078932,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|TEN|15|IND@TEN",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 15,
+      "message": "IND@TEN: the sheet has 0.0 / 48.0, the market 1.0 / 48.0 (FP-SPREAD) (odds pulled 2026-12-16 20:48:29-05:00)",
+      "evidence": {
+        "game": "IND@TEN",
+        "fp_flag": "FP-SPREAD",
+        "sheet_spread": 0.0,
+        "sheet_ou": 48.0,
+        "market_spread": 1.0,
+        "market_total": 48.0,
+        "spread_delta": 1.0,
+        "total_delta": 0.0
       }
     },
     {
@@ -424,6 +642,24 @@
           "2026-11-28",
           "2026-11-30"
         ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0037746|15",
+      "severity": "info",
+      "player": "Brian Robinson",
+      "gsis_id": "00-0037746",
+      "pos": "RB",
+      "team": "ATL",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Brian Robinson (RB, ATL) on IR - designated to return 2026-12-16 - first eligible Week 14 (already on the sheet)",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 14,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": true
       }
     },
     {
@@ -623,6 +859,26 @@
       }
     },
     {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0040363|15",
+      "severity": "info",
+      "player": "Keleki Latu",
+      "gsis_id": "00-0040363",
+      "pos": "TE",
+      "team": "BUF",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Keleki Latu (TE, BUF) did not practice on the latest report (Thumb); projected 0.4 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-15": "DNP",
+          "2026-12-16": "DNP"
+        },
+        "injury": "Thumb",
+        "ppr": 0.4
+      }
+    },
+    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|nintendo wii|15|released",
       "severity": "info",
@@ -758,6 +1014,24 @@
     },
     {
       "type": "ir_return_window",
+      "key": "ir_return_window|00-0038136|15",
+      "severity": "info",
+      "player": "Coby Bryant",
+      "gsis_id": "00-0038136",
+      "pos": "DB",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Coby Bryant (DB, CHI) on IR - designated to return 2026-12-16 - first eligible Week 5",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 5,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
       "key": "ir_return_window|00-0041170|15",
       "severity": "info",
       "player": "Hayden Large",
@@ -784,11 +1058,11 @@
       "team": "CIN",
       "sheet": "primary",
       "week": 15,
-      "message": "Oren Burks (LB, CIN) on IR - first eligible Week 15",
+      "message": "Oren Burks (LB, CIN) on IR - designated to return 2026-12-16 - first eligible Week 15",
       "evidence": {
         "status": "IR",
         "earliest_return_week": 15,
-        "designated_return_date": null,
+        "designated_return_date": "2026-12-16",
         "on_sheet": false
       }
     },
@@ -1051,6 +1325,24 @@
       }
     },
     {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039362|15",
+      "severity": "info",
+      "player": "Giovanni Manu",
+      "gsis_id": "00-0039362",
+      "pos": "OL",
+      "team": "DET",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Giovanni Manu (OL, DET) on NFI - designated to return 2026-12-16",
+      "evidence": {
+        "status": "NFI",
+        "earliest_return_week": null,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": false
+      }
+    },
+    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0038600|15",
       "severity": "info",
@@ -1069,6 +1361,24 @@
           "2026-11-21",
           "2026-11-23"
         ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039660|15",
+      "severity": "info",
+      "player": "Thomas Harper",
+      "gsis_id": "00-0039660",
+      "pos": "DB",
+      "team": "DET",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Thomas Harper (DB, DET) on IR - designated to return 2026-12-16 - first eligible Week 8",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 8,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": false
       }
     },
     {
@@ -1168,6 +1478,24 @@
           "2026-12-12",
           "2026-12-14"
         ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040016|15",
+      "severity": "info",
+      "player": "Warren Brinson",
+      "gsis_id": "00-0040016",
+      "pos": "DL",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Warren Brinson (DL, GB) on IR - designated to return 2026-12-16 - first eligible Week 8",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 8,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": false
       }
     },
     {
@@ -1486,26 +1814,6 @@
       }
     },
     {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0029597|15",
-      "severity": "info",
-      "player": "Justin Tucker",
-      "gsis_id": "00-0029597",
-      "pos": "K",
-      "team": "KC",
-      "sheet": "primary",
-      "week": 15,
-      "message": "Justin Tucker (K, KC) has used 3/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 3,
-        "elevation_dates": [
-          "2026-12-03",
-          "2026-12-12",
-          "2026-12-14"
-        ]
-      }
-    },
-    {
       "type": "ir_return_window",
       "key": "ir_return_window|00-0036374|15",
       "severity": "info",
@@ -1680,26 +1988,6 @@
           "source": "news:Pro Football Talk"
         },
         "days_pending": 64
-      }
-    },
-    {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0037984|15",
-      "severity": "info",
-      "player": "Pepe Williams",
-      "gsis_id": "00-0037984",
-      "pos": "DB",
-      "team": "LA",
-      "sheet": "primary",
-      "week": 15,
-      "message": "Pepe Williams (DB, LA) has used 3/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 3,
-        "elevation_dates": [
-          "2026-11-09",
-          "2026-11-15",
-          "2026-12-14"
-        ]
       }
     },
     {
@@ -2399,6 +2687,24 @@
       }
     },
     {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0038114|15",
+      "severity": "info",
+      "player": "Max Mitchell",
+      "gsis_id": "00-0038114",
+      "pos": "OL",
+      "team": "NYJ",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Max Mitchell (OL, NYJ) on IR - designated to return 2026-12-16 - first eligible Week 14",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 14,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": false
+      }
+    },
+    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0039465|15",
       "severity": "info",
@@ -2437,6 +2743,44 @@
           "2026-11-21",
           "2026-11-23"
         ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0040196|15",
+      "severity": "info",
+      "player": "Tyler Baron",
+      "gsis_id": "00-0040196",
+      "pos": "LB",
+      "team": "NYJ",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Tyler Baron (LB, NYJ) on PUP - designated to return 2026-12-16",
+      "evidence": {
+        "status": "PUP",
+        "earliest_return_week": null,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0040024|15",
+      "severity": "info",
+      "player": "Darius Cooper",
+      "gsis_id": "00-0040024",
+      "pos": "WR",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Darius Cooper (WR, PHI) did not practice on the latest report (Knee); projected 5.6 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-15": "DNP",
+          "2026-12-16": "DNP"
+        },
+        "injury": "Knee",
+        "ppr": 5.6
       }
     },
     {
@@ -2801,6 +3145,24 @@
       }
     },
     {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039430|15",
+      "severity": "info",
+      "player": "James Williams",
+      "gsis_id": "00-0039430",
+      "pos": "LB",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 15,
+      "message": "James Williams (LB, TEN) on IR - designated to return 2026-12-16 - first eligible Week 14",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 14,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": false
+      }
+    },
+    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|jordan elliott’s|15|released",
       "severity": "info",
@@ -2841,6 +3203,42 @@
           "2026-12-12",
           "2026-12-14"
         ]
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0039034|15",
+      "severity": "info",
+      "player": "Peter Skoronski",
+      "gsis_id": "00-0039034",
+      "pos": "OL",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Peter Skoronski (OL, TEN) on IR - designated to return 2026-12-16 - first eligible Week 14",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 14,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": false
+      }
+    },
+    {
+      "type": "ir_return_window",
+      "key": "ir_return_window|00-0035889|15",
+      "severity": "info",
+      "player": "Tommy Townsend",
+      "gsis_id": "00-0035889",
+      "pos": "P",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Tommy Townsend (P, TEN) on IR - designated to return 2026-12-16 - first eligible Week 14",
+      "evidence": {
+        "status": "IR",
+        "earliest_return_week": 14,
+        "designated_return_date": "2026-12-16",
+        "on_sheet": false
       }
     },
     {
@@ -2925,11 +3323,14 @@
   "errors": [],
   "counts": {
     "status_conflict": 2,
-    "market_proj_gap": 3,
-    "missing_active": 6,
-    "sheet_status_stale": 7,
-    "ir_return_window": 50,
-    "elevation_limit": 59,
-    "unconfirmed_report": 20
+    "wrong_team": 1,
+    "market_proj_gap": 6,
+    "missing_active": 7,
+    "sheet_status_stale": 12,
+    "sheet_line_stale": 1,
+    "ir_return_window": 60,
+    "elevation_limit": 57,
+    "unconfirmed_report": 20,
+    "dnp_but_projected": 2
   }
 }
