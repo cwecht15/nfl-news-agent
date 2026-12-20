@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 15,
   "sheet": "primary",
-  "generated_at": "2026-12-20T01:59:14+00:00",
+  "generated_at": "2026-12-20T02:26:55+00:00",
   "inputs": {
     "snapshot_date": "2026-12-19",
     "nflverse_date": "2026-12-19",
     "injury_week_updated": "2026-12-20T01:25:45+00:00",
-    "roster_state_updated": "2026-12-20T01:59:13+00:00"
+    "roster_state_updated": "2026-12-20T02:26:54+00:00"
   },
   "alerts": [
     {
@@ -112,6 +112,30 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0037157|15|rush_att",
+      "severity": "warning",
+      "player": "Bam Knight",
+      "gsis_id": "00-0037157",
+      "pos": "RB",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Bam Knight (RB, ARZ) Rush Att: we project 3.2, the market implies 7.8 (also Rush Yds) (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "rush_att",
+        "stats": [
+          "rush_att",
+          "rush_yds"
+        ],
+        "ours": 3.2,
+        "market_mean": 7.779181498,
+        "delta": 4.579181498,
+        "pct": 1.430994218,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "elevated_not_projected",
       "key": "elevated_not_projected|00-0039550|15",
       "severity": "warning",
@@ -127,6 +151,31 @@
           "2026-12-19"
         ],
         "elevations_used": 2
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0037263|15|rush_att",
+      "severity": "warning",
+      "player": "Tyler Allgeier",
+      "gsis_id": "00-0037263",
+      "pos": "RB",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Tyler Allgeier (RB, ARZ) Rush Att: we project 8.6, the market implies 15.0 (also Rush+Rec Yds, Rush Yds) (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "rush_att",
+        "stats": [
+          "rush_att",
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 8.6,
+        "market_mean": 14.99061185,
+        "delta": 6.390611853,
+        "pct": 0.7430944015,
+        "flag": "RED"
       }
     },
     {
@@ -222,6 +271,122 @@
       }
     },
     {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|BUF|15|CHI@BUF",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "BUF",
+      "sheet": "primary",
+      "week": 15,
+      "message": "CHI@BUF: the sheet has -3.5 / 55.5, the market -1.5 / 62.5 (FP-BOTH) (odds pulled 2026-12-19 21:26:47-05:00)",
+      "evidence": {
+        "game": "CHI@BUF",
+        "fp_flag": "FP-BOTH",
+        "sheet_spread": -3.5,
+        "sheet_ou": 55.5,
+        "market_spread": -1.5,
+        "market_total": 62.5,
+        "spread_delta": 2.0,
+        "total_delta": 7.0
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0034827|15|rec_yds",
+      "severity": "warning",
+      "player": "DJ Moore",
+      "gsis_id": "00-0034827",
+      "pos": "WR",
+      "team": "BUF",
+      "sheet": "primary",
+      "week": 15,
+      "message": "DJ Moore (WR, BUF) Rec Yds: we project 63.9, the market implies 113.0 (also Rec) (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 63.9,
+        "market_mean": 112.9828803,
+        "delta": 49.08288027,
+        "pct": 0.7681201921,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0034857|15|pass_tds",
+      "severity": "warning",
+      "player": "Josh Allen",
+      "gsis_id": "00-0034857",
+      "pos": "QB",
+      "team": "BUF",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Josh Allen (QB, BUF) Pass TD: we project 1.70, the market implies 2.70 (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "pass_tds",
+        "stats": [
+          "pass_tds"
+        ],
+        "ours": 1.7,
+        "market_mean": 2.698777807,
+        "delta": 0.9987778072,
+        "pct": 0.5875163572,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0039918|15|rush_yds",
+      "severity": "warning",
+      "player": "Caleb Williams",
+      "gsis_id": "00-0039918",
+      "pos": "QB",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Caleb Williams (QB, CHI) Rush Yds: we project 21.1, the market implies 40.8 (also Pass TD) (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "pass_tds",
+          "rush_yds"
+        ],
+        "ours": 21.1,
+        "market_mean": 40.82727196,
+        "delta": 19.72727196,
+        "pct": 0.934941799,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036275|15|receptions",
+      "severity": "warning",
+      "player": "D'Andre Swift",
+      "gsis_id": "00-0036275",
+      "pos": "RB",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 15,
+      "message": "D'Andre Swift (RB, CHI) Rec: we project 2.3, the market implies 4.0 (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "receptions",
+        "stats": [
+          "receptions"
+        ],
+        "ours": 2.3,
+        "market_mean": 3.95455844,
+        "delta": 1.65455844,
+        "pct": 0.719373235,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "sheet_status_stale",
       "key": "sheet_status_stale|00-0041170|15",
       "severity": "warning",
@@ -237,6 +402,55 @@
         "status_source": "ourlads",
         "sheet_status": "IR",
         "ppr": 0.8
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0032464|15|rec_yds",
+      "severity": "warning",
+      "player": "Kalif Raymond",
+      "gsis_id": "00-0032464",
+      "pos": "WR",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Kalif Raymond (WR, CHI) Rec Yds: we project 35.5, the market implies 20.0 (also Rec) (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 35.5,
+        "market_mean": 19.96603861,
+        "delta": -15.53396139,
+        "pct": -0.4375763772,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040236|15|rec_yds",
+      "severity": "warning",
+      "player": "Kyle Monangai",
+      "gsis_id": "00-0040236",
+      "pos": "RB",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Kyle Monangai (RB, CHI) Rec Yds: we project 11.5, the market implies 26.1 (also Rush+Rec Yds, Rush Yds) (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 11.5,
+        "market_mean": 26.06593568,
+        "delta": 14.56593568,
+        "pct": 1.266603103,
+        "flag": "RED"
       }
     },
     {
@@ -471,7 +685,7 @@
       "team": "LAC",
       "sheet": "primary",
       "week": 15,
-      "message": "SF@LAC: the sheet has 10.0 / 50.8, the market 18.5 / 52.5 (FP-BOTH) (odds pulled 2026-12-19 19:58:35-05:00)",
+      "message": "SF@LAC: the sheet has 10.0 / 50.8, the market 18.5 / 52.5 (FP-BOTH) (odds pulled 2026-12-19 21:26:47-05:00)",
       "evidence": {
         "game": "SF@LAC",
         "fp_flag": "FP-BOTH",
@@ -493,7 +707,7 @@
       "team": "LAC",
       "sheet": "primary",
       "week": 15,
-      "message": "Charlie Kolar (TE, LAC) Rec Yds: we project 12.2, the market implies 27.8 (odds pulled 2026-12-18 20:14-05:00)",
+      "message": "Charlie Kolar (TE, LAC) Rec Yds: we project 12.2, the market implies 27.8 (odds pulled 2026-12-19 21:07-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -516,7 +730,7 @@
       "team": "LAC",
       "sheet": "primary",
       "week": 15,
-      "message": "David Njoku (TE, LAC) Rec: we project 3.0, the market implies 4.7 (also Rec Yds) (odds pulled 2026-12-18 20:14-05:00)",
+      "message": "David Njoku (TE, LAC) Rec: we project 3.0, the market implies 4.7 (also Rec Yds) (odds pulled 2026-12-19 21:07-05:00)",
       "evidence": {
         "stat": "receptions",
         "stats": [
@@ -540,7 +754,7 @@
       "team": "LAC",
       "sheet": "primary",
       "week": 15,
-      "message": "Justin Herbert (QB, LAC) Pass Yds: we project 222.1, the market implies 269.8 (odds pulled 2026-12-18 20:14-05:00)",
+      "message": "Justin Herbert (QB, LAC) Pass Yds: we project 222.1, the market implies 269.8 (odds pulled 2026-12-19 21:07-05:00)",
       "evidence": {
         "stat": "pass_yds",
         "stats": [
@@ -587,6 +801,53 @@
         "status_source": "nflverse",
         "sheet_status": "ACTIVE",
         "ppr": 0.0
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0039874|15|rush_yds",
+      "severity": "warning",
+      "player": "Jaylen Wright",
+      "gsis_id": "00-0039874",
+      "pos": "RB",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Jaylen Wright (RB, MIA) Rush Yds: we project 11.3, the market implies 26.5 (also Rush+Rec Yds) (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 11.3,
+        "market_mean": 26.50012504,
+        "delta": 15.20012504,
+        "pct": 1.345143809,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041096|15|rush_yds",
+      "severity": "warning",
+      "player": "Kaytron Allen",
+      "gsis_id": "00-0041096",
+      "pos": "RB",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Kaytron Allen (RB, MIA) Rush Yds: we project 0.5, the market implies 49.6 (odds pulled 2026-12-19 21:07-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "rush_yds"
+        ],
+        "ours": 0.5,
+        "market_mean": 49.60269079,
+        "delta": 49.10269079,
+        "pct": 98.20538158,
+        "flag": "RED"
       }
     },
     {
@@ -745,7 +1006,7 @@
       "team": "PHI",
       "sheet": "primary",
       "week": 15,
-      "message": "SEA@PHI: the sheet has 11.5 / 39.5, the market 7.5 / 42.5 (FP-BOTH) (odds pulled 2026-12-19 19:58:35-05:00)",
+      "message": "SEA@PHI: the sheet has 11.5 / 39.5, the market 7.5 / 42.5 (FP-BOTH) (odds pulled 2026-12-19 21:26:47-05:00)",
       "evidence": {
         "game": "SEA@PHI",
         "fp_flag": "FP-BOTH",
@@ -879,7 +1140,7 @@
       "team": "SF",
       "sheet": "primary",
       "week": 15,
-      "message": "Brock Purdy (QB, SF) Pass TD: we project 2.30, the market implies 3.17 (odds pulled 2026-12-18 20:14-05:00)",
+      "message": "Brock Purdy (QB, SF) Pass TD: we project 2.30, the market implies 3.17 (odds pulled 2026-12-19 21:07-05:00)",
       "evidence": {
         "stat": "pass_tds",
         "stats": [
@@ -902,7 +1163,7 @@
       "team": "SF",
       "sheet": "primary",
       "week": 15,
-      "message": "Christian McCaffrey (RB, SF) Rec Yds: we project 39.7, the market implies 85.3 (also Rush+Rec Yds) (odds pulled 2026-12-18 20:14-05:00)",
+      "message": "Christian McCaffrey (RB, SF) Rec Yds: we project 39.7, the market implies 85.3 (also Rush+Rec Yds) (odds pulled 2026-12-19 21:07-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -3675,11 +3936,11 @@
     "status_conflict": 3,
     "out_but_projected": 1,
     "wrong_team": 1,
+    "market_proj_gap": 15,
     "elevated_not_projected": 11,
     "sheet_status_stale": 20,
     "missing_active": 7,
-    "sheet_line_stale": 2,
-    "market_proj_gap": 5,
+    "sheet_line_stale": 3,
     "ir_return_window": 55,
     "unconfirmed_report": 22,
     "elevation_limit": 60
