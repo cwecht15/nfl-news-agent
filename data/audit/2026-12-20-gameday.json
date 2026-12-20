@@ -4,14 +4,31 @@
   "season": 2026,
   "week": 15,
   "sheet": "primary",
-  "generated_at": "2026-12-20T19:57:07+00:00",
+  "generated_at": "2026-12-20T22:45:50+00:00",
   "inputs": {
     "snapshot_date": "2026-12-20",
     "nflverse_date": "2026-12-20",
     "injury_week_updated": "2026-12-20T12:56:18+00:00",
-    "roster_state_updated": "2026-12-20T19:57:05+00:00"
+    "roster_state_updated": "2026-12-20T22:45:49+00:00"
   },
   "alerts": [
+    {
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0037277|15",
+      "severity": "error",
+      "player": "Teagan Quitoriano",
+      "gsis_id": "00-0037277",
+      "pos": "TE",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Teagan Quitoriano (TE, ARZ) is INACTIVE for NYJ @ ARI (postgame) but projected for 0.1 PPR",
+      "evidence": {
+        "game": "NYJ @ ARI",
+        "phase": "postgame",
+        "ppr": 0.1
+      }
+    },
     {
       "type": "status_conflict",
       "key": "status_conflict|00-0037746|15",
@@ -88,6 +105,74 @@
     },
     {
       "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0040900|15",
+      "severity": "error",
+      "player": "Anthony Smith",
+      "gsis_id": "00-0040900",
+      "pos": "WR",
+      "team": "DAL",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Anthony Smith (WR, DAL) is INACTIVE for DAL @ LAR (postgame) but projected for 0.1 PPR",
+      "evidence": {
+        "game": "DAL @ LAR",
+        "phase": "postgame",
+        "ppr": 0.1
+      }
+    },
+    {
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0040930|15",
+      "severity": "error",
+      "player": "Camden Brown",
+      "gsis_id": "00-0040930",
+      "pos": "WR",
+      "team": "DAL",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Camden Brown (WR, DAL) is INACTIVE for DAL @ LAR (postgame) but projected for 0.4 PPR",
+      "evidence": {
+        "game": "DAL @ LAR",
+        "phase": "postgame",
+        "ppr": 0.4
+      }
+    },
+    {
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0038041|15",
+      "severity": "error",
+      "player": "Jake Ferguson",
+      "gsis_id": "00-0038041",
+      "pos": "TE",
+      "team": "DAL",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Jake Ferguson (TE, DAL) is INACTIVE for DAL @ LAR (postgame) but projected for 4.2 PPR",
+      "evidence": {
+        "game": "DAL @ LAR",
+        "phase": "postgame",
+        "ppr": 4.2
+      }
+    },
+    {
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0035406|15",
+      "severity": "error",
+      "player": "Lil'Jordan Humphrey",
+      "gsis_id": "00-0035406",
+      "pos": "WR",
+      "team": "DEN",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Lil'Jordan Humphrey (WR, DEN) is INACTIVE for DEN @ LV (postgame) but projected for 0.4 PPR",
+      "evidence": {
+        "game": "DEN @ LV",
+        "phase": "postgame",
+        "ppr": 0.4
+      }
+    },
+    {
+      "type": "inactive_but_projected",
       "key": "inactive_but_projected|00-0038608|15",
       "severity": "error",
       "player": "Kayshon Boutte",
@@ -101,6 +186,23 @@
         "game": "JAX @ HOU",
         "phase": "postgame",
         "ppr": 3.3
+      }
+    },
+    {
+      "type": "inactive_but_projected",
+      "key": "inactive_but_projected|00-0040179|15",
+      "severity": "error",
+      "player": "DJ Giddens",
+      "gsis_id": "00-0040179",
+      "pos": "RB",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 15,
+      "message": "DJ Giddens (RB, IND) is INACTIVE for IND @ TEN (postgame) but projected for 0.1 PPR",
+      "evidence": {
+        "game": "IND @ TEN",
+        "phase": "postgame",
+        "ppr": 0.1
       }
     },
     {
@@ -175,6 +277,28 @@
       }
     },
     {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|ARZ|15|NYJ@ARI",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 15,
+      "message": "NYJ@ARI: the sheet has 5.0 / 43.5, the market 17.5 / 37.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
+      "evidence": {
+        "game": "NYJ@ARI",
+        "fp_flag": "FP-BOTH",
+        "sheet_spread": 5.0,
+        "sheet_ou": 43.5,
+        "market_spread": 17.5,
+        "market_total": 37.5,
+        "spread_delta": 12.5,
+        "total_delta": -6.0
+      }
+    },
+    {
       "type": "sheet_status_stale",
       "key": "sheet_status_stale|00-0040432|15",
       "severity": "warning",
@@ -208,6 +332,53 @@
           "2026-12-19"
         ],
         "elevations_used": 2
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0037741|15|rec_yds",
+      "severity": "warning",
+      "player": "Jahan Dotson",
+      "gsis_id": "00-0037741",
+      "pos": "WR",
+      "team": "ATL",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Jahan Dotson (WR, ATL) Rec Yds: we project 34.6, the market implies 79.6 (also Rec) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 34.6,
+        "market_mean": 79.58592222,
+        "delta": 44.98592222,
+        "pct": 1.300171162,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041044|15|rec_yds",
+      "severity": "warning",
+      "player": "Zachariah Branch",
+      "gsis_id": "00-0041044",
+      "pos": "WR",
+      "team": "ATL",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Zachariah Branch (WR, ATL) Rec Yds: we project 25.1, the market implies 58.5 (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 25.1,
+        "market_mean": 58.54307257,
+        "delta": 33.44307257,
+        "pct": 1.332393329,
+        "flag": "RED"
       }
     },
     {
@@ -256,7 +427,7 @@
       "team": "BUF",
       "sheet": "primary",
       "week": 15,
-      "message": "CHI@BUF: the sheet has -3.5 / 55.5, the market -1.5 / 62.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "CHI@BUF: the sheet has -3.5 / 55.5, the market -1.5 / 62.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "CHI@BUF",
         "fp_flag": "FP-BOTH",
@@ -269,53 +440,6 @@
       }
     },
     {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0034827|15|rec_yds",
-      "severity": "warning",
-      "player": "DJ Moore",
-      "gsis_id": "00-0034827",
-      "pos": "WR",
-      "team": "BUF",
-      "sheet": "primary",
-      "week": 15,
-      "message": "DJ Moore (WR, BUF) Rec Yds: we project 63.9, the market implies 113.0 (also Rec) (odds pulled 2026-12-20 11:53-05:00)",
-      "evidence": {
-        "stat": "rec_yds",
-        "stats": [
-          "rec_yds",
-          "receptions"
-        ],
-        "ours": 63.9,
-        "market_mean": 112.9828803,
-        "delta": 49.08288027,
-        "pct": 0.7681201921,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0034857|15|pass_tds",
-      "severity": "warning",
-      "player": "Josh Allen",
-      "gsis_id": "00-0034857",
-      "pos": "QB",
-      "team": "BUF",
-      "sheet": "primary",
-      "week": 15,
-      "message": "Josh Allen (QB, BUF) Pass TD: we project 1.70, the market implies 2.70 (odds pulled 2026-12-20 11:53-05:00)",
-      "evidence": {
-        "stat": "pass_tds",
-        "stats": [
-          "pass_tds"
-        ],
-        "ours": 1.7,
-        "market_mean": 2.698777807,
-        "delta": 0.9987778072,
-        "pct": 0.5875163572,
-        "flag": "RED"
-      }
-    },
-    {
       "type": "sheet_line_stale",
       "key": "sheet_line_stale|CAR|15|CIN@CAR",
       "severity": "warning",
@@ -325,7 +449,7 @@
       "team": "CAR",
       "sheet": "primary",
       "week": 15,
-      "message": "CIN@CAR: the sheet has 3.5 / 56.0, the market -12.5 / 73.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "CIN@CAR: the sheet has 3.5 / 56.0, the market -12.5 / 73.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "CIN@CAR",
         "fp_flag": "FP-BOTH",
@@ -335,6 +459,30 @@
         "market_total": 73.5,
         "spread_delta": -16.0,
         "total_delta": 17.5
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0039150|15|rush_yds",
+      "severity": "warning",
+      "player": "Bryce Young",
+      "gsis_id": "00-0039150",
+      "pos": "QB",
+      "team": "CAR",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Bryce Young (QB, CAR) Rush Yds: we project 3.7, the market implies 18.1 (also Pass Yds) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "pass_yds",
+          "rush_yds"
+        ],
+        "ours": 3.7,
+        "market_mean": 18.05363259,
+        "delta": 14.35363259,
+        "pct": 3.87936016,
+        "flag": "RED"
       }
     },
     {
@@ -357,6 +505,29 @@
     },
     {
       "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040124|15|rec_yds",
+      "severity": "warning",
+      "player": "Tetairoa McMillan",
+      "gsis_id": "00-0040124",
+      "pos": "WR",
+      "team": "CAR",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Tetairoa McMillan (WR, CAR) Rec Yds: we project 77.3, the market implies 185.8 (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 77.3,
+        "market_mean": 185.8108841,
+        "delta": 108.5108841,
+        "pct": 1.403763054,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
       "key": "market_proj_gap|00-0039918|15|rush_yds",
       "severity": "warning",
       "player": "Caleb Williams",
@@ -365,7 +536,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 15,
-      "message": "Caleb Williams (QB, CHI) Rush Yds: we project 21.1, the market implies 40.8 (also Pass TD) (odds pulled 2026-12-20 11:53-05:00)",
+      "message": "Caleb Williams (QB, CHI) Rush Yds: we project 21.1, the market implies 40.8 (also Pass TD) (odds pulled 2026-12-20 15:24-05:00)",
       "evidence": {
         "stat": "rush_yds",
         "stats": [
@@ -381,53 +552,6 @@
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0036275|15|receptions",
-      "severity": "warning",
-      "player": "D'Andre Swift",
-      "gsis_id": "00-0036275",
-      "pos": "RB",
-      "team": "CHI",
-      "sheet": "primary",
-      "week": 15,
-      "message": "D'Andre Swift (RB, CHI) Rec: we project 2.3, the market implies 4.0 (odds pulled 2026-12-20 11:53-05:00)",
-      "evidence": {
-        "stat": "receptions",
-        "stats": [
-          "receptions"
-        ],
-        "ours": 2.3,
-        "market_mean": 3.95455844,
-        "delta": 1.65455844,
-        "pct": 0.719373235,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0032464|15|rec_yds",
-      "severity": "warning",
-      "player": "Kalif Raymond",
-      "gsis_id": "00-0032464",
-      "pos": "WR",
-      "team": "CHI",
-      "sheet": "primary",
-      "week": 15,
-      "message": "Kalif Raymond (WR, CHI) Rec Yds: we project 35.5, the market implies 20.0 (also Rec) (odds pulled 2026-12-20 11:53-05:00)",
-      "evidence": {
-        "stat": "rec_yds",
-        "stats": [
-          "rec_yds",
-          "receptions"
-        ],
-        "ours": 35.5,
-        "market_mean": 19.96603861,
-        "delta": -15.53396139,
-        "pct": -0.4375763772,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
       "key": "market_proj_gap|00-0040236|15|rec_yds",
       "severity": "warning",
       "player": "Kyle Monangai",
@@ -436,7 +560,7 @@
       "team": "CHI",
       "sheet": "primary",
       "week": 15,
-      "message": "Kyle Monangai (RB, CHI) Rec Yds: we project 11.5, the market implies 26.1 (also Rush+Rec Yds, Rush Yds) (odds pulled 2026-12-20 11:53-05:00)",
+      "message": "Kyle Monangai (RB, CHI) Rec Yds: we project 11.5, the market implies 26.1 (also Rush+Rec Yds, Rush Yds) (odds pulled 2026-12-20 15:24-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -448,6 +572,52 @@
         "market_mean": 26.06593568,
         "delta": 14.56593568,
         "pct": 1.266603103,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040663|15|rec_yds",
+      "severity": "warning",
+      "player": "Harold Fannin Jr.",
+      "gsis_id": "00-0040663",
+      "pos": "TE",
+      "team": "CLV",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Harold Fannin Jr. (TE, CLV) Rec Yds: we project 50.9, the market implies 94.8 (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 50.9,
+        "market_mean": 94.81996185,
+        "delta": 43.91996185,
+        "pct": 0.8628676199,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0039530|15|receptions",
+      "severity": "warning",
+      "player": "Brevyn Spann-Ford",
+      "gsis_id": "00-0039530",
+      "pos": "TE",
+      "team": "DAL",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Brevyn Spann-Ford (TE, DAL) Rec: we project 1.2, the market implies 2.5 (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "receptions",
+        "stats": [
+          "receptions"
+        ],
+        "ours": 1.2,
+        "market_mean": 2.511404316,
+        "delta": 1.311404316,
+        "pct": 1.09283693,
         "flag": "RED"
       }
     },
@@ -479,7 +649,7 @@
       "team": "GB",
       "sheet": "primary",
       "week": 15,
-      "message": "MIA@GB: the sheet has -13.5 / 43.5, the market -12.0 / 37.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "MIA@GB: the sheet has -13.5 / 43.5, the market -12.0 / 37.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "MIA@GB",
         "fp_flag": "FP-BOTH",
@@ -489,6 +659,81 @@
         "market_total": 37.5,
         "spread_delta": 1.5,
         "total_delta": -6.0
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0038124|15|anytime_td",
+      "severity": "warning",
+      "player": "Christian Watson",
+      "gsis_id": "00-0038124",
+      "pos": "WR",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Christian Watson (WR, GB) Anytime TD rate: we project 0.80, the market implies 0.11 (also Rec Yds) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "anytime_td",
+        "stats": [
+          "anytime_td",
+          "rec_yds"
+        ],
+        "ours": 0.8,
+        "market_mean": 0.1132839803,
+        "delta": -0.6867160197,
+        "pct": -0.8583950247,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036264|15|rush_yds",
+      "severity": "warning",
+      "player": "Jordan Love",
+      "gsis_id": "00-0036264",
+      "pos": "QB",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Jordan Love (QB, GB) Rush Yds: we project 3.0, the market implies 29.6 (also INT, Pass TD, Pass Yds, Rush Att) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "ints",
+          "pass_tds",
+          "pass_yds",
+          "rush_att",
+          "rush_yds"
+        ],
+        "ours": 3.0,
+        "market_mean": 29.61345316,
+        "delta": 26.61345316,
+        "pct": 8.871151052,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040667|15|anytime_td",
+      "severity": "warning",
+      "player": "Matthew Golden",
+      "gsis_id": "00-0040667",
+      "pos": "WR",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Matthew Golden (WR, GB) Anytime TD rate: we project 0.75, the market implies 0.10 (also Rec Yds) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "anytime_td",
+        "stats": [
+          "anytime_td",
+          "rec_yds"
+        ],
+        "ours": 0.75,
+        "market_mean": 0.1038332215,
+        "delta": -0.6461667785,
+        "pct": -0.8615557046,
+        "flag": "RED"
       }
     },
     {
@@ -519,7 +764,7 @@
       "team": "HST",
       "sheet": "primary",
       "week": 15,
-      "message": "JAX@HOU: the sheet has -4.0 / 40.3, the market 6.5 / 35.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "JAX@HOU: the sheet has -4.0 / 40.3, the market 6.5 / 35.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "JAX@HOU",
         "fp_flag": "FP-BOTH",
@@ -550,6 +795,52 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041125|15|rush_yds",
+      "severity": "warning",
+      "player": "Seth McGowan",
+      "gsis_id": "00-0041125",
+      "pos": "RB",
+      "team": "IND",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Seth McGowan (RB, IND) Rush Yds: we project 18.0, the market implies 63.1 (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "rush_yds"
+        ],
+        "ours": 18.0,
+        "market_mean": 63.05491128,
+        "delta": 45.05491128,
+        "pct": 2.503050627,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0039893|15|receptions",
+      "severity": "warning",
+      "player": "Brian Thomas Jr.",
+      "gsis_id": "00-0039893",
+      "pos": "WR",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Brian Thomas Jr. (WR, JAX) Rec: we project 1.5, the market implies 0.2 (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "receptions",
+        "stats": [
+          "receptions"
+        ],
+        "ours": 1.5,
+        "market_mean": 0.2177176839,
+        "delta": -1.282282316,
+        "pct": -0.8548548774,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "elevated_not_projected",
       "key": "elevated_not_projected|00-0039534|15",
       "severity": "warning",
@@ -565,6 +856,53 @@
           "2026-12-19"
         ],
         "elevations_used": 0
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036158|15|rush_yds",
+      "severity": "warning",
+      "player": "J.K. Dobbins",
+      "gsis_id": "00-0036158",
+      "pos": "RB",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 15,
+      "message": "J.K. Dobbins (RB, JAX) Rush Yds: we project 28.8, the market implies 65.1 (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "rush_yds"
+        ],
+        "ours": 28.8,
+        "market_mean": 65.09115816,
+        "delta": 36.29115816,
+        "pct": 1.260109658,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0034960|15|rec_yds",
+      "severity": "warning",
+      "player": "Jakobi Meyers",
+      "gsis_id": "00-0034960",
+      "pos": "WR",
+      "team": "JAX",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Jakobi Meyers (WR, JAX) Rec Yds: we project 38.9, the market implies 5.0 (also Rec) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 38.9,
+        "market_mean": 5.0,
+        "delta": -33.9,
+        "pct": -0.8714652956,
+        "flag": "RED"
       }
     },
     {
@@ -585,6 +923,28 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "K",
         "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|LA|15|DAL@LAR",
+      "severity": "warning",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "LA",
+      "sheet": "primary",
+      "week": 15,
+      "message": "DAL@LAR: the sheet has -3.5 / 51.5, the market 1.5 / 46.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
+      "evidence": {
+        "game": "DAL@LAR",
+        "fp_flag": "FP-BOTH",
+        "sheet_spread": -3.5,
+        "sheet_ou": 51.5,
+        "market_spread": 1.5,
+        "market_total": 46.5,
+        "spread_delta": 5.0,
+        "total_delta": -5.0
       }
     },
     {
@@ -637,7 +997,7 @@
       "team": "LAC",
       "sheet": "primary",
       "week": 15,
-      "message": "SF@LAC: the sheet has 10.0 / 50.8, the market 18.5 / 52.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "SF@LAC: the sheet has 10.0 / 50.8, the market 18.5 / 52.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "SF@LAC",
         "fp_flag": "FP-BOTH",
@@ -659,7 +1019,7 @@
       "team": "LAC",
       "sheet": "primary",
       "week": 15,
-      "message": "Charlie Kolar (TE, LAC) Rec Yds: we project 12.2, the market implies 27.8 (odds pulled 2026-12-20 11:53-05:00)",
+      "message": "Charlie Kolar (TE, LAC) Rec Yds: we project 12.2, the market implies 27.8 (odds pulled 2026-12-20 15:24-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -673,50 +1033,25 @@
       }
     },
     {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0033885|15|receptions",
+      "type": "sheet_line_stale",
+      "key": "sheet_line_stale|LV|15|DEN@LV",
       "severity": "warning",
-      "player": "David Njoku",
-      "gsis_id": "00-0033885",
-      "pos": "TE",
-      "team": "LAC",
+      "player": "",
+      "gsis_id": null,
+      "pos": "",
+      "team": "LV",
       "sheet": "primary",
       "week": 15,
-      "message": "David Njoku (TE, LAC) Rec: we project 3.0, the market implies 4.7 (also Rec Yds) (odds pulled 2026-12-20 11:53-05:00)",
+      "message": "DEN@LV: the sheet has 6.5 / 45.5, the market 3.5 / 57.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
-        "stat": "receptions",
-        "stats": [
-          "rec_yds",
-          "receptions"
-        ],
-        "ours": 3.0,
-        "market_mean": 4.747266389,
-        "delta": 1.747266389,
-        "pct": 0.5824221296,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0036355|15|pass_yds",
-      "severity": "warning",
-      "player": "Justin Herbert",
-      "gsis_id": "00-0036355",
-      "pos": "QB",
-      "team": "LAC",
-      "sheet": "primary",
-      "week": 15,
-      "message": "Justin Herbert (QB, LAC) Pass Yds: we project 222.1, the market implies 269.8 (odds pulled 2026-12-20 11:53-05:00)",
-      "evidence": {
-        "stat": "pass_yds",
-        "stats": [
-          "pass_yds"
-        ],
-        "ours": 222.1,
-        "market_mean": 269.8181044,
-        "delta": 47.71810441,
-        "pct": 0.2148496371,
-        "flag": "RED"
+        "game": "DEN@LV",
+        "fp_flag": "FP-BOTH",
+        "sheet_spread": 6.5,
+        "sheet_ou": 45.5,
+        "market_spread": 3.5,
+        "market_total": 57.5,
+        "spread_delta": -3.0,
+        "total_delta": 12.0
       }
     },
     {
@@ -756,6 +1091,29 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041529|15|rec_yds",
+      "severity": "warning",
+      "player": "Kevin Coleman Jr.",
+      "gsis_id": "00-0041529",
+      "pos": "WR",
+      "team": "MIA",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Kevin Coleman Jr. (WR, MIA) Rec Yds: we project 22.0, the market implies 42.6 (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 22.0,
+        "market_mean": 42.59582293,
+        "delta": 20.59582293,
+        "pct": 0.9361737694,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "sheet_line_stale",
       "key": "sheet_line_stale|MIN|15|DET@MIN",
       "severity": "warning",
@@ -765,16 +1123,16 @@
       "team": "MIN",
       "sheet": "primary",
       "week": 15,
-      "message": "DET@MIN: the sheet has -4.5 / 45.0, the market -3.5 / 45.5 (FP-SPREAD) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "DET@MIN: the sheet has -4.5 / 45.0, the market -3.5 / 46.25 (FP-SPREAD) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "DET@MIN",
         "fp_flag": "FP-SPREAD",
         "sheet_spread": -4.5,
         "sheet_ou": 45.0,
         "market_spread": -3.5,
-        "market_total": 45.5,
+        "market_total": 46.25,
         "spread_delta": 1.0,
-        "total_delta": 0.5
+        "total_delta": 1.25
       }
     },
     {
@@ -832,6 +1190,30 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0039373|15|rush_rec_yds",
+      "severity": "warning",
+      "player": "Audric Estime",
+      "gsis_id": "00-0039373",
+      "pos": "RB",
+      "team": "NO",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Audric Estime (RB, NO) Rush+Rec Yds: we project 39.7, the market implies 78.2 (also Rush Yds) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rush_rec_yds",
+        "stats": [
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 39.7,
+        "market_mean": 78.19116536,
+        "delta": 38.49116536,
+        "pct": 0.9695507647,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "sheet_status_stale",
       "key": "sheet_status_stale|00-0041326|15",
       "severity": "warning",
@@ -877,7 +1259,7 @@
       "team": "NYG",
       "sheet": "primary",
       "week": 15,
-      "message": "CLE@NYG: the sheet has -3.0 / 41.5, the market 2.5 / 30.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "CLE@NYG: the sheet has -3.0 / 41.5, the market 2.5 / 30.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "CLE@NYG",
         "fp_flag": "FP-BOTH",
@@ -928,6 +1310,55 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0037838|15|anytime_td",
+      "severity": "warning",
+      "player": "Isaiah Likely",
+      "gsis_id": "00-0037838",
+      "pos": "TE",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Isaiah Likely (TE, NYG) Anytime TD rate: we project 0.47, the market implies 0.07 (also Rec Yds, Rec) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "anytime_td",
+        "stats": [
+          "anytime_td",
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 0.47,
+        "market_mean": 0.07203497536,
+        "delta": -0.3979650246,
+        "pct": -0.846734095,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0039384|15|rush_yds",
+      "severity": "warning",
+      "player": "Tyrone Tracy Jr.",
+      "gsis_id": "00-0039384",
+      "pos": "RB",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Tyrone Tracy Jr. (RB, NYG) Rush Yds: we project 16.8, the market implies 55.1 (also Rush+Rec Yds) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "rush_rec_yds",
+          "rush_yds"
+        ],
+        "ours": 16.8,
+        "market_mean": 55.08155505,
+        "delta": 38.28155505,
+        "pct": 2.278663991,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "sheet_line_stale",
       "key": "sheet_line_stale|PHI|15|SEA@PHI",
       "severity": "warning",
@@ -937,7 +1368,7 @@
       "team": "PHI",
       "sheet": "primary",
       "week": 15,
-      "message": "SEA@PHI: the sheet has 11.5 / 39.5, the market 7.5 / 42.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "SEA@PHI: the sheet has 11.5 / 39.5, the market 7.5 / 42.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "SEA@PHI",
         "fp_flag": "FP-BOTH",
@@ -1017,7 +1448,7 @@
       "team": "PIT",
       "sheet": "primary",
       "week": 15,
-      "message": "BAL@PIT: the sheet has -2.5 / 39.5, the market -3.5 / 33.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "BAL@PIT: the sheet has -2.5 / 39.5, the market -3.5 / 33.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "BAL@PIT",
         "fp_flag": "FP-BOTH",
@@ -1085,29 +1516,6 @@
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0037834|15|pass_tds",
-      "severity": "warning",
-      "player": "Brock Purdy",
-      "gsis_id": "00-0037834",
-      "pos": "QB",
-      "team": "SF",
-      "sheet": "primary",
-      "week": 15,
-      "message": "Brock Purdy (QB, SF) Pass TD: we project 2.30, the market implies 3.17 (odds pulled 2026-12-20 11:53-05:00)",
-      "evidence": {
-        "stat": "pass_tds",
-        "stats": [
-          "pass_tds"
-        ],
-        "ours": 2.3,
-        "market_mean": 3.170947812,
-        "delta": 0.8709478118,
-        "pct": 0.3786729617,
-        "flag": "RED"
-      }
-    },
-    {
-      "type": "market_proj_gap",
       "key": "market_proj_gap|00-0033280|15|rec_yds",
       "severity": "warning",
       "player": "Christian McCaffrey",
@@ -1116,7 +1524,7 @@
       "team": "SF",
       "sheet": "primary",
       "week": 15,
-      "message": "Christian McCaffrey (RB, SF) Rec Yds: we project 39.7, the market implies 85.3 (also Rush+Rec Yds) (odds pulled 2026-12-20 11:53-05:00)",
+      "message": "Christian McCaffrey (RB, SF) Rec Yds: we project 39.7, the market implies 85.3 (also Rush+Rec Yds) (odds pulled 2026-12-20 15:24-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -1140,7 +1548,7 @@
       "team": "TB",
       "sheet": "primary",
       "week": 15,
-      "message": "NO@TB: the sheet has -6.5 / 43.0, the market -9.5 / 37.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "NO@TB: the sheet has -6.5 / 43.0, the market -9.5 / 37.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "NO@TB",
         "fp_flag": "FP-BOTH",
@@ -1153,6 +1561,31 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0034855|15|ints",
+      "severity": "warning",
+      "player": "Baker Mayfield",
+      "gsis_id": "00-0034855",
+      "pos": "QB",
+      "team": "TB",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Baker Mayfield (QB, TB) INT: we project 0.70, the market implies 1.89 (also Pass TD, Rush Yds) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "ints",
+        "stats": [
+          "ints",
+          "pass_tds",
+          "rush_yds"
+        ],
+        "ours": 0.7,
+        "market_mean": 1.891554037,
+        "delta": 1.191554037,
+        "pct": 1.702220052,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "sheet_line_stale",
       "key": "sheet_line_stale|TEN|15|IND@TEN",
       "severity": "warning",
@@ -1162,7 +1595,7 @@
       "team": "TEN",
       "sheet": "primary",
       "week": 15,
-      "message": "IND@TEN: the sheet has 0.8 / 46.5, the market -12.5 / 46.5 (FP-SPREAD) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "IND@TEN: the sheet has 0.8 / 46.5, the market -12.5 / 46.5 (FP-SPREAD) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "IND@TEN",
         "fp_flag": "FP-SPREAD",
@@ -1172,6 +1605,54 @@
         "market_total": 46.5,
         "spread_delta": -13.3,
         "total_delta": 0.0
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040170|15|receptions",
+      "severity": "warning",
+      "player": "Elic Ayomanor",
+      "gsis_id": "00-0040170",
+      "pos": "WR",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Elic Ayomanor (WR, TEN) Rec: we project 3.0, the market implies 7.6 (also Rec Yds) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "receptions",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 3.0,
+        "market_mean": 7.583512557,
+        "delta": 4.583512557,
+        "pct": 1.527837519,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040584|15|rec_yds",
+      "severity": "warning",
+      "player": "Gunnar Helm",
+      "gsis_id": "00-0040584",
+      "pos": "TE",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Gunnar Helm (TE, TEN) Rec Yds: we project 25.8, the market implies 67.5 (also Rec) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 25.8,
+        "market_mean": 67.47986733,
+        "delta": 41.67986733,
+        "pct": 1.615498734,
+        "flag": "RED"
       }
     },
     {
@@ -1193,6 +1674,30 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0040522|15|rec_yds",
+      "severity": "warning",
+      "player": "Xavier Restrepo",
+      "gsis_id": "00-0040522",
+      "pos": "WR",
+      "team": "TEN",
+      "sheet": "primary",
+      "week": 15,
+      "message": "Xavier Restrepo (WR, TEN) Rec Yds: we project 30.1, the market implies 66.7 (also Rec) (odds pulled 2026-12-20 15:24-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds",
+          "receptions"
+        ],
+        "ours": 30.1,
+        "market_mean": 66.72439628,
+        "delta": 36.62439628,
+        "pct": 1.216757352,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "sheet_line_stale",
       "key": "sheet_line_stale|WAS|15|ATL@WAS",
       "severity": "warning",
@@ -1202,7 +1707,7 @@
       "team": "WAS",
       "sheet": "primary",
       "week": 15,
-      "message": "ATL@WAS: the sheet has -5.5 / 43.0, the market -2.5 / 29.5 (FP-BOTH) (odds pulled 2026-12-20 14:56:40-05:00)",
+      "message": "ATL@WAS: the sheet has -5.5 / 43.0, the market -2.5 / 29.5 (FP-BOTH) (odds pulled 2026-12-20 17:45:30-05:00)",
       "evidence": {
         "game": "ATL@WAS",
         "fp_flag": "FP-BOTH",
@@ -4006,13 +4511,13 @@
   "dismissed": [],
   "errors": [],
   "counts": {
+    "inactive_but_projected": 11,
     "status_conflict": 3,
-    "inactive_but_projected": 5,
     "wrong_team": 1,
+    "sheet_line_stale": 15,
     "sheet_status_stale": 17,
     "elevated_not_projected": 7,
-    "sheet_line_stale": 12,
-    "market_proj_gap": 11,
+    "market_proj_gap": 25,
     "missing_active": 6,
     "ir_return_window": 58,
     "unconfirmed_report": 22,
