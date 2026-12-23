@@ -48,3 +48,50 @@
 2026-12-23 19:57:08,015 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-23.html
 2026-12-23 19:57:08,015 [INFO] afternoon: Report 2026-12-23 updated in place (pm_updated_at=2026-12-23T19:57:07+00:00)
 2026-12-23 19:57:08,016 [INFO] afternoon: Refresh complete (elevations, inactives, injuries, odds, roster, transactions).
+2026-12-23 20:49:33,737 [INFO] afternoon: ============================================================
+2026-12-23 20:49:33,737 [INFO] afternoon: NFL News Agent - on-demand refresh: 2026-12-23 (week 16, Wed)
+2026-12-23 20:49:33,737 [INFO] afternoon: ============================================================
+2026-12-23 20:49:33,756 [INFO] collectors.web_scraper: Scraping NFL.com transactions [trades]: https://www.nfl.com/transactions/league/trades/2026/12
+2026-12-23 20:49:33,827 [INFO] collectors.web_scraper: Scraping NFL.com transactions [signings]: https://www.nfl.com/transactions/league/signings/2026/12
+2026-12-23 20:49:33,919 [INFO] collectors.web_scraper: Scraping NFL.com transactions [reserve-list]: https://www.nfl.com/transactions/league/reserve-list/2026/12
+2026-12-23 20:49:33,953 [INFO] collectors.web_scraper: Scraping NFL.com transactions [waivers]: https://www.nfl.com/transactions/league/waivers/2026/12
+2026-12-23 20:49:33,986 [INFO] collectors.web_scraper: Scraping NFL.com transactions [terminations]: https://www.nfl.com/transactions/league/terminations/2026/12
+2026-12-23 20:49:34,023 [INFO] collectors.web_scraper: Scraping NFL.com transactions [other]: https://www.nfl.com/transactions/league/other/2026/12
+2026-12-23 20:49:34,046 [INFO] collectors.web_scraper: Scraping NFL.com transactions [trades]: https://www.nfl.com/transactions/league/trades/2026/11
+2026-12-23 20:49:34,072 [INFO] collectors.web_scraper: Scraping NFL.com transactions [signings]: https://www.nfl.com/transactions/league/signings/2026/11
+2026-12-23 20:49:34,106 [INFO] collectors.web_scraper: Scraping NFL.com transactions [reserve-list]: https://www.nfl.com/transactions/league/reserve-list/2026/11
+2026-12-23 20:49:34,144 [INFO] collectors.web_scraper: Scraping NFL.com transactions [waivers]: https://www.nfl.com/transactions/league/waivers/2026/11
+2026-12-23 20:49:34,180 [INFO] collectors.web_scraper: Scraping NFL.com transactions [terminations]: https://www.nfl.com/transactions/league/terminations/2026/11
+2026-12-23 20:49:34,208 [INFO] collectors.web_scraper: Scraping NFL.com transactions [other]: https://www.nfl.com/transactions/league/other/2026/11
+2026-12-23 20:49:34,235 [INFO] collectors.web_scraper: Found 32 transactions.
+2026-12-23 20:49:34,236 [INFO] afternoon: PM transactions: 32 rows -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2026-12-23/web_pm.json
+2026-12-23 20:49:34,237 [INFO] afternoon: Step 2c: Reading market lines...
+2026-12-23 20:49:37,390 [INFO] afternoon: Market lines: week 16, 16 games, 1092 player-stats, 37 changes (market_only=7, ml_move=1, prop_move=1, prop_new=27, spread_move=1); odds pulled 2026-12-23T15:02-05:00
+2026-12-23 20:49:37,506 [INFO] collectors.espn_transactions_collector: ESPN elevations: 20 in the last 4 days (27 parsed from 100 rows, newest row 2026-12-23); practice-squad promotions: 17
+2026-12-23 20:49:37,507 [INFO] afternoon: Step 5f: 20 practice-squad elevations from ESPN (BAL, BUF, CAR, CHI, CLE, DET, IND, KC, LV, MIA, NO, PIT, WAS)
+2026-12-23 20:49:37,507 [INFO] afternoon: Step 5f: 17 practice-squad promotions from ESPN (ARI, BAL, CAR, DAL, DET, HOU, IND, JAX, MIA, TB, TEN, WAS)
+2026-12-23 20:49:37,873 [INFO] collectors.cbs_transactions_collector: CBS elevations: 0 not yet in ESPN (14 move rows since 2026-12-21, 445 rows on the page, newest 2026-12-23)
+2026-12-23 20:49:37,875 [INFO] afternoon: Step 5b: Updating roster events/state...
+2026-12-23 20:49:37,903 [INFO] collectors.nflverse_roster_collector: Fetching nflverse roster: https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv
+2026-12-23 20:49:38,148 [INFO] collectors.nflverse_roster_collector: nflverse roster: 3106 rows (1012271 bytes)
+2026-12-23 20:49:38,162 [INFO] collectors.nflverse_roster_collector: nflverse normalize: 2 rows without gsis_id skipped, 0 duplicate gsis rows
+2026-12-23 20:49:38,180 [INFO] collectors.nflverse_roster_collector: Saved nflverse snapshot: 3104 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/nflverse/2026-12-23.json
+2026-12-23 20:49:38,326 [INFO] processing.roster_events: Saved roster state: 3151 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/state.json
+2026-12-23 20:49:38,366 [INFO] processing.roster_events: Roster step 2026-12-23: {"nflverse_transitions": 56, "nflverse_events": 40, "nflcom_events": 32, "news_events": 0, "espn_elevations": 37, "appended": 4, "ledger": 7714, "confirmed_new": 0}
+2026-12-23 20:49:38,371 [INFO] afternoon: Roster events: 4 new (appended=4, confirmed_new=0, espn_elevations=37, ledger=7714, news_events=0, nflcom_events=32, nflverse_events=40, nflverse_transitions=56, status={'ACT': 1703, 'EXE': 2, 'FA': 425, 'IR': 356, 'NFI': 5, 'PS': 604, 'PUP': 14, 'RET': 21, 'SUS': 3, 'UNKNOWN': 18}); state covers 3151 players
+2026-12-23 20:49:38,372 [INFO] afternoon: Step 5c: Collecting injury reports...
+2026-12-23 20:49:39,895 [INFO] collectors.injury_report_collector: Team-site injury reports: 16 with a table, 16 not posted, 0 mismatched, 0 failed; 298 rows
+2026-12-23 20:49:40,050 [INFO] collectors.injury_report_collector: RotoWire practice report: 139 rows
+2026-12-23 20:49:40,189 [INFO] collectors.injury_report_collector: NFL.com injuries: week 16, 126 rows (practice status dated 2026-12-23)
+2026-12-23 20:49:40,194 [INFO] collectors.injury_report_collector: Injury week file updated: /home/runner/work/nfl-news-agent/nfl-news-agent/data/injuries/2026/wk16.json (15 teams)
+2026-12-23 20:49:40,194 [INFO] collectors.injury_report_collector: Injury report week 16: 149 players, 6 changes
+2026-12-23 20:49:40,200 [INFO] afternoon: Injury report: week 16, 149 rows (nflcom=126, rotowire=139, team_site=149), 6 changes, 0 conflicts, team sites with a table: 16
+2026-12-23 20:49:40,201 [INFO] afternoon: Step 5e: Checking game-day inactives...
+2026-12-23 20:49:40,349 [INFO] collectors.inactives_collector: Inactives week 16: 0 games polled, 0 teams published, 0 changed
+2026-12-23 20:49:40,351 [INFO] afternoon: Inactives: week 16, 0 games polled, 0 teams published, 0 newly published/changed
+2026-12-23 20:49:40,351 [INFO] afternoon: Step 5d: Auditing weekly projections...
+2026-12-23 20:49:40,512 [INFO] afternoon: Projection audit: 161 open alerts (error=1, info=135, warning=25), 0 dismissed
+2026-12-23 20:49:40,644 [INFO] reports.report_builder: Saved JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-23.json
+2026-12-23 20:49:40,646 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-23.html
+2026-12-23 20:49:40,646 [INFO] afternoon: Report 2026-12-23 updated in place (pm_updated_at=2026-12-23T20:49:40+00:00)
+2026-12-23 20:49:40,648 [INFO] afternoon: Refresh complete (elevations, inactives, injuries, odds, roster, transactions).
