@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 16,
   "sheet": "primary",
-  "generated_at": "2026-12-23T22:01:59+00:00",
+  "generated_at": "2026-12-23T22:46:43+00:00",
   "inputs": {
     "snapshot_date": "2026-12-23",
     "nflverse_date": "2026-12-23",
-    "injury_week_updated": "2026-12-23T20:49:40+00:00",
-    "roster_state_updated": "2026-12-23T22:01:58+00:00"
+    "injury_week_updated": "2026-12-23T22:03:43+00:00",
+    "roster_state_updated": "2026-12-23T22:46:43+00:00"
   },
   "alerts": [
     {
@@ -347,6 +347,26 @@
     },
     {
       "type": "missing_active",
+      "key": "missing_active|00-0039305|16",
+      "severity": "warning",
+      "player": "Jack Westover",
+      "gsis_id": "00-0039305",
+      "pos": "TE",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Jack Westover (TE, NE) is on the active roster but has no row on the sheet (OurLads TE #1; promoted from the practice squad 2026-12-23)",
+      "evidence": {
+        "ourlads_depth": 1,
+        "ourlads_pos": "TE",
+        "ourlads_stale": false,
+        "nflverse_status": "DEV",
+        "depth_chart_position": "TE",
+        "status_abbr": "P06"
+      }
+    },
+    {
+      "type": "missing_active",
       "key": "missing_active|00-0041145|16",
       "severity": "warning",
       "player": "Dominic Zvada",
@@ -363,6 +383,24 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "K",
         "status_abbr": "I01"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0036265|16",
+      "severity": "warning",
+      "player": "AJ Dillon",
+      "gsis_id": "00-0036265",
+      "pos": "RB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 16,
+      "message": "AJ Dillon (RB, PHI) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "espn",
+        "sheet_status": "PS",
+        "ppr": 4.4
       }
     },
     {
@@ -987,6 +1025,26 @@
         "earliest_return_week": 14,
         "designated_return_date": "2026-12-22",
         "on_sheet": true
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0041069|16",
+      "severity": "info",
+      "player": "Colbie Young",
+      "gsis_id": "00-0041069",
+      "pos": "WR",
+      "team": "CIN",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Colbie Young (WR, CIN) did not practice on the latest report (Ribs); projected 1.1 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-22": "LP",
+          "2026-12-23": "DNP"
+        },
+        "injury": "Ribs",
+        "ppr": 1.1
       }
     },
     {
@@ -2704,26 +2762,6 @@
       }
     },
     {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0040908|16",
-      "severity": "info",
-      "player": "Keyshawn James-Newby",
-      "gsis_id": "00-0040908",
-      "pos": "LB",
-      "team": "PHI",
-      "sheet": "primary",
-      "week": 16,
-      "message": "Keyshawn James-Newby (LB, PHI) has used 3/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 3,
-        "elevation_dates": [
-          "2026-10-17",
-          "2026-10-26",
-          "2026-12-18"
-        ]
-      }
-    },
-    {
       "type": "ir_return_window",
       "key": "ir_return_window|00-0036862|16",
       "severity": "info",
@@ -3221,11 +3259,12 @@
   "errors": [],
   "counts": {
     "status_conflict": 1,
-    "missing_active": 9,
-    "sheet_status_stale": 12,
+    "missing_active": 10,
+    "sheet_status_stale": 13,
     "market_proj_gap": 4,
     "ir_return_window": 43,
     "unconfirmed_report": 24,
-    "elevation_limit": 68
+    "elevation_limit": 67,
+    "dnp_but_projected": 1
   }
 }
