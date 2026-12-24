@@ -4,14 +4,34 @@
   "season": 2026,
   "week": 16,
   "sheet": "primary",
-  "generated_at": "2026-12-24T01:32:57+00:00",
+  "generated_at": "2026-12-24T03:45:47+00:00",
   "inputs": {
     "snapshot_date": "2026-12-23",
     "nflverse_date": "2026-12-23",
-    "injury_week_updated": "2026-12-23T22:03:43+00:00",
-    "roster_state_updated": "2026-12-24T01:32:56+00:00"
+    "injury_week_updated": "2026-12-24T01:52:13+00:00",
+    "roster_state_updated": "2026-12-24T03:45:47+00:00"
   },
   "alerts": [
+    {
+      "type": "status_conflict",
+      "key": "status_conflict|00-0041027|16",
+      "severity": "error",
+      "player": "Jeremiyah Love",
+      "gsis_id": "00-0041027",
+      "pos": "RB",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Jeremiyah Love (RB, ARZ) is marked IR on the sheet but still projected (8.6 PPR); roster status is IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "IR",
+        "ppr": 8.6,
+        "slot": 1,
+        "earliest_return_week": 13
+      }
+    },
     {
       "type": "status_conflict",
       "key": "status_conflict|00-0038041|16",
@@ -25,31 +45,11 @@
       "message": "Jake Ferguson (TE, DAL) is projected Active (5.1 PPR) but roster status is IR (since 2026-12-23)",
       "evidence": {
         "roster_status": "IR",
-        "status_source": "news",
+        "status_source": "official",
         "sheet_status": "ACTIVE",
         "ppr": 5.1,
         "slot": 1,
         "earliest_return_week": null
-      }
-    },
-    {
-      "type": "missing_active",
-      "key": "missing_active|00-0041263|16",
-      "severity": "warning",
-      "player": "Lake McRee",
-      "gsis_id": "00-0041263",
-      "pos": "TE",
-      "team": "ARZ",
-      "sheet": "primary",
-      "week": 16,
-      "message": "Lake McRee (TE, ARZ) is on the active roster but has no row on the sheet (OurLads TE #1; promoted from the practice squad 2026-12-23)",
-      "evidence": {
-        "ourlads_depth": 1,
-        "ourlads_pos": "TE",
-        "ourlads_stale": false,
-        "nflverse_status": "CUT",
-        "depth_chart_position": "TE",
-        "status_abbr": "P01"
       }
     },
     {
@@ -98,7 +98,7 @@
       "team": "ATL",
       "sheet": "primary",
       "week": 16,
-      "message": "Brian Robinson (RB, ATL) Anytime TD rate: we project 0.18, the market implies 0.83 (odds pulled 2026-12-23 15:21-05:00)",
+      "message": "Brian Robinson (RB, ATL) Anytime TD rate: we project 0.18, the market implies 0.83 (odds pulled 2026-12-23 20:30-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -126,7 +126,7 @@
         "roster_status": "ACT",
         "status_source": "nflverse",
         "sheet_status": "PS",
-        "ppr": 1.6
+        "ppr": 1.7
       }
     },
     {
@@ -185,6 +185,29 @@
     },
     {
       "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0041558|16|rec_yds",
+      "severity": "warning",
+      "player": "Sam Roush",
+      "gsis_id": "00-0041558",
+      "pos": "TE",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Sam Roush (TE, CHI) Rec Yds: we project 26.6, the market implies 12.4 (odds pulled 2026-12-23 20:30-05:00)",
+      "evidence": {
+        "stat": "rec_yds",
+        "stats": [
+          "rec_yds"
+        ],
+        "ours": 26.6,
+        "market_mean": 12.42673575,
+        "delta": -14.17326425,
+        "pct": -0.5328294831,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
       "key": "market_proj_gap|00-0033526|16|anytime_td",
       "severity": "warning",
       "player": "Samaje Perine",
@@ -193,39 +216,39 @@
       "team": "CIN",
       "sheet": "primary",
       "week": 16,
-      "message": "Samaje Perine (RB, CIN) Anytime TD rate: we project 0.27, the market implies 0.89 (odds pulled 2026-12-23 15:21-05:00)",
+      "message": "Samaje Perine (RB, CIN) Anytime TD rate: we project 0.27, the market implies 0.90 (odds pulled 2026-12-23 20:30-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
           "anytime_td"
         ],
         "ours": 0.27,
-        "market_mean": 0.8911303574,
-        "delta": 0.6211303574,
-        "pct": 2.300482805,
+        "market_mean": 0.903069878,
+        "delta": 0.633069878,
+        "pct": 2.344703252,
         "flag": "RED"
       }
     },
     {
       "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0040466|16|anytime_td",
+      "key": "market_proj_gap|00-0039530|16|receptions",
       "severity": "warning",
-      "player": "Raheim Sanders",
-      "gsis_id": "00-0040466",
-      "pos": "RB",
-      "team": "CLV",
+      "player": "Brevyn Spann-Ford",
+      "gsis_id": "00-0039530",
+      "pos": "TE",
+      "team": "DAL",
       "sheet": "primary",
       "week": 16,
-      "message": "Raheim Sanders (RB, CLV) Anytime TD rate: we project 0.09, the market implies 0.52 (odds pulled 2026-12-23 15:21-05:00)",
+      "message": "Brevyn Spann-Ford (TE, DAL) Rec: we project 1.1, the market implies 2.3 (odds pulled 2026-12-23 20:30-05:00)",
       "evidence": {
-        "stat": "anytime_td",
+        "stat": "receptions",
         "stats": [
-          "anytime_td"
+          "receptions"
         ],
-        "ours": 0.09,
-        "market_mean": 0.5243929636,
-        "delta": 0.4343929636,
-        "pct": 4.826588484,
+        "ours": 1.1,
+        "market_mean": 2.338748807,
+        "delta": 1.238748807,
+        "pct": 1.126135279,
         "flag": "RED"
       }
     },
@@ -342,7 +365,7 @@
         "roster_status": "ACT",
         "status_source": "nflverse",
         "sheet_status": "PS",
-        "ppr": 1.1
+        "ppr": 1.2
       }
     },
     {
@@ -355,10 +378,10 @@
       "team": "NE",
       "sheet": "primary",
       "week": 16,
-      "message": "Jack Westover (TE, NE) is on the active roster but has no row on the sheet (OurLads TE #1; promoted from the practice squad 2026-12-23)",
+      "message": "Jack Westover (TE, NE) is on the active roster but has no row on the sheet (OurLads FB #2; signed 2026-12-23)",
       "evidence": {
-        "ourlads_depth": 1,
-        "ourlads_pos": "TE",
+        "ourlads_depth": 2,
+        "ourlads_pos": "FB",
         "ourlads_stale": false,
         "nflverse_status": "DEV",
         "depth_chart_position": "TE",
@@ -398,9 +421,27 @@
       "message": "AJ Dillon (RB, PHI) sheet Status is PS but roster says ACT - promoted to the active roster",
       "evidence": {
         "roster_status": "ACT",
-        "status_source": "espn",
+        "status_source": "official",
         "sheet_status": "PS",
-        "ppr": 4.4
+        "ppr": 5.1
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039398|16",
+      "severity": "warning",
+      "player": "Joe Milton III",
+      "gsis_id": "00-0039398",
+      "pos": "QB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Joe Milton III (QB, PHI) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
       }
     },
     {
@@ -421,6 +462,24 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "WR",
         "status_abbr": "A01"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0034844|16",
+      "severity": "warning",
+      "player": "Saquon Barkley",
+      "gsis_id": "00-0034844",
+      "pos": "RB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Saquon Barkley (RB, PHI) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
       }
     },
     {
@@ -445,6 +504,29 @@
     },
     {
       "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0033288|16|receptions",
+      "severity": "warning",
+      "player": "George Kittle",
+      "gsis_id": "00-0033288",
+      "pos": "TE",
+      "team": "SF",
+      "sheet": "primary",
+      "week": 16,
+      "message": "George Kittle (TE, SF) Rec: we project 4.0, the market implies 5.4 (odds pulled 2026-12-23 20:30-05:00)",
+      "evidence": {
+        "stat": "receptions",
+        "stats": [
+          "receptions"
+        ],
+        "ours": 4.0,
+        "market_mean": 5.408087775,
+        "delta": 1.408087775,
+        "pct": 0.3520219438,
+        "flag": "RED"
+      }
+    },
+    {
+      "type": "market_proj_gap",
       "key": "market_proj_gap|00-0031408|16|rec_yds",
       "severity": "warning",
       "player": "Mike Evans",
@@ -453,7 +535,7 @@
       "team": "SF",
       "sheet": "primary",
       "week": 16,
-      "message": "Mike Evans (WR, SF) Rec Yds: we project 51.7, the market implies 67.8 (odds pulled 2026-12-23 15:21-05:00)",
+      "message": "Mike Evans (WR, SF) Rec Yds: we project 51.7, the market implies 67.8 (odds pulled 2026-12-23 20:30-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -479,9 +561,27 @@
       "message": "Craig Reynolds (RB, TB) sheet Status is PS but roster says ACT - promoted to the active roster",
       "evidence": {
         "roster_status": "ACT",
-        "status_source": "espn",
+        "status_source": "official",
         "sheet_status": "PS",
         "ppr": 0.2
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039589|16",
+      "severity": "warning",
+      "player": "Kameron Johnson",
+      "gsis_id": "00-0039589",
+      "pos": "WR",
+      "team": "TB",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Kameron Johnson (WR, TB) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
       }
     },
     {
@@ -610,6 +710,26 @@
         "earliest_return_week": 16,
         "designated_return_date": null,
         "on_sheet": false
+      }
+    },
+    {
+      "type": "missing_active",
+      "key": "missing_active|00-0041263|16",
+      "severity": "info",
+      "player": "Lake McRee",
+      "gsis_id": "00-0041263",
+      "pos": "TE",
+      "team": "ARZ",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Lake McRee (TE, ARZ) is on the active roster but has no row on the sheet (OurLads TE #4; signed 2026-12-23)",
+      "evidence": {
+        "ourlads_depth": 4,
+        "ourlads_pos": "TE",
+        "ourlads_stale": false,
+        "nflverse_status": "CUT",
+        "depth_chart_position": "TE",
+        "status_abbr": "P01"
       }
     },
     {
@@ -2892,12 +3012,12 @@
       "team": "SEA",
       "sheet": "primary",
       "week": 16,
-      "message": "George Holani (RB, SEA) on IR - first eligible Week 16 (already on the sheet)",
+      "message": "George Holani (RB, SEA) on IR - first eligible Week 16",
       "evidence": {
         "status": "IR",
         "earliest_return_week": 16,
         "designated_return_date": null,
-        "on_sheet": true
+        "on_sheet": false
       }
     },
     {
@@ -3258,10 +3378,10 @@
   "dismissed": [],
   "errors": [],
   "counts": {
-    "status_conflict": 1,
+    "status_conflict": 2,
+    "sheet_status_stale": 16,
+    "market_proj_gap": 6,
     "missing_active": 10,
-    "sheet_status_stale": 13,
-    "market_proj_gap": 4,
     "ir_return_window": 43,
     "unconfirmed_report": 24,
     "elevation_limit": 67,
