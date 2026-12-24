@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 16,
   "sheet": "primary",
-  "generated_at": "2026-12-23T22:03:43+00:00",
+  "generated_at": "2026-12-24T01:31:11+00:00",
   "inputs": {
     "snapshot_date": "2026-12-23",
     "nflverse_date": "2026-12-23",
-    "injury_week_updated": "2026-12-23T22:03:43+00:00",
-    "roster_state_updated": "2026-12-23T21:16:36+00:00"
+    "injury_week_updated": "2026-12-24T01:31:11+00:00",
+    "roster_state_updated": "2026-12-23T23:31:34+00:00"
   },
   "alerts": [
     {
@@ -98,7 +98,7 @@
       "team": "ATL",
       "sheet": "primary",
       "week": 16,
-      "message": "Brian Robinson (RB, ATL) Anytime TD rate: we project 0.18, the market implies 0.83 (odds pulled 2026-12-23 15:19-05:00)",
+      "message": "Brian Robinson (RB, ATL) Anytime TD rate: we project 0.18, the market implies 0.83 (odds pulled 2026-12-23 15:21-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -193,7 +193,7 @@
       "team": "CIN",
       "sheet": "primary",
       "week": 16,
-      "message": "Samaje Perine (RB, CIN) Anytime TD rate: we project 0.27, the market implies 0.89 (odds pulled 2026-12-23 15:19-05:00)",
+      "message": "Samaje Perine (RB, CIN) Anytime TD rate: we project 0.27, the market implies 0.89 (odds pulled 2026-12-23 15:21-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -216,7 +216,7 @@
       "team": "CLV",
       "sheet": "primary",
       "week": 16,
-      "message": "Raheim Sanders (RB, CLV) Anytime TD rate: we project 0.09, the market implies 0.52 (odds pulled 2026-12-23 15:19-05:00)",
+      "message": "Raheim Sanders (RB, CLV) Anytime TD rate: we project 0.09, the market implies 0.52 (odds pulled 2026-12-23 15:21-05:00)",
       "evidence": {
         "stat": "anytime_td",
         "stats": [
@@ -347,6 +347,26 @@
     },
     {
       "type": "missing_active",
+      "key": "missing_active|00-0039305|16",
+      "severity": "warning",
+      "player": "Jack Westover",
+      "gsis_id": "00-0039305",
+      "pos": "TE",
+      "team": "NE",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Jack Westover (TE, NE) is on the active roster but has no row on the sheet (OurLads TE #1; promoted from the practice squad 2026-12-23)",
+      "evidence": {
+        "ourlads_depth": 1,
+        "ourlads_pos": "TE",
+        "ourlads_stale": false,
+        "nflverse_status": "DEV",
+        "depth_chart_position": "TE",
+        "status_abbr": "P06"
+      }
+    },
+    {
+      "type": "missing_active",
       "key": "missing_active|00-0041145|16",
       "severity": "warning",
       "player": "Dominic Zvada",
@@ -363,6 +383,24 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "K",
         "status_abbr": "I01"
+      }
+    },
+    {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0036265|16",
+      "severity": "warning",
+      "player": "AJ Dillon",
+      "gsis_id": "00-0036265",
+      "pos": "RB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 16,
+      "message": "AJ Dillon (RB, PHI) sheet Status is PS but roster says ACT - promoted to the active roster",
+      "evidence": {
+        "roster_status": "ACT",
+        "status_source": "espn",
+        "sheet_status": "PS",
+        "ppr": 4.4
       }
     },
     {
@@ -415,7 +453,7 @@
       "team": "SF",
       "sheet": "primary",
       "week": 16,
-      "message": "Mike Evans (WR, SF) Rec Yds: we project 51.7, the market implies 67.8 (odds pulled 2026-12-23 15:19-05:00)",
+      "message": "Mike Evans (WR, SF) Rec Yds: we project 51.7, the market implies 67.8 (odds pulled 2026-12-23 15:21-05:00)",
       "evidence": {
         "stat": "rec_yds",
         "stats": [
@@ -2724,26 +2762,6 @@
       }
     },
     {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0040908|16",
-      "severity": "info",
-      "player": "Keyshawn James-Newby",
-      "gsis_id": "00-0040908",
-      "pos": "LB",
-      "team": "PHI",
-      "sheet": "primary",
-      "week": 16,
-      "message": "Keyshawn James-Newby (LB, PHI) has used 3/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 3,
-        "elevation_dates": [
-          "2026-10-17",
-          "2026-10-26",
-          "2026-12-18"
-        ]
-      }
-    },
-    {
       "type": "ir_return_window",
       "key": "ir_return_window|00-0036862|16",
       "severity": "info",
@@ -2958,6 +2976,26 @@
           "2026-11-07",
           "2026-11-09"
         ]
+      }
+    },
+    {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0039165|16",
+      "severity": "info",
+      "player": "Zach Charbonnet",
+      "gsis_id": "00-0039165",
+      "pos": "RB",
+      "team": "SEA",
+      "sheet": "primary",
+      "week": 16,
+      "message": "Zach Charbonnet (RB, SEA) did not practice on the latest report (Concussion); projected 14.1 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-22": "DNP",
+          "2026-12-23": "DNP"
+        },
+        "injury": "Concussion",
+        "ppr": 14.1
       }
     },
     {
@@ -3241,12 +3279,12 @@
   "errors": [],
   "counts": {
     "status_conflict": 1,
-    "missing_active": 9,
-    "sheet_status_stale": 12,
+    "missing_active": 10,
+    "sheet_status_stale": 13,
     "market_proj_gap": 4,
     "ir_return_window": 43,
     "unconfirmed_report": 24,
-    "elevation_limit": 68,
-    "dnp_but_projected": 1
+    "elevation_limit": 67,
+    "dnp_but_projected": 2
   }
 }
