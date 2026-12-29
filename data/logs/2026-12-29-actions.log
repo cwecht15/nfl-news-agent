@@ -1,0 +1,326 @@
+2026-12-29 18:21:15,324 [INFO] orchestrator: ============================================================
+2026-12-29 18:21:15,324 [INFO] orchestrator: NFL News Agent - Daily Run: 2026-12-29
+2026-12-29 18:21:15,324 [INFO] orchestrator: ============================================================
+2026-12-29 18:21:15,342 [INFO] orchestrator: Season phase: in_season (week 17, Tue, secondary sheet read)
+2026-12-29 18:21:15,342 [INFO] orchestrator: Step 1: Collecting from all sources (parallel)...
+2026-12-29 18:21:15,402 [INFO] collectors.rss_collector: Collecting ESPN team-specific news for 32 teams...
+2026-12-29 18:21:15,421 [INFO] collectors.rss_collector: Polling 36 RSS feeds (lookback=28h)...
+2026-12-29 18:21:15,443 [INFO] collectors.fantasypoints_collector: Fetching FantasyPoints articles (lookback=24h, cap=15)
+2026-12-29 18:21:15,444 [INFO] collectors.web_scraper: Scraping 35 web sources...
+2026-12-29 18:21:15,450 [INFO] collectors.web_scraper: Scraping NFL.com transactions [trades]: https://www.nfl.com/transactions/league/trades/2026/12
+2026-12-29 18:21:15,475 [INFO] collectors.beat_writer_collector: No beat writers configured.
+2026-12-29 18:21:15,485 [INFO] collectors.twitter_collector: Scanning 1 Twitter list(s) (lookback=28h, max=1000, replies=False)...
+2026-12-29 18:21:15,586 [ERROR] collectors.reddit_collector: Failed to fetch r/nfl RSS: 404 Client Error: Not Found for url: https://www.reddit.com/r/nfl/new/.rss
+2026-12-29 18:21:15,702 [INFO] collectors.web_scraper: Scraping NFL.com transactions [signings]: https://www.nfl.com/transactions/league/signings/2026/12
+2026-12-29 18:21:15,832 [WARNING] collectors.twitter_collector: TwitterAPI.io request failed for list 52021139: 410 Client Error: Gone for url: https://api.twitterapi.io/twitter/list/tweets?listId=52021139&cursor=&includeReplies=false&sinceTime=1798467675
+2026-12-29 18:21:15,838 [INFO] collectors.twitter_collector: NFL Insiders [52021139]: 0 new tweet(s)
+2026-12-29 18:21:15,870 [INFO] collectors.web_scraper: Scraping NFL.com transactions [reserve-list]: https://www.nfl.com/transactions/league/reserve-list/2026/12
+2026-12-29 18:21:15,883 [INFO] collectors.twitter_collector: Collected 0 tweet(s) (61531 total seen).
+2026-12-29 18:21:15,995 [INFO] collectors.web_scraper: Scraping NFL.com transactions [waivers]: https://www.nfl.com/transactions/league/waivers/2026/12
+2026-12-29 18:21:16,111 [INFO] collectors.web_scraper: Scraping NFL.com transactions [terminations]: https://www.nfl.com/transactions/league/terminations/2026/12
+2026-12-29 18:21:16,211 [INFO] collectors.web_scraper: Scraping NFL.com transactions [other]: https://www.nfl.com/transactions/league/other/2026/12
+2026-12-29 18:21:16,314 [INFO] collectors.web_scraper: Scraping NFL.com transactions [trades]: https://www.nfl.com/transactions/league/trades/2026/11
+2026-12-29 18:21:16,418 [INFO] collectors.web_scraper: Scraping NFL.com transactions [signings]: https://www.nfl.com/transactions/league/signings/2026/11
+2026-12-29 18:21:16,530 [INFO] collectors.web_scraper: Scraping NFL.com transactions [reserve-list]: https://www.nfl.com/transactions/league/reserve-list/2026/11
+2026-12-29 18:21:16,646 [INFO] collectors.web_scraper: Scraping NFL.com transactions [waivers]: https://www.nfl.com/transactions/league/waivers/2026/11
+2026-12-29 18:21:16,761 [INFO] collectors.web_scraper: Scraping NFL.com transactions [terminations]: https://www.nfl.com/transactions/league/terminations/2026/11
+2026-12-29 18:21:16,873 [INFO] collectors.web_scraper: Scraping NFL.com transactions [other]: https://www.nfl.com/transactions/league/other/2026/11
+2026-12-29 18:21:16,969 [INFO] collectors.web_scraper: Found 13 transactions.
+2026-12-29 18:21:18,753 [INFO] collectors.fantasypoints_collector: FantasyPoints: 0 articles within window.
+2026-12-29 18:21:18,969 [INFO] collectors.web_scraper: Scraping NFL.com injuries: https://www.nfl.com/injuries/
+2026-12-29 18:21:19,078 [INFO] collectors.web_scraper: Found injury reports for 0 teams.
+2026-12-29 18:21:21,088 [INFO] collectors.web_scraper: Scraping The Athletic NFL: https://www.nytimes.com/athletic/nfl/
+2026-12-29 18:21:44,511 [INFO] collectors.web_scraper: Found 22 recent Athletic NFL stories across 32 team pages.
+2026-12-29 18:21:51,434 [INFO] collectors.web_scraper: SI team ARI: 10 items (avg body 3144 chars) from https://www.si.com/nfl/cardinals
+2026-12-29 18:21:53,644 [INFO] collectors.rss_collector: Collected 45 unique articles from ESPN team feeds.
+2026-12-29 18:21:53,644 [INFO] collectors.rss_collector: ESPN bodies: 12 via content API, 0 via page scrape, 22 empty.
+2026-12-29 18:21:57,999 [INFO] collectors.web_scraper: SI team ATL: 10 items (avg body 3771 chars) from https://www.si.com/nfl/falcons
+2026-12-29 18:22:04,458 [INFO] collectors.web_scraper: SI team BAL: 10 items (avg body 5896 chars) from https://www.si.com/nfl/ravens
+2026-12-29 18:22:10,828 [INFO] collectors.web_scraper: SI team BUF: 10 items (avg body 3459 chars) from https://www.si.com/nfl/bills
+2026-12-29 18:22:17,122 [INFO] collectors.web_scraper: SI team CAR: 10 items (avg body 3714 chars) from https://www.si.com/nfl/panthers
+2026-12-29 18:22:23,621 [INFO] collectors.web_scraper: SI team CHI: 10 items (avg body 3713 chars) from https://www.si.com/nfl/bears
+2026-12-29 18:22:30,134 [INFO] collectors.web_scraper: SI team CIN: 10 items (avg body 2821 chars) from https://www.si.com/nfl/bengals
+2026-12-29 18:22:37,115 [INFO] collectors.web_scraper: SI team CLE: 10 items (avg body 3568 chars) from https://www.si.com/nfl/browns
+2026-12-29 18:22:38,910 [INFO] collectors.rss_collector: Collected 310 items from RSS feeds.
+2026-12-29 18:22:43,707 [INFO] collectors.web_scraper: SI team DAL: 10 items (avg body 2969 chars) from https://www.si.com/nfl/cowboys
+2026-12-29 18:22:48,053 [WARNING] collectors.web_scraper: SI team fetch failed for SI Broncos: 502 Server Error: Bad Gateway for url: https://www.si.com/nfl/broncos
+2026-12-29 18:22:50,133 [WARNING] collectors.web_scraper: SI team fetch failed for SI Lions: 502 Server Error: Bad Gateway for url: https://www.si.com/nfl/lions
+2026-12-29 18:22:57,435 [INFO] collectors.web_scraper: SI team GB: 10 items (avg body 7375 chars) from https://www.si.com/nfl/packers
+2026-12-29 18:23:04,235 [INFO] collectors.web_scraper: SI team HOU: 10 items (avg body 4127 chars) from https://www.si.com/nfl/texans
+2026-12-29 18:23:10,716 [INFO] collectors.web_scraper: SI team IND: 10 items (avg body 5338 chars) from https://www.si.com/nfl/colts
+2026-12-29 18:23:17,580 [INFO] collectors.web_scraper: SI team JAX: 10 items (avg body 4892 chars) from https://www.si.com/nfl/jaguars
+2026-12-29 18:23:24,214 [INFO] collectors.web_scraper: SI team KC: 10 items (avg body 4353 chars) from https://www.si.com/nfl/chiefs
+2026-12-29 18:23:31,429 [INFO] collectors.web_scraper: SI team LAC: 10 items (avg body 3248 chars) from https://www.si.com/nfl/chargers
+2026-12-29 18:23:37,964 [INFO] collectors.web_scraper: SI team LAR: 10 items (avg body 4710 chars) from https://www.si.com/nfl/rams
+2026-12-29 18:23:45,035 [INFO] collectors.web_scraper: SI team LV: 10 items (avg body 4095 chars) from https://www.si.com/nfl/raiders
+2026-12-29 18:23:51,362 [INFO] collectors.web_scraper: SI team MIA: 10 items (avg body 5672 chars) from https://www.si.com/nfl/dolphins
+2026-12-29 18:23:58,607 [INFO] collectors.web_scraper: SI team MIN: 10 items (avg body 4249 chars) from https://www.si.com/nfl/vikings
+2026-12-29 18:24:04,649 [INFO] collectors.web_scraper: SI team NE: 10 items (avg body 3540 chars) from https://www.si.com/nfl/patriots
+2026-12-29 18:24:11,533 [INFO] collectors.web_scraper: SI team NO: 10 items (avg body 5595 chars) from https://www.si.com/nfl/saints
+2026-12-29 18:24:18,619 [INFO] collectors.web_scraper: SI team NYG: 10 items (avg body 4493 chars) from https://www.si.com/nfl/giants
+2026-12-29 18:24:25,354 [INFO] collectors.web_scraper: SI team NYJ: 9 items (avg body 5307 chars) from https://www.si.com/nfl/jets
+2026-12-29 18:24:31,817 [INFO] collectors.web_scraper: SI team PHI: 10 items (avg body 4056 chars) from https://www.si.com/nfl/eagles
+2026-12-29 18:24:38,508 [INFO] collectors.web_scraper: SI team PIT: 10 items (avg body 3196 chars) from https://www.si.com/nfl/steelers
+2026-12-29 18:24:45,099 [INFO] collectors.web_scraper: SI team SEA: 10 items (avg body 2902 chars) from https://www.si.com/nfl/seahawks
+2026-12-29 18:24:51,103 [INFO] collectors.web_scraper: SI team SF: 10 items (avg body 3490 chars) from https://www.si.com/nfl/49ers
+2026-12-29 18:24:57,676 [INFO] collectors.web_scraper: SI team TB: 10 items (avg body 3376 chars) from https://www.si.com/nfl/buccaneers
+2026-12-29 18:25:04,978 [INFO] collectors.web_scraper: SI team TEN: 10 items (avg body 3396 chars) from https://www.si.com/nfl/titans
+2026-12-29 18:25:12,179 [INFO] collectors.web_scraper: SI team WAS: 10 items (avg body 5481 chars) from https://www.si.com/nfl/commanders
+2026-12-29 18:25:14,179 [INFO] collectors.web_scraper: Collected 334 items from web scraping.
+2026-12-29 18:25:14,201 [INFO] collectors.rss_collector: Saved 355 RSS items to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2026-12-29/rss.json
+2026-12-29 18:25:14,218 [INFO] collectors.web_scraper: Saved 334 web items to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2026-12-29/web.json
+2026-12-29 18:25:14,219 [INFO] collectors.reddit_collector: Saved 0 Reddit items to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2026-12-29/reddit.json
+2026-12-29 18:25:14,219 [INFO] collectors.beat_writer_collector: Saved 0 beat writer news items + 0 transcripts to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2026-12-29/beat_writers.json
+2026-12-29 18:25:14,219 [INFO] collectors.fantasypoints_collector: Saved 0 FantasyPoints items to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2026-12-29/fantasypoints.json
+2026-12-29 18:25:14,219 [INFO] collectors.twitter_collector: Saved 0 tweet records (0 new this run) to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2026-12-29/twitter.json
+2026-12-29 18:25:14,440 [WARNING] orchestrator: Source alert [ERROR] SI Broncos: Fetch failed: 502 Server Error: Bad Gateway for url: https://www.si.com/nfl/broncos
+2026-12-29 18:25:14,440 [WARNING] orchestrator: Source alert [ERROR] SI Lions: Fetch failed: 502 Server Error: Bad Gateway for url: https://www.si.com/nfl/lions
+2026-12-29 18:25:14,440 [WARNING] orchestrator: Source alert [WARNING] Reddit: Reddit has failed 37 consecutive times. Last success: 2026-11-17 12:55. Last error: returned 0 items
+2026-12-29 18:25:14,440 [INFO] orchestrator: Collection complete: 689 news items
+2026-12-29 18:25:14,447 [INFO] processing.quality_filter: Quality filter dropped 6 items
+2026-12-29 18:25:14,447 [INFO] orchestrator: Quality filter: dropped 6 items (e.g. Lions, Bears set for NFC North title clash; grading 24 college football coaching)
+2026-12-29 18:25:14,462 [INFO] processing.quality_filter: Injury classifier retagged 26 items
+2026-12-29 18:25:14,462 [INFO] orchestrator: Injury classifier: retagged 26 items as injuries (e.g. Report: Brian Branch did not suffer major injury, dealing with back soreness)
+2026-12-29 18:25:14,462 [INFO] orchestrator: Step 2: Deduplicating stories...
+2026-12-29 18:25:19,391 [INFO] processing.deduplicator: Loading embedding model 'all-MiniLM-L6-v2' for deduplication...
+2026-12-29 18:25:19,392 [INFO] sentence_transformers.base.model: No device provided, using cpu
+2026-12-29 18:25:19,547 [INFO] httpx2: HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-29 18:25:19,653 [INFO] httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-29 18:25:19,655 [INFO] sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4053.53it/s]
+2026-12-29 18:25:19,891 [INFO] httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-29 18:25:19,979 [INFO] httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-29 18:25:20,092 [INFO] httpx2: HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-29 18:25:20,093 [WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Batches:   0%|          | 0/22 [00:00<?, ?it/s]Batches:   5%|▍         | 1/22 [00:01<00:22,  1.06s/it]Batches:  14%|█▎        | 3/22 [00:01<00:06,  2.87it/s]Batches:  23%|██▎       | 5/22 [00:01<00:03,  4.61it/s]Batches:  32%|███▏      | 7/22 [00:01<00:02,  6.24it/s]Batches:  41%|████      | 9/22 [00:01<00:01,  7.67it/s]Batches:  50%|█████     | 11/22 [00:01<00:01,  8.80it/s]Batches:  59%|█████▉    | 13/22 [00:02<00:00,  9.94it/s]Batches:  68%|██████▊   | 15/22 [00:02<00:00, 10.81it/s]Batches:  77%|███████▋  | 17/22 [00:02<00:00, 11.93it/s]Batches:  86%|████████▋ | 19/22 [00:02<00:00, 12.82it/s]Batches:  95%|█████████▌| 21/22 [00:02<00:00, 13.84it/s]Batches: 100%|██████████| 22/22 [00:02<00:00,  8.34it/s]
+2026-12-29 18:25:22,735 [INFO] processing.deduplicator: Using embedding-based deduplication (all-MiniLM-L6-v2).
+2026-12-29 18:25:22,934 [INFO] processing.deduplicator: Deduplicated 683 items into 530 story groups.
+2026-12-29 18:25:22,936 [INFO] orchestrator: Deduplicated: 683 items -> 530 unique stories
+2026-12-29 18:25:22,937 [INFO] orchestrator: Step 2b: Filtering cross-day duplicates...
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   2%|▏         | 1/58 [00:00<00:13,  4.33it/s]Batches:   3%|▎         | 2/58 [00:00<00:09,  6.22it/s]Batches:   7%|▋         | 4/58 [00:00<00:06,  8.04it/s]Batches:  10%|█         | 6/58 [00:00<00:05,  9.11it/s]Batches:  14%|█▍        | 8/58 [00:00<00:05,  9.68it/s]Batches:  17%|█▋        | 10/58 [00:01<00:04, 10.18it/s]Batches:  21%|██        | 12/58 [00:01<00:04, 10.61it/s]Batches:  24%|██▍       | 14/58 [00:01<00:04, 10.92it/s]Batches:  28%|██▊       | 16/58 [00:01<00:03, 11.13it/s]Batches:  31%|███       | 18/58 [00:01<00:03, 11.47it/s]Batches:  34%|███▍      | 20/58 [00:01<00:03, 11.77it/s]Batches:  38%|███▊      | 22/58 [00:02<00:02, 12.02it/s]Batches:  41%|████▏     | 24/58 [00:02<00:02, 12.11it/s]Batches:  45%|████▍     | 26/58 [00:02<00:02, 12.29it/s]Batches:  48%|████▊     | 28/58 [00:02<00:02, 12.44it/s]Batches:  52%|█████▏    | 30/58 [00:02<00:02, 12.71it/s]Batches:  55%|█████▌    | 32/58 [00:02<00:02, 12.89it/s]Batches:  59%|█████▊    | 34/58 [00:03<00:01, 13.19it/s]Batches:  62%|██████▏   | 36/58 [00:03<00:01, 13.30it/s]Batches:  66%|██████▌   | 38/58 [00:03<00:01, 13.54it/s]Batches:  69%|██████▉   | 40/58 [00:03<00:01, 13.72it/s]Batches:  72%|███████▏  | 42/58 [00:03<00:01, 14.08it/s]Batches:  76%|███████▌  | 44/58 [00:03<00:00, 14.33it/s]Batches:  79%|███████▉  | 46/58 [00:03<00:00, 14.66it/s]Batches:  83%|████████▎ | 48/58 [00:03<00:00, 14.83it/s]Batches:  86%|████████▌ | 50/58 [00:04<00:00, 15.21it/s]Batches:  90%|████████▉ | 52/58 [00:04<00:00, 15.21it/s]Batches:  93%|█████████▎| 54/58 [00:04<00:00, 15.29it/s]Batches:  97%|█████████▋| 56/58 [00:04<00:00, 15.85it/s]Batches: 100%|██████████| 58/58 [00:04<00:00, 12.74it/s]
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter: Cross-day filter: 530 -> 434 items (96 suppressed, lookback=2 days, threshold=0.82).
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.99): Seahawks vs. Panthers odds: Opening lines for Week 17 matchup
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.86): Titans vs. Steelers odds: Opening lines for Week 17 matchup
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): 2027 NFL draft order projections for Round 1, chances for top pick after Week 16
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.82): Eagles vs. 49ers odds: Opening lines for Week 17 matchup
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.84): Falcons vs. Saints odds: Opening lines for Week 17 matchup
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.85): How will the Steelers handle their Mike McCarthy problem?
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.82): Broncos vs. Patriots odds: Opening lines for Week 17 matchup
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.82): Browns vs. Colts odds: Opening lines for Week 17 matchup
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.84): Lions vs. Giants odds, NFL Week 16 picks, player props: Expert's best bets for Monday Night Football matchup
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.82): Vikings vs. Jets odds: Opening lines for Week 17 matchup
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.93): Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Lions-Giants, MNF
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.99): Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.83): NFC playoff picture: The 49ers remain No. 1; Lions inch closer to the Bears after win
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): 2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.89): Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles
+2026-12-29 18:25:28,136 [INFO] processing.cross_day_filter:   suppressed (sim=0.93): Kingdom Keys revisited: Chiefs hit all 3 keys in win over 49ers
+2026-12-29 18:25:28,137 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): The Good, Bad and Ugly From Cardinals' Blowout Loss to Saints
+2026-12-29 18:25:28,137 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): 4 Big Takeaways: Cardinals' Defense Invisible in Saints Blowout
+2026-12-29 18:25:28,137 [INFO] processing.cross_day_filter:   ... and 76 more
+2026-12-29 18:25:28,137 [INFO] orchestrator: Cross-day filter: 530 -> 434 unique stories (96 suppressed as repeats)
+2026-12-29 18:25:29,353 [INFO] orchestrator: Game lines via API: 9 credits, 69336 remaining (16 games, 0 changes)
+2026-12-29 18:25:29,353 [INFO] orchestrator: Step 2c: Reading market lines...
+2026-12-29 18:25:38,315 [INFO] orchestrator: Market lines: week 17, 16 games, 695 player-stats, 554 changes (market_only=2, prop_new=552); odds pulled 2026-12-29T09:08-05:00; game lines via API 2026-12-29T13:25:28-05:00
+2026-12-29 18:25:38,316 [INFO] orchestrator: Step 3: Summarizing with OpenAI API...
+2026-12-29 18:25:38,656 [INFO] processing.summarizer: Summarizing with openai/gpt-5.4-mini: 13 transactions, 15 injuries, 406 general news
+2026-12-29 18:25:38,820 [INFO] processing.summarizer: Loaded position lookup for 2581 players from depth charts
+2026-12-29 18:25:38,832 [INFO] processing.summarizer: Generating transactions summary...
+2026-12-29 18:25:58,874 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:25:58,912 [INFO] processing.summarizer: Generating injury report...
+2026-12-29 18:26:14,458 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:26:14,459 [INFO] processing.summarizer: Generating league-wide notes...
+2026-12-29 18:26:18,257 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:26:18,258 [INFO] processing.summarizer: Generating team notes...
+2026-12-29 18:26:51,991 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:27:15,941 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:27:34,970 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:27:45,178 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:27:58,736 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:28:18,492 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:28:37,541 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:28:50,866 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:29:01,225 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:29:27,722 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:29:41,662 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:29:48,561 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:30:06,650 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:30:21,447 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:30:41,349 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:31:01,979 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:31:14,691 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:31:24,364 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:31:40,574 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:31:51,789 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:32:19,971 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:32:34,016 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:32:44,420 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:32:59,263 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:33:23,085 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:33:38,373 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:33:56,121 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:34:22,556 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:34:42,776 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:35:03,712 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:35:22,404 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:35:49,244 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:35:49,245 [INFO] processing.summarizer: LLM usage: 35 requests | input=160685 tokens (cached=0, uncached=160685) | output=99085 tokens (reasoning=90485) | estimated cost=$0.5664
+2026-12-29 18:35:49,246 [INFO] orchestrator: LLM summary: openai/gpt-5.4-mini | calls=35 | input=160685 | output=99085 | estimated cost=$0.5664
+2026-12-29 18:35:49,246 [INFO] orchestrator: LLM note: Exact token usage comes from OpenAI Responses API metadata.
+2026-12-29 18:35:49,247 [INFO] orchestrator: Step 4: Snapshotting weekly projections...
+2026-12-29 18:36:00,415 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in ATL block (row 42): metric columns differ from the first block
+2026-12-29 18:36:00,417 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in BLT block (row 75): metric columns differ from the first block
+2026-12-29 18:36:00,418 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in BUF block (row 108): metric columns differ from the first block
+2026-12-29 18:36:00,419 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CAR block (row 141): metric columns differ from the first block
+2026-12-29 18:36:00,421 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CHI block (row 174): metric columns differ from the first block
+2026-12-29 18:36:00,422 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CIN block (row 207): metric columns differ from the first block
+2026-12-29 18:36:00,423 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CLV block (row 240): metric columns differ from the first block
+2026-12-29 18:36:00,424 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in DAL block (row 273): metric columns differ from the first block
+2026-12-29 18:36:00,426 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in DEN block (row 306): metric columns differ from the first block
+2026-12-29 18:36:00,427 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in DET block (row 339): metric columns differ from the first block
+2026-12-29 18:36:00,428 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in GB block (row 372): metric columns differ from the first block
+2026-12-29 18:36:00,430 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in HST block (row 405): metric columns differ from the first block
+2026-12-29 18:36:00,431 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in IND block (row 438): metric columns differ from the first block
+2026-12-29 18:36:00,433 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in JAX block (row 471): metric columns differ from the first block
+2026-12-29 18:36:00,434 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in KC block (row 504): metric columns differ from the first block
+2026-12-29 18:36:00,435 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in LA block (row 537): metric columns differ from the first block
+2026-12-29 18:36:00,436 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in LAC block (row 570): metric columns differ from the first block
+2026-12-29 18:36:00,438 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in LV block (row 603): metric columns differ from the first block
+2026-12-29 18:36:00,439 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in MIA block (row 636): metric columns differ from the first block
+2026-12-29 18:36:00,441 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in MIN block (row 669): metric columns differ from the first block
+2026-12-29 18:36:00,442 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NE block (row 702): metric columns differ from the first block
+2026-12-29 18:36:00,443 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NO block (row 735): metric columns differ from the first block
+2026-12-29 18:36:00,445 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NYG block (row 768): metric columns differ from the first block
+2026-12-29 18:36:00,446 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NYJ block (row 801): metric columns differ from the first block
+2026-12-29 18:36:00,447 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in PHI block (row 834): metric columns differ from the first block
+2026-12-29 18:36:00,449 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in PIT block (row 867): metric columns differ from the first block
+2026-12-29 18:36:00,450 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in SEA block (row 900): metric columns differ from the first block
+2026-12-29 18:36:00,452 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in SF block (row 933): metric columns differ from the first block
+2026-12-29 18:36:00,453 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in TB block (row 966): metric columns differ from the first block
+2026-12-29 18:36:00,454 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in TEN block (row 999): metric columns differ from the first block
+2026-12-29 18:36:00,455 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in WAS block (row 1032): metric columns differ from the first block
+2026-12-29 18:36:00,575 [INFO] processing.weekly_projections: Saved primary weekly snapshot wk17 (2026-12-29): players=538, games=32, output=538, kickers=32
+2026-12-29 18:36:00,575 [INFO] processing.weekly_projections: No earlier players snapshot for primary wk17 — baseline
+2026-12-29 18:36:00,575 [INFO] processing.weekly_projections: No earlier kickers snapshot for primary wk17 — baseline
+2026-12-29 18:36:00,575 [INFO] processing.weekly_projections: No earlier games snapshot for primary wk17 — baseline
+2026-12-29 18:36:00,575 [INFO] processing.weekly_projections: No earlier output snapshot for primary wk17 — baseline
+2026-12-29 18:36:29,448 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in ATL block (row 42): metric columns differ from the first block
+2026-12-29 18:36:29,449 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in BLT block (row 75): metric columns differ from the first block
+2026-12-29 18:36:29,450 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in BUF block (row 108): metric columns differ from the first block
+2026-12-29 18:36:29,452 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CAR block (row 141): metric columns differ from the first block
+2026-12-29 18:36:29,453 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CHI block (row 174): metric columns differ from the first block
+2026-12-29 18:36:29,454 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CIN block (row 207): metric columns differ from the first block
+2026-12-29 18:36:29,455 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CLV block (row 240): metric columns differ from the first block
+2026-12-29 18:36:29,457 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in DAL block (row 273): metric columns differ from the first block
+2026-12-29 18:36:29,458 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in DEN block (row 306): metric columns differ from the first block
+2026-12-29 18:36:29,459 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in DET block (row 339): metric columns differ from the first block
+2026-12-29 18:36:29,460 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in GB block (row 372): metric columns differ from the first block
+2026-12-29 18:36:29,462 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in HST block (row 405): metric columns differ from the first block
+2026-12-29 18:36:29,463 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in IND block (row 438): metric columns differ from the first block
+2026-12-29 18:36:29,464 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in JAX block (row 471): metric columns differ from the first block
+2026-12-29 18:36:29,466 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in KC block (row 504): metric columns differ from the first block
+2026-12-29 18:36:29,467 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in LA block (row 537): metric columns differ from the first block
+2026-12-29 18:36:29,468 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in LAC block (row 570): metric columns differ from the first block
+2026-12-29 18:36:29,469 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in LV block (row 603): metric columns differ from the first block
+2026-12-29 18:36:29,471 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in MIA block (row 636): metric columns differ from the first block
+2026-12-29 18:36:29,472 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in MIN block (row 669): metric columns differ from the first block
+2026-12-29 18:36:29,474 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NE block (row 702): metric columns differ from the first block
+2026-12-29 18:36:29,475 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NO block (row 735): metric columns differ from the first block
+2026-12-29 18:36:29,477 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NYG block (row 768): metric columns differ from the first block
+2026-12-29 18:36:29,478 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NYJ block (row 801): metric columns differ from the first block
+2026-12-29 18:36:29,479 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in PHI block (row 834): metric columns differ from the first block
+2026-12-29 18:36:29,481 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in PIT block (row 867): metric columns differ from the first block
+2026-12-29 18:36:29,482 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in SEA block (row 900): metric columns differ from the first block
+2026-12-29 18:36:29,484 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in SF block (row 933): metric columns differ from the first block
+2026-12-29 18:36:29,485 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in TB block (row 966): metric columns differ from the first block
+2026-12-29 18:36:29,486 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in TEN block (row 999): metric columns differ from the first block
+2026-12-29 18:36:29,487 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in WAS block (row 1032): metric columns differ from the first block
+2026-12-29 18:36:29,606 [INFO] processing.weekly_projections: Saved secondary weekly snapshot wk17 (2026-12-29): players=537, games=32, output=537, kickers=32
+2026-12-29 18:36:29,606 [INFO] processing.weekly_projections: No earlier players snapshot for secondary wk17 — baseline
+2026-12-29 18:36:29,606 [INFO] processing.weekly_projections: No earlier kickers snapshot for secondary wk17 — baseline
+2026-12-29 18:36:29,606 [INFO] processing.weekly_projections: No earlier games snapshot for secondary wk17 — baseline
+2026-12-29 18:36:29,607 [INFO] processing.weekly_projections: No earlier output snapshot for secondary wk17 — baseline
+2026-12-29 18:36:29,607 [INFO] processing.weekly_projections: Weekly snapshot done: week 17, active sheet primary (primary=wk17, secondary=wk17)
+2026-12-29 18:36:29,613 [INFO] orchestrator: Weekly projections: week 17, working sheet primary, sheet weeks {'primary': 17, 'secondary': 17} | 0 rank movers
+2026-12-29 18:36:29,613 [INFO] orchestrator: Step 5: Updating depth charts...
+2026-12-29 18:36:34,115 [INFO] collectors.depth_chart_collector: Saved 2586 depth chart entries to /home/runner/work/nfl-news-agent/nfl-news-agent/data/depth_charts/2026-12-29.json
+2026-12-29 18:36:34,120 [INFO] orchestrator: Depth chart reserve-list crossings: 4
+2026-12-29 18:36:34,120 [INFO] orchestrator: Depth chart changes: 3 promotions, 3 demotions, 5 added, 0 removed, 0 team moves
+2026-12-29 18:36:34,247 [INFO] collectors.espn_transactions_collector: ESPN transactions: newest row 2026-12-28 is older than 2026-12-29 — refetching (attempt 1/3)
+2026-12-29 18:36:37,326 [INFO] collectors.espn_transactions_collector: ESPN transactions: newest row 2026-12-28 is older than 2026-12-29 — refetching (attempt 2/3)
+2026-12-29 18:36:40,358 [INFO] collectors.espn_transactions_collector: ESPN elevations: 5 in the last 4 days (32 parsed from 100 rows, newest row 2026-12-28); practice-squad promotions: 1
+2026-12-29 18:36:40,358 [INFO] orchestrator: Step 5f: 5 practice-squad elevations from ESPN (ARI, DET, NYG)
+2026-12-29 18:36:40,358 [INFO] orchestrator: Step 5f: 1 practice-squad promotions from ESPN (MIA)
+2026-12-29 18:36:40,712 [INFO] collectors.cbs_transactions_collector: CBS elevations: 0 not yet in ESPN (6 move rows since 2026-12-27, 432 rows on the page, newest 2026-12-29)
+2026-12-29 18:36:40,713 [INFO] orchestrator: Step 5b: Updating roster events/state...
+2026-12-29 18:36:40,744 [INFO] collectors.nflverse_roster_collector: Fetching nflverse roster: https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv
+2026-12-29 18:36:40,954 [INFO] collectors.nflverse_roster_collector: nflverse roster: 3108 rows (1013099 bytes)
+2026-12-29 18:36:40,970 [INFO] collectors.nflverse_roster_collector: nflverse normalize: 2 rows without gsis_id skipped, 0 duplicate gsis rows
+2026-12-29 18:36:40,989 [INFO] collectors.nflverse_roster_collector: Saved nflverse snapshot: 3106 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/nflverse/2026-12-29.json
+2026-12-29 18:36:41,108 [INFO] processing.roster_events: Roster ledger: 31 reported events confirmed
+2026-12-29 18:36:41,109 [INFO] processing.roster_events: Roster ledger: 4 guessed promotions relabeled as elevations
+2026-12-29 18:36:41,179 [INFO] processing.roster_events: Saved roster state: 3154 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/state.json
+2026-12-29 18:36:41,237 [INFO] processing.roster_events: Roster step 2026-12-29: {"nflverse_transitions": 253, "nflverse_events": 36, "nflcom_events": 13, "news_events": 11, "ourlads_events": 4, "espn_elevations": 6, "promotions_relabeled": 4, "appended": 47, "ledger": 8048, "confirmed_new": 2}
+2026-12-29 18:36:41,244 [INFO] orchestrator: Roster events: 47 new (appended=47, confirmed_new=2, espn_elevations=6, ledger=8048, news_events=11, nflcom_events=13, nflverse_events=36, nflverse_transitions=253, ourlads_events=4, promotions_relabeled=4, status={'ACT': 1709, 'EXE': 2, 'FA': 417, 'IR': 364, 'NFI': 5, 'PS': 602, 'PUP': 13, 'RET': 21, 'SUS': 3, 'UNKNOWN': 18}); state covers 3154 players
+2026-12-29 18:36:41,245 [INFO] orchestrator: Step 5c: Collecting injury reports...
+2026-12-29 18:36:41,468 [INFO] collectors.injury_report_collector: BAL injury page shows ['BAL', 'CLE'], expected BAL vs CIN this week — skipped
+2026-12-29 18:36:41,844 [INFO] collectors.injury_report_collector: BUF injury page shows ['BUF', 'DEN'], expected BUF vs MIA this week — skipped
+2026-12-29 18:36:41,953 [INFO] collectors.injury_report_collector: CIN injury page shows ['CIN', 'IND'], expected CIN vs BAL this week — skipped
+2026-12-29 18:36:41,959 [INFO] collectors.injury_report_collector: ATL injury page shows ['ATL', 'TB'], expected ATL vs NO this week — skipped
+2026-12-29 18:36:41,980 [INFO] collectors.injury_report_collector: CLE injury page shows ['BAL', 'CLE'], expected CLE vs IND this week — skipped
+2026-12-29 18:36:42,050 [INFO] collectors.injury_report_collector: CAR injury page shows ['CAR', 'PIT'], expected CAR vs SEA this week — skipped
+2026-12-29 18:36:42,120 [INFO] collectors.injury_report_collector: ARI injury page shows ['ARI', 'NO'], expected ARI vs LV this week — skipped
+2026-12-29 18:36:42,159 [INFO] collectors.injury_report_collector: DAL injury page shows ['DAL', 'JAX'], expected DAL vs NYG this week — skipped
+2026-12-29 18:36:42,264 [INFO] collectors.injury_report_collector: DEN injury page shows ['BUF', 'DEN'], expected DEN vs NE this week — skipped
+2026-12-29 18:36:42,324 [INFO] collectors.injury_report_collector: HOU injury page shows ['HOU', 'PHI'], expected HOU vs GB this week — skipped
+2026-12-29 18:36:42,386 [INFO] collectors.injury_report_collector: GB injury page shows ['CHI', 'GB'], expected GB vs HOU this week — skipped
+2026-12-29 18:36:42,412 [INFO] collectors.injury_report_collector: IND injury page shows ['CIN', 'IND'], expected IND vs CLE this week — skipped
+2026-12-29 18:36:42,453 [INFO] collectors.injury_report_collector: DET injury page shows ['DET', 'NYG'], expected DET vs CHI this week — skipped
+2026-12-29 18:36:42,488 [INFO] collectors.injury_report_collector: JAX injury page shows ['DAL', 'JAX'], expected JAX vs WAS this week — skipped
+2026-12-29 18:36:42,568 [INFO] collectors.injury_report_collector: LV injury page shows ['LV', 'TEN'], expected LV vs ARI this week — skipped
+2026-12-29 18:36:42,638 [INFO] collectors.injury_report_collector: LAC injury page shows ['LAC', 'MIA'], expected LAC vs KC this week — skipped
+2026-12-29 18:36:42,687 [INFO] collectors.injury_report_collector: MIA injury page shows ['LAC', 'MIA'], expected MIA vs BUF this week — skipped
+2026-12-29 18:36:42,728 [INFO] collectors.injury_report_collector: LAR injury page shows ['LAR', 'SEA'], expected LAR vs TB this week — skipped
+2026-12-29 18:36:43,249 [INFO] collectors.injury_report_collector: NO injury page shows ['ARI', 'NO'], expected NO vs ATL this week — skipped
+2026-12-29 18:36:43,262 [INFO] collectors.injury_report_collector: NE injury page shows ['NE', 'NYJ'], expected NE vs DEN this week — skipped
+2026-12-29 18:36:43,270 [INFO] collectors.injury_report_collector: MIN injury page shows ['MIN', 'WAS'], expected MIN vs NYJ this week — skipped
+2026-12-29 18:36:43,336 [INFO] collectors.injury_report_collector: NYG injury page shows ['DET', 'NYG'], expected NYG vs DAL this week — skipped
+2026-12-29 18:36:43,362 [INFO] collectors.injury_report_collector: NYJ injury page shows ['NE', 'NYJ'], expected NYJ vs MIN this week — skipped
+2026-12-29 18:36:43,424 [INFO] collectors.injury_report_collector: PHI injury page shows ['HOU', 'PHI'], expected PHI vs SF this week — skipped
+2026-12-29 18:36:43,474 [INFO] collectors.injury_report_collector: PIT injury page shows ['CAR', 'PIT'], expected PIT vs TEN this week — skipped
+2026-12-29 18:36:43,521 [INFO] collectors.injury_report_collector: SF injury page shows ['KC', 'SF'], expected SF vs PHI this week — skipped
+2026-12-29 18:36:43,561 [INFO] collectors.injury_report_collector: TB injury page shows ['ATL', 'TB'], expected TB vs LAR this week — skipped
+2026-12-29 18:36:43,602 [INFO] collectors.injury_report_collector: SEA injury page shows ['LAR', 'SEA'], expected SEA vs CAR this week — skipped
+2026-12-29 18:36:43,643 [INFO] collectors.injury_report_collector: TEN injury page shows ['LV', 'TEN'], expected TEN vs PIT this week — skipped
+2026-12-29 18:36:43,685 [INFO] collectors.injury_report_collector: WAS injury page shows ['MIN', 'WAS'], expected WAS vs JAX this week — skipped
+2026-12-29 18:36:43,686 [INFO] collectors.injury_report_collector: Team-site injury reports: 0 with a table, 2 not posted, 30 mismatched, 0 failed; 0 rows
+2026-12-29 18:36:43,987 [INFO] collectors.injury_report_collector: RotoWire practice report: 0 rows
+2026-12-29 18:36:44,147 [INFO] collectors.injury_report_collector: NFL.com injuries: week 16, 343 rows (practice status dated 2026-12-29)
+2026-12-29 18:36:44,147 [INFO] collectors.injury_report_collector: NFL.com injuries page is week 16, collecting week 17 — 343 rows ignored
+2026-12-29 18:36:44,148 [INFO] collectors.injury_report_collector: Injury week file updated: /home/runner/work/nfl-news-agent/nfl-news-agent/data/injuries/2026/wk17.json (0 teams)
+2026-12-29 18:36:44,148 [INFO] collectors.injury_report_collector: Injury report week 17: 0 players, 0 changes
+2026-12-29 18:36:44,154 [INFO] orchestrator: Injury report: week 17, 0 rows (nflcom=0, rotowire=0, team_site=0), 0 changes, 0 conflicts, team sites with a table: 0
+2026-12-29 18:36:44,183 [INFO] orchestrator: Step 5e: Checking game-day inactives...
+2026-12-29 18:36:44,308 [INFO] collectors.inactives_collector: Inactives week 17: 0 games polled, 0 teams published, 0 changed
+2026-12-29 18:36:44,310 [INFO] orchestrator: Inactives: week 17, 0 games polled, 0 teams published, 0 newly published/changed
+2026-12-29 18:36:44,311 [INFO] orchestrator: Step 5d: Auditing weekly projections...
+2026-12-29 18:36:44,819 [INFO] orchestrator: Projection audit: 177 open alerts (error=1, info=153, warning=23), 0 dismissed
+2026-12-29 18:36:44,823 [INFO] orchestrator: Step 6c: Building Line Movement section...
+2026-12-29 18:36:47,453 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-12-29 18:36:47,454 [INFO] processing.odds_section: Line Movement lede: 892 chars (2026-12-29)
+2026-12-29 18:36:47,455 [INFO] orchestrator: Step 6: Building daily report...
+2026-12-29 18:36:47,530 [INFO] reports.report_builder: Saved JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-29.json
+2026-12-29 18:36:47,532 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-29.html
+2026-12-29 18:36:47,532 [INFO] orchestrator: Step 7: Cleaning up old data...
+2026-12-29 18:36:47,535 [INFO] orchestrator: Removed 2 report files older than 90 days.
+2026-12-29 18:36:47,535 [INFO] orchestrator: Skipping raw/transcript cleanup on CI (preserves pushed YouTube data).
+2026-12-29 18:36:47,541 [INFO] orchestrator: Removed 1 log files older than 90 days.
+2026-12-29 18:36:47,541 [INFO] orchestrator: ============================================================
+2026-12-29 18:36:47,541 [INFO] orchestrator: Daily run complete!
+2026-12-29 18:36:47,541 [INFO] orchestrator: JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-29.json
+2026-12-29 18:36:47,541 [INFO] orchestrator: HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-29.html
+2026-12-29 18:36:47,541 [INFO] orchestrator: Stats: 434 news items, 32 team highlights
+2026-12-29 18:36:47,541 [INFO] orchestrator: ============================================================
