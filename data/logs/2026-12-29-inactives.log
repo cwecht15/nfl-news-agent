@@ -1,0 +1,24 @@
+2026-12-29 05:00:12,611 [INFO] afternoon: ============================================================
+2026-12-29 05:00:12,611 [INFO] afternoon: NFL News Agent - game-day inactives: 2026-12-29 (week 17, Tue)
+2026-12-29 05:00:12,611 [INFO] afternoon: ============================================================
+2026-12-29 05:00:12,659 [INFO] afternoon: Game lines via API skipped: last pulled 2026-12-29T04:00+00:00 (< 60 min ago)
+2026-12-29 05:00:12,659 [INFO] afternoon: Step 2c: Reading market lines...
+2026-12-29 05:00:20,734 [INFO] collectors.odds_collector: Market history tab 2026_W17 not present yet
+2026-12-29 05:00:20,736 [INFO] afternoon: Market lines: week 17, 0 games, 0 player-stats, 0 changes (none); odds pulled 2026-12-28T19:25-05:00 [the last odds pull priced Week 16; the news agent is on Week 17]
+2026-12-29 05:00:20,737 [WARNING] afternoon: Odds source error: the last odds pull priced Week 16; the news agent is on Week 17
+2026-12-29 05:00:20,969 [INFO] collectors.espn_transactions_collector: ESPN transactions: newest row 2026-12-28 is older than 2026-12-29 — refetching (attempt 1/3)
+2026-12-29 05:00:24,032 [INFO] collectors.espn_transactions_collector: ESPN transactions: newest row 2026-12-28 is older than 2026-12-29 — refetching (attempt 2/3)
+2026-12-29 05:00:27,058 [INFO] collectors.espn_transactions_collector: ESPN elevations: 5 in the last 4 days (32 parsed from 100 rows, newest row 2026-12-28); practice-squad promotions: 1
+2026-12-29 05:00:27,058 [INFO] afternoon: Step 5f: 5 practice-squad elevations from ESPN (ARI, DET, NYG)
+2026-12-29 05:00:27,058 [INFO] afternoon: Step 5f: 1 practice-squad promotions from ESPN (MIA)
+2026-12-29 05:00:29,037 [INFO] collectors.cbs_transactions_collector: CBS elevations: 0 not yet in ESPN (5 move rows since 2026-12-27, 420 rows on the page, newest 2026-12-28)
+2026-12-29 05:00:29,264 [INFO] processing.roster_events: Saved roster state: 3154 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/state.json
+2026-12-29 05:00:29,317 [INFO] processing.roster_events: Roster step 2026-12-29: {"nflverse_transitions": 39, "nflverse_events": 0, "espn_elevations": 6, "appended": 0, "ledger": 8001, "confirmed_new": 0}
+2026-12-29 05:00:29,324 [INFO] afternoon: Elevations merged into the ledger: 0 new events
+2026-12-29 05:00:29,327 [INFO] afternoon: Step 5e: Checking game-day inactives...
+2026-12-29 05:00:29,419 [INFO] collectors.inactives_collector: Inactives week 17: 0 games polled, 0 teams published, 0 changed
+2026-12-29 05:00:29,421 [INFO] afternoon: Inactives: week 17, 0 games polled, 0 teams published, 0 newly published/changed
+2026-12-29 05:00:29,421 [INFO] afternoon: Step 5d: Auditing weekly projections...
+2026-12-29 05:00:29,613 [INFO] afternoon: Projection audit: 138 open alerts (info=117, warning=21), 0 dismissed
+2026-12-29 05:00:29,617 [WARNING] afternoon: No report for 2026-12-29 and this run is an updater, not a producer — not writing a skeleton. What it collected is saved under data/ (roster, injuries, inactives, audit) and the pages that read those files directly will show it. Run scripts/run_daily.py --date 2026-12-29 to produce the morning report.
+2026-12-29 05:00:29,617 [INFO] afternoon: Game-day inactives run complete.
