@@ -452,7 +452,9 @@ X/Twitter insider lists are read via the **TwitterAPI.io** REST API (a cheap thi
 ## Dashboard Pages
 
 Sidebar is built by `dashboard/nav.py` with `st.navigation` (grouped, phase-aware); `dashboard/app.py`
-is a thin router (nav → password gate → run). Page scripts live in `dashboard/views/` — deliberately
+is a thin router (nav → password gate → run). The gate (`dashboard/auth.py`) remembers a device via an
+HMAC cookie (`nfl_agent_auth`; `remember_days` secret, default 90, 0 = off; changing the password signs
+every device out). Page scripts live in `dashboard/views/` — deliberately
 not `pages/`: with a `pages/` directory, a deep link like `/roster_state` runs that script directly
 without executing `app.py`, so `st.navigation` never registers and Streamlit shows its old alphabetical
 menu. A page only exists if `nav.py` lists it. Hide rules: the four in-season
