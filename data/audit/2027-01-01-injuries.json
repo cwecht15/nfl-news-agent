@@ -4,11 +4,11 @@
   "season": 2026,
   "week": 17,
   "sheet": "primary",
-  "generated_at": "2027-01-01T20:48:12+00:00",
+  "generated_at": "2027-01-01T21:32:41+00:00",
   "inputs": {
     "snapshot_date": "2027-01-01",
     "nflverse_date": "2027-01-01",
-    "injury_week_updated": "2027-01-01T20:48:12+00:00",
+    "injury_week_updated": "2027-01-01T21:32:41+00:00",
     "roster_state_updated": "2027-01-01T18:52:32+00:00"
   },
   "alerts": [
@@ -91,6 +91,28 @@
         "sheet_team": "MIA",
         "roster_team": "TEN",
         "status_source": "nflverse"
+      }
+    },
+    {
+      "type": "out_but_projected",
+      "key": "out_but_projected|00-0036912|17|OUT",
+      "severity": "error",
+      "player": "DeVonta Smith",
+      "gsis_id": "00-0036912",
+      "pos": "WR",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 17,
+      "message": "DeVonta Smith (WR, PHI) is OUT (Calf) but projected for 12.0 PPR",
+      "evidence": {
+        "game_status": "OUT",
+        "injury": "Calf",
+        "practice": {
+          "2026-12-30": "DNP",
+          "2026-12-31": "DNP",
+          "2027-01-01": "DNP"
+        },
+        "ppr": 12.0
       }
     },
     {
@@ -340,6 +362,29 @@
       }
     },
     {
+      "type": "market_proj_gap",
+      "key": "market_proj_gap|00-0036265|17|rush_yds",
+      "severity": "warning",
+      "player": "AJ Dillon",
+      "gsis_id": "00-0036265",
+      "pos": "RB",
+      "team": "PHI",
+      "sheet": "primary",
+      "week": 17,
+      "message": "AJ Dillon (RB, PHI) Rush Yds: we project 39.2, the market implies 25.2 (odds pulled 2027-01-01 15:47-05:00)",
+      "evidence": {
+        "stat": "rush_yds",
+        "stats": [
+          "rush_yds"
+        ],
+        "ours": 39.2,
+        "market_mean": 25.20411124,
+        "delta": -13.99588876,
+        "pct": -0.3570379787,
+        "flag": "RED"
+      }
+    },
+    {
       "type": "missing_active",
       "key": "missing_active|00-0040895|17",
       "severity": "warning",
@@ -380,30 +425,6 @@
       }
     },
     {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0038400|17|pass_yds",
-      "severity": "warning",
-      "player": "Tanner McKee",
-      "gsis_id": "00-0038400",
-      "pos": "QB",
-      "team": "PHI",
-      "sheet": "primary",
-      "week": 17,
-      "message": "Tanner McKee (QB, PHI) Pass Yds: we project 199.9, the market implies 151.3 (also Completions) (odds pulled 2027-01-01 12:06-05:00)",
-      "evidence": {
-        "stat": "pass_yds",
-        "stats": [
-          "completions",
-          "pass_yds"
-        ],
-        "ours": 199.9,
-        "market_mean": 151.3158431,
-        "delta": -48.58415695,
-        "pct": -0.2430423059,
-        "flag": "RED"
-      }
-    },
-    {
       "type": "missing_active",
       "key": "missing_active|00-0031136|17",
       "severity": "warning",
@@ -421,29 +442,6 @@
         "nflverse_status": "ACT",
         "depth_chart_position": "K",
         "status_abbr": "A01"
-      }
-    },
-    {
-      "type": "market_proj_gap",
-      "key": "market_proj_gap|00-0033288|17|anytime_td",
-      "severity": "warning",
-      "player": "George Kittle",
-      "gsis_id": "00-0033288",
-      "pos": "TE",
-      "team": "SF",
-      "sheet": "primary",
-      "week": 17,
-      "message": "George Kittle (TE, SF) Anytime TD rate: we project 0.85, the market implies 0.54 (odds pulled 2027-01-01 12:06-05:00)",
-      "evidence": {
-        "stat": "anytime_td",
-        "stats": [
-          "anytime_td"
-        ],
-        "ours": 0.85,
-        "market_mean": 0.544305113,
-        "delta": -0.305694887,
-        "pct": -0.3596410435,
-        "flag": "RED"
       }
     },
     {
@@ -1145,26 +1143,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0037120|17",
-      "severity": "info",
-      "player": "Tyler Goodson",
-      "gsis_id": "00-0037120",
-      "pos": "RB",
-      "team": "DAL",
-      "sheet": "primary",
-      "week": 17,
-      "message": "Tyler Goodson (RB, DAL) did not practice on the latest report (Knee/Ankle/Illness); projected 4.3 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-30": "LP",
-          "2026-12-31": "DNP"
-        },
-        "injury": "Knee/Ankle/Illness",
-        "ppr": 4.3
-      }
-    },
-    {
       "type": "ir_return_window",
       "key": "ir_return_window|00-0040240|17",
       "severity": "info",
@@ -1500,6 +1478,26 @@
       }
     },
     {
+      "type": "dnp_but_projected",
+      "key": "dnp_but_projected|00-0035700|17",
+      "severity": "info",
+      "player": "Josh Jacobs",
+      "gsis_id": "00-0035700",
+      "pos": "RB",
+      "team": "GB",
+      "sheet": "primary",
+      "week": 17,
+      "message": "Josh Jacobs (RB, GB) did not practice on the latest report (Quadricep); projected 15.6 PPR",
+      "evidence": {
+        "practice": {
+          "2026-12-31": "DNP",
+          "2027-01-01": "DNP"
+        },
+        "injury": "Quadricep",
+        "ppr": 15.6
+      }
+    },
+    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0036241|17",
       "severity": "info",
@@ -1638,26 +1636,6 @@
           "source": "cbs_transactions"
         },
         "days_pending": 90
-      }
-    },
-    {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0038519|17",
-      "severity": "info",
-      "player": "Nikko Remigio",
-      "gsis_id": "00-0038519",
-      "pos": "WR",
-      "team": "HST",
-      "sheet": "primary",
-      "week": 17,
-      "message": "Nikko Remigio (WR, HST) did not practice on the latest report (Concussion); projected 0.2 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-31": "DNP",
-          "2027-01-01": "DNP"
-        },
-        "injury": "Concussion",
-        "ppr": 0.2
       }
     },
     {
@@ -2998,26 +2976,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0036912|17",
-      "severity": "info",
-      "player": "DeVonta Smith",
-      "gsis_id": "00-0036912",
-      "pos": "WR",
-      "team": "PHI",
-      "sheet": "primary",
-      "week": 17,
-      "message": "DeVonta Smith (WR, PHI) did not practice on the latest report (Calf); projected 12.0 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-30": "DNP",
-          "2026-12-31": "DNP"
-        },
-        "injury": "Calf",
-        "ppr": 12.0
-      }
-    },
-    {
       "type": "unconfirmed_report",
       "key": "unconfirmed_report|hollywood brown|17|released",
       "severity": "info",
@@ -3683,16 +3641,16 @@
   "errors": [],
   "counts": {
     "status_conflict": 2,
-    "out_but_projected": 2,
+    "out_but_projected": 3,
     "wrong_team": 1,
     "sheet_status_stale": 9,
     "sheet_line_stale": 1,
     "missing_active": 8,
-    "market_proj_gap": 2,
+    "market_proj_gap": 1,
     "elevated_not_projected": 1,
     "elevation_limit": 70,
     "unconfirmed_report": 25,
     "ir_return_window": 56,
-    "dnp_but_projected": 8
+    "dnp_but_projected": 6
   }
 }
