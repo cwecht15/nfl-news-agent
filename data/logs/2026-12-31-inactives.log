@@ -21,3 +21,25 @@
 2026-12-31 15:15:14,825 [INFO] afternoon: Projection audit: 167 open alerts (error=3, info=150, warning=14), 0 dismissed
 2026-12-31 15:15:14,847 [WARNING] afternoon: No report for 2026-12-31 and this run is an updater, not a producer — not writing a skeleton. What it collected is saved under data/ (roster, injuries, inactives, audit) and the pages that read those files directly will show it. Run scripts/run_daily.py --date 2026-12-31 to produce the morning report.
 2026-12-31 15:15:14,847 [INFO] afternoon: Game-day inactives run complete.
+2027-01-01 04:06:54,195 [INFO] afternoon: ============================================================
+2027-01-01 04:06:54,195 [INFO] afternoon: NFL News Agent - game-day inactives: 2026-12-31 (week 17, Thu)
+2027-01-01 04:06:54,195 [INFO] afternoon: ============================================================
+2027-01-01 04:06:55,447 [INFO] afternoon: Game lines via API: 9 credits, 99961 remaining (16 games, 6 changes)
+2027-01-01 04:06:55,447 [INFO] afternoon: Step 2c: Reading market lines...
+2027-01-01 04:07:04,246 [INFO] afternoon: Market lines: week 17, 16 games, 1116 player-stats, 0 changes (none); odds pulled 2026-12-31T16:07-05:00; game lines via API 2026-12-31T23:06:54-05:00
+2027-01-01 04:07:04,531 [INFO] collectors.espn_transactions_collector: ESPN elevations: 8 in the last 4 days (9 parsed from 100 rows, newest row 2026-12-31); practice-squad promotions: 20
+2027-01-01 04:07:04,531 [INFO] afternoon: Step 5f: 8 practice-squad elevations from ESPN (BAL, CIN, DET, NYG)
+2027-01-01 04:07:04,531 [INFO] afternoon: Step 5f: 20 practice-squad promotions from ESPN (ARI, ATL, BAL, CIN, CLE, JAX, LAC, LV, MIA, NO, PHI, SF, TB, TEN, WAS)
+2027-01-01 04:07:05,116 [INFO] collectors.cbs_transactions_collector: CBS elevations: 0 not yet in ESPN (28 move rows since 2026-12-29, 449 rows on the page, newest 2026-12-31)
+2027-01-01 04:07:05,282 [INFO] processing.roster_events: Saved roster state: 3159 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/state.json
+2027-01-01 04:07:05,352 [INFO] processing.roster_events: Roster step 2026-12-31: {"nflverse_transitions": 246, "nflverse_events": 40, "espn_elevations": 28, "appended": 0, "ledger": 8339, "confirmed_new": 0}
+2027-01-01 04:07:05,359 [INFO] afternoon: Elevations merged into the ledger: 0 new events
+2027-01-01 04:07:05,359 [INFO] afternoon: Step 5e: Checking game-day inactives...
+2027-01-01 04:07:05,834 [INFO] collectors.inactives_collector: Inactives week 17: 1 games polled, 2 teams published, 0 changed
+2027-01-01 04:07:05,837 [INFO] afternoon: Inactives: week 17, 1 games polled, 2 teams published, 0 newly published/changed
+2027-01-01 04:07:05,837 [INFO] afternoon: Step 5d: Auditing weekly projections...
+2027-01-01 04:07:05,989 [INFO] afternoon: Projection audit: 185 open alerts (error=4, info=164, warning=17), 0 dismissed
+2027-01-01 04:07:06,070 [INFO] reports.report_builder: Saved JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-31.json
+2027-01-01 04:07:06,072 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2026-12-31.html
+2027-01-01 04:07:06,072 [INFO] afternoon: Report 2026-12-31 updated in place (pm_updated_at=2027-01-01T04:07:06+00:00)
+2027-01-01 04:07:06,073 [INFO] afternoon: Game-day inactives run complete.
