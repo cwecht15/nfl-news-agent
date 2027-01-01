@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"></head>
+<body>
+<script>
+// Remember-device cookie I/O for dashboard/auth.py, speaking Streamlit's
+// component protocol by hand (no build step, no streamlit-component-lib).
+// This frame is served by the app itself, so document.cookie here is the
+// app's own cookie jar.
+(function () {
+  function send(type, data) {
+    window.parent.postMessage(Object.assign({ isStreamlitMessage: true, type: type }, data || {}), "*");
+  }
+  function read(name) {
+    var parts = document.cookie ? document.cookie.split("; ") : [];
+    for (var i = 0; i < parts.length; i++) {
+      var eq = parts[i].indexOf("=");
+      if (parts[i].slice(0, eq) === name) return parts[i].slice(eq + 1);
+    }
+    return "";
+  }
+  var last = null;
+  window.addEventListener("message", function (event) {
+    var data = event.data || {};
+    if (data.type !== "streamlit:render") return;
+    var args = data.args || {};
+    if (!args.name) return;
+    var value;
+    if (args.token) {
+      document.cookie = args.name + "=" + args.token + "; max-age=" + args.max_age +
+        "; path=/; SameSite=Lax" + (location.protocol === "https:" ? "; Secure" : "");
+      value = "set:" + args.token;
+    } else {
+      value = read(args.name) || "none";  // always answer: the gate waits for it
+    }
+    if (value !== last) {
+      last = value;
+      send("streamlit:setComponentValue", { value: value, dataType: "json" });
+    }
+  });
+  send("streamlit:componentReady", { apiVersion: 1 });
+  send("streamlit:setFrameHeight", { height: 0 });
+})();
+</script>
+</body>
+</html>

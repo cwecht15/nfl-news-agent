@@ -45,7 +45,7 @@ def _app():
     import streamlit as st
 
     is_authenticated()
-    require_password()
+    require_password(entrypoint=True)
     require_password()  # the page's own call
     st.write("inside")
 
@@ -56,9 +56,14 @@ def run_gate(monkeypatch):
 
     emitted = []
 
-    def run(cookie=None, password="pw", **secrets):
+    def emit(token, max_age):
+        emitted.append((token, max_age))
+        return run.confirms
+
+    def run(cookie=None, password="pw", browser_cookie="none", **secrets):
         monkeypatch.setattr(auth, "_read_cookie", lambda: cookie)
-        monkeypatch.setattr(auth, "_emit_cookie", lambda token, max_age: emitted.append((token, max_age)))
+        monkeypatch.setattr(auth, "_browser_cookie", lambda: browser_cookie)
+        monkeypatch.setattr(auth, "_emit_cookie", emit)
         app = AppTest.from_function(_app)
         app.secrets["dashboard_password"] = password
         for key, value in secrets.items():
@@ -66,6 +71,7 @@ def run_gate(monkeypatch):
         return app.run()
 
     run.emitted = emitted
+    run.confirms = True  # the browser acknowledges the write
     return run
 
 
@@ -105,3 +111,37 @@ def test_remember_days_zero_turns_the_cookie_off(run_gate):
     app.text_input[0].input("pw")
     app.button[0].click().run()
     assert _inside(app) and not run_gate.emitted
+
+
+def test_cookie_only_the_browser_can_see_signs_in(run_gate):
+    """Streamlit Cloud strips cookies from the handshake: the header read is empty."""
+    app = run_gate(browser_cookie=auth.make_token("pw"))
+    assert _inside(app)
+    assert len(run_gate.emitted) == 1  # renewed
+
+
+def test_bad_browser_cookie_shows_the_form(run_gate):
+    assert not _inside(run_gate(browser_cookie=auth.make_token("old")))
+    assert not _inside(run_gate(browser_cookie="garbage"))
+
+
+def test_write_is_repeated_until_the_browser_confirms(run_gate):
+    run_gate.confirms = False
+    app = run_gate(cookie=auth.make_token("pw"))
+    app.run()
+    assert len(run_gate.emitted) == 2
+    assert run_gate.emitted[0] == run_gate.emitted[1]  # same token, not a new one per run
+    run_gate.confirms = True
+    app.run()
+    app.run()
+    assert len(run_gate.emitted) == 3
+
+
+def test_form_waits_for_the_browser_but_never_locks_anyone_out(run_gate):
+    app = run_gate(browser_cookie=None)  # the frame has not answered (or never will)
+    assert not _inside(app) and not app.text_input
+    app.button[0].click().run()
+    assert app.text_input
+    app.text_input[0].input("pw")
+    app.button[0].click().run()
+    assert _inside(app)

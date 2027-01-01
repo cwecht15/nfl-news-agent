@@ -454,7 +454,7 @@ X/Twitter insider lists are read via the **TwitterAPI.io** REST API (a cheap thi
 Sidebar is built by `dashboard/nav.py` with `st.navigation` (grouped, phase-aware); `dashboard/app.py`
 is a thin router (nav → password gate → run). The gate (`dashboard/auth.py`) remembers a device via an
 HMAC cookie (`nfl_agent_auth`; `remember_days` secret, default 90, 0 = off; changing the password signs
-every device out). Page scripts live in `dashboard/views/` — deliberately
+every device out). The cookie is written and read **in the browser** by the no-build component in `dashboard/auth_cookie/` — Streamlit Cloud's proxy strips cookies from the websocket handshake, so `st.context.cookies` (kept as a local fast path) is always empty there; the form is held back behind a "Checking whether this device is signed in…" line until the frame answers. Page scripts live in `dashboard/views/` — deliberately
 not `pages/`: with a `pages/` directory, a deep link like `/roster_state` runs that script directly
 without executing `app.py`, so `st.navigation` never registers and Streamlit shows its old alphabetical
 menu. A page only exists if `nav.py` lists it. Hide rules: the four in-season

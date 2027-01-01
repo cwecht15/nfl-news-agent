@@ -14,14 +14,20 @@ redeploy), so a correct password also sets a "remember this device" cookie,
 `nfl_agent_auth`, holding `<expiry>.<hmac>`. The HMAC key is the password, so
 changing `dashboard_password` signs every device out. Lifetime is the optional
 `remember_days` secret (default 90; 0 turns the cookie off).
+
+The cookie is written AND read in the browser, by the tiny component in
+`dashboard/auth_cookie/`. Reading it from the request (`st.context.cookies`)
+works locally but not on Streamlit Community Cloud, whose proxy strips cookies
+from the websocket handshake — the first version of this relied on it and
+remembered nobody. The header read is kept only as a fast path that skips the
+login form's brief flash on hosts that do forward cookies.
 """
 
 import hashlib
 import hmac
-import inspect
-import json
 import logging
 import time
+from pathlib import Path
 
 import streamlit as st
 
@@ -31,6 +37,7 @@ COOKIE_NAME = "nfl_agent_auth"
 REMEMBER_DAYS = 90
 _DAY = 86400
 _PENDING = "_auth_cookie_pending"
+_SHOW_FORM = "_auth_show_form"
 
 
 # --- token (pure) ---------------------------------------------------------
@@ -91,24 +98,32 @@ def _read_cookie() -> str | None:
         return None
 
 
-def _emit_cookie(token: str, max_age: int) -> None:
-    """Set the cookie from the browser. A failure only costs the remembering."""
+_component = None
+
+
+def _cookie_io(**kwargs):
+    """Render the cookie component; returns what the browser reported, or None."""
+    global _component
     try:
-        in_page = "unsafe_allow_javascript" in inspect.signature(st.html).parameters
-        # st.html runs in the app's own document; the component is an iframe.
-        window = "window" if in_page else "window.parent"
-        cookie = f"{COOKIE_NAME}={token}; max-age={max_age}; path=/; SameSite=Lax"
-        script = (
-            f"<script>{window}.document.cookie = {json.dumps(cookie)} + "
-            f"({window}.location.protocol === 'https:' ? '; Secure' : '');</script>"
-        )
-        if in_page:
-            st.html(script, unsafe_allow_javascript=True)
-        else:
+        if _component is None:
             import streamlit.components.v1 as components
-            components.html(script, height=0)
-    except Exception:
-        logger.warning("Could not set the remember-device cookie", exc_info=True)
+            _component = components.declare_component(
+                "nfl_agent_auth_cookie", path=str(Path(__file__).parent / "auth_cookie"))
+        return _component(name=COOKIE_NAME, default=None, **kwargs)
+    except Exception:  # a failure only costs the remembering
+        logger.warning("Remember-device cookie component failed", exc_info=True)
+        return None
+
+
+def _browser_cookie() -> str | None:
+    """The cookie as the browser sees it ("none" when it has none); None
+    until its frame has answered."""
+    return _cookie_io(key="_auth_cookie_read")
+
+
+def _emit_cookie(token: str, max_age: int) -> bool:
+    """Have the browser store the cookie. True once it confirms it did."""
+    return _cookie_io(token=token, max_age=max_age, key="_auth_cookie_write") == f"set:{token}"
 
 
 def _session_ok(password: str) -> bool:
@@ -132,20 +147,43 @@ def is_authenticated() -> bool:
     return expected is None or _session_ok(expected)
 
 
-def require_password() -> None:
+def require_password(entrypoint: bool = False) -> None:
+    """Gate the run. Only the entrypoint's call writes the cookie: the pages
+    call this again in the same run, and a component key renders once."""
     expected = _expected_password()
     if expected is None:
         return
 
     days = _remember_days()
     if _session_ok(expected):
-        # Emitted here, on the run after the login: a script sent just before
-        # st.rerun() never reaches the browser. The pop makes it once.
-        if st.session_state.pop(_PENDING, False) and days:
-            _emit_cookie(make_token(expected, days=days), days * _DAY)
+        # Written on the runs after the login (a frame sent just before
+        # st.rerun() never loads), and re-sent until the browser confirms:
+        # a quick click can rerun the page before the frame has loaded.
+        token = st.session_state.get(_PENDING)
+        if token and days and entrypoint:
+            if token is True:
+                token = st.session_state[_PENDING] = make_token(expected, days=days)
+            if _emit_cookie(token, days * _DAY):
+                del st.session_state[_PENDING]
         return
 
     st.title("🏈 NFL News Agent")
+    if days:
+        # Not signed in: ask the browser for the cookie. The answer arrives
+        # as a rerun; until then hold the form back, so a remembered device
+        # never sees it. The button is the way in if the frame never answers.
+        seen = _browser_cookie()
+        if verify_token(seen, expected):
+            st.session_state.authenticated = True
+            st.session_state[_PENDING] = True  # renew, as in _session_ok
+            st.rerun()
+        if seen is None and not st.session_state.get(_SHOW_FORM):
+            st.caption("Checking whether this device is signed in…")
+            if st.button("Enter the password instead"):
+                st.session_state[_SHOW_FORM] = True
+                st.rerun()
+            st.stop()
+
     st.markdown("Private dashboard — enter the access password to continue.")
     if days:
         st.caption(f"This device stays signed in for {days} days.")

@@ -46,5 +46,5 @@ from dashboard.nav import build_navigation
 # requested URL resolves to a page even on the run that stops at the gate,
 # then gate, then run the selected page.
 page = build_navigation(hidden=not is_authenticated())
-require_password()
+require_password(entrypoint=True)
 page.run()
