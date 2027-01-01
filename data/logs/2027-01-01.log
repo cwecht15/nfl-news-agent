@@ -48,3 +48,259 @@
 2027-01-01 12:56:12,240 [INFO] afternoon: Projection audit: 184 open alerts (error=3, info=164, warning=17), 0 dismissed
 2027-01-01 12:56:12,255 [WARNING] afternoon: No report for 2027-01-01 and this run is an updater, not a producer — not writing a skeleton. What it collected is saved under data/ (roster, injuries, inactives, audit) and the pages that read those files directly will show it. Run scripts/run_daily.py --date 2027-01-01 to produce the morning report.
 2027-01-01 12:56:12,255 [INFO] afternoon: Refresh complete (elevations, inactives, injuries, odds, roster, transactions).
+2027-01-01 18:35:03,723 [INFO] orchestrator: ============================================================
+2027-01-01 18:35:03,723 [INFO] orchestrator: NFL News Agent - Daily Run: 2027-01-01
+2027-01-01 18:35:03,723 [INFO] orchestrator: ============================================================
+2027-01-01 18:35:03,742 [INFO] orchestrator: Season phase: in_season (week 17, Fri, secondary sheet skipped)
+2027-01-01 18:35:03,742 [INFO] orchestrator: Step 1: Collecting from all sources (parallel)...
+2027-01-01 18:35:03,806 [INFO] collectors.rss_collector: Collecting ESPN team-specific news for 32 teams...
+2027-01-01 18:35:03,832 [INFO] collectors.fantasypoints_collector: Fetching FantasyPoints articles (lookback=24h, cap=15)
+2027-01-01 18:35:03,835 [INFO] collectors.rss_collector: Polling 36 RSS feeds (lookback=28h)...
+2027-01-01 18:35:03,864 [INFO] collectors.web_scraper: Scraping 35 web sources...
+2027-01-01 18:35:03,888 [INFO] collectors.beat_writer_collector: No beat writers configured.
+2027-01-01 18:35:03,889 [INFO] collectors.web_scraper: Scraping NFL.com transactions [trades]: https://www.nfl.com/transactions/league/trades/2027/1
+2027-01-01 18:35:03,914 [INFO] collectors.twitter_collector: Scanning 1 Twitter list(s) (lookback=28h, max=1000, replies=False)...
+2027-01-01 18:35:04,105 [ERROR] collectors.reddit_collector: Failed to fetch r/nfl RSS: 404 Client Error: Not Found for url: https://www.reddit.com/r/nfl/new/.rss
+2027-01-01 18:35:04,188 [INFO] collectors.web_scraper: Scraping NFL.com transactions [signings]: https://www.nfl.com/transactions/league/signings/2027/1
+2027-01-01 18:35:04,206 [WARNING] collectors.twitter_collector: TwitterAPI.io request failed for list 52021139: 410 Client Error: Gone for url: https://api.twitterapi.io/twitter/list/tweets?listId=52021139&cursor=&includeReplies=false&sinceTime=1798727703
+2027-01-01 18:35:04,207 [INFO] collectors.twitter_collector: NFL Insiders [52021139]: 0 new tweet(s)
+2027-01-01 18:35:04,238 [INFO] collectors.twitter_collector: Collected 0 tweet(s) (61531 total seen).
+2027-01-01 18:35:04,278 [INFO] collectors.web_scraper: Scraping NFL.com transactions [reserve-list]: https://www.nfl.com/transactions/league/reserve-list/2027/1
+2027-01-01 18:35:04,370 [INFO] collectors.web_scraper: Scraping NFL.com transactions [waivers]: https://www.nfl.com/transactions/league/waivers/2027/1
+2027-01-01 18:35:04,469 [INFO] collectors.web_scraper: Scraping NFL.com transactions [terminations]: https://www.nfl.com/transactions/league/terminations/2027/1
+2027-01-01 18:35:04,558 [INFO] collectors.web_scraper: Scraping NFL.com transactions [other]: https://www.nfl.com/transactions/league/other/2027/1
+2027-01-01 18:35:04,653 [INFO] collectors.web_scraper: Scraping NFL.com transactions [trades]: https://www.nfl.com/transactions/league/trades/2026/12
+2027-01-01 18:35:04,745 [INFO] collectors.web_scraper: Scraping NFL.com transactions [signings]: https://www.nfl.com/transactions/league/signings/2026/12
+2027-01-01 18:35:04,898 [INFO] collectors.web_scraper: Scraping NFL.com transactions [reserve-list]: https://www.nfl.com/transactions/league/reserve-list/2026/12
+2027-01-01 18:35:05,005 [INFO] collectors.web_scraper: Scraping NFL.com transactions [waivers]: https://www.nfl.com/transactions/league/waivers/2026/12
+2027-01-01 18:35:05,115 [INFO] collectors.web_scraper: Scraping NFL.com transactions [terminations]: https://www.nfl.com/transactions/league/terminations/2026/12
+2027-01-01 18:35:05,201 [INFO] collectors.web_scraper: Scraping NFL.com transactions [other]: https://www.nfl.com/transactions/league/other/2026/12
+2027-01-01 18:35:05,292 [INFO] collectors.web_scraper: Found 20 transactions.
+2027-01-01 18:35:06,731 [INFO] collectors.fantasypoints_collector: FantasyPoints: 0 articles within window.
+2027-01-01 18:35:07,292 [INFO] collectors.web_scraper: Scraping NFL.com injuries: https://www.nfl.com/injuries/
+2027-01-01 18:35:07,440 [INFO] collectors.web_scraper: Found injury reports for 0 teams.
+2027-01-01 18:35:09,450 [INFO] collectors.web_scraper: Scraping The Athletic NFL: https://www.nytimes.com/athletic/nfl/
+2027-01-01 18:35:43,902 [INFO] collectors.web_scraper: Found 14 recent Athletic NFL stories across 32 team pages.
+2027-01-01 18:35:44,338 [INFO] collectors.rss_collector: Collected 52 unique articles from ESPN team feeds.
+2027-01-01 18:35:44,338 [INFO] collectors.rss_collector: ESPN bodies: 12 via content API, 0 via page scrape, 24 empty.
+2027-01-01 18:35:52,171 [INFO] collectors.web_scraper: SI team ARI: 10 items (avg body 3713 chars) from https://www.si.com/nfl/cardinals
+2027-01-01 18:36:00,015 [INFO] collectors.web_scraper: SI team ATL: 10 items (avg body 3768 chars) from https://www.si.com/nfl/falcons
+2027-01-01 18:36:07,587 [INFO] collectors.web_scraper: SI team BAL: 10 items (avg body 6707 chars) from https://www.si.com/nfl/ravens
+2027-01-01 18:36:25,541 [INFO] collectors.web_scraper: SI team BUF: 10 items (avg body 3221 chars) from https://www.si.com/nfl/bills
+2027-01-01 18:36:31,069 [INFO] collectors.rss_collector: Collected 260 items from RSS feeds.
+2027-01-01 18:36:33,470 [INFO] collectors.web_scraper: SI team CAR: 10 items (avg body 2999 chars) from https://www.si.com/nfl/panthers
+2027-01-01 18:36:41,005 [INFO] collectors.web_scraper: SI team CHI: 10 items (avg body 3936 chars) from https://www.si.com/nfl/bears
+2027-01-01 18:36:48,861 [INFO] collectors.web_scraper: SI team CIN: 10 items (avg body 3919 chars) from https://www.si.com/nfl/bengals
+2027-01-01 18:36:57,153 [INFO] collectors.web_scraper: SI team CLE: 10 items (avg body 3862 chars) from https://www.si.com/nfl/browns
+2027-01-01 18:37:05,222 [INFO] collectors.web_scraper: SI team DAL: 10 items (avg body 2906 chars) from https://www.si.com/nfl/cowboys
+2027-01-01 18:37:13,400 [INFO] collectors.web_scraper: SI team DEN: 10 items (avg body 4893 chars) from https://www.si.com/nfl/broncos
+2027-01-01 18:37:20,886 [INFO] collectors.web_scraper: SI team DET: 10 items (avg body 4264 chars) from https://www.si.com/nfl/lions
+2027-01-01 18:37:29,014 [INFO] collectors.web_scraper: SI team GB: 10 items (avg body 7258 chars) from https://www.si.com/nfl/packers
+2027-01-01 18:37:37,274 [INFO] collectors.web_scraper: SI team HOU: 10 items (avg body 4322 chars) from https://www.si.com/nfl/texans
+2027-01-01 18:37:45,261 [INFO] collectors.web_scraper: SI team IND: 10 items (avg body 4962 chars) from https://www.si.com/nfl/colts
+2027-01-01 18:37:52,843 [INFO] collectors.web_scraper: SI team JAX: 10 items (avg body 4298 chars) from https://www.si.com/nfl/jaguars
+2027-01-01 18:38:00,823 [INFO] collectors.web_scraper: SI team KC: 10 items (avg body 3876 chars) from https://www.si.com/nfl/chiefs
+2027-01-01 18:38:08,508 [INFO] collectors.web_scraper: SI team LAC: 10 items (avg body 3822 chars) from https://www.si.com/nfl/chargers
+2027-01-01 18:38:15,791 [INFO] collectors.web_scraper: SI team LAR: 10 items (avg body 4620 chars) from https://www.si.com/nfl/rams
+2027-01-01 18:38:23,972 [INFO] collectors.web_scraper: SI team LV: 10 items (avg body 4443 chars) from https://www.si.com/nfl/raiders
+2027-01-01 18:38:31,678 [INFO] collectors.web_scraper: SI team MIA: 10 items (avg body 6067 chars) from https://www.si.com/nfl/dolphins
+2027-01-01 18:38:39,511 [INFO] collectors.web_scraper: SI team MIN: 10 items (avg body 3770 chars) from https://www.si.com/nfl/vikings
+2027-01-01 18:38:47,394 [INFO] collectors.web_scraper: SI team NE: 10 items (avg body 3991 chars) from https://www.si.com/nfl/patriots
+2027-01-01 18:38:55,875 [INFO] collectors.web_scraper: SI team NO: 10 items (avg body 3857 chars) from https://www.si.com/nfl/saints
+2027-01-01 18:39:03,850 [INFO] collectors.web_scraper: SI team NYG: 10 items (avg body 4264 chars) from https://www.si.com/nfl/giants
+2027-01-01 18:39:11,550 [INFO] collectors.web_scraper: SI team NYJ: 10 items (avg body 3738 chars) from https://www.si.com/nfl/jets
+2027-01-01 18:39:19,453 [INFO] collectors.web_scraper: SI team PHI: 10 items (avg body 3993 chars) from https://www.si.com/nfl/eagles
+2027-01-01 18:39:27,110 [INFO] collectors.web_scraper: SI team PIT: 10 items (avg body 3896 chars) from https://www.si.com/nfl/steelers
+2027-01-01 18:39:34,930 [INFO] collectors.web_scraper: SI team SEA: 10 items (avg body 3267 chars) from https://www.si.com/nfl/seahawks
+2027-01-01 18:39:42,352 [INFO] collectors.web_scraper: SI team SF: 10 items (avg body 3452 chars) from https://www.si.com/nfl/49ers
+2027-01-01 18:39:50,767 [INFO] collectors.web_scraper: SI team TB: 10 items (avg body 2964 chars) from https://www.si.com/nfl/buccaneers
+2027-01-01 18:39:58,849 [INFO] collectors.web_scraper: SI team TEN: 10 items (avg body 3646 chars) from https://www.si.com/nfl/titans
+2027-01-01 18:40:08,507 [INFO] collectors.web_scraper: SI team WAS: 10 items (avg body 4717 chars) from https://www.si.com/nfl/commanders
+2027-01-01 18:40:10,508 [INFO] collectors.web_scraper: Collected 354 items from web scraping.
+2027-01-01 18:40:10,529 [INFO] collectors.rss_collector: Saved 312 RSS items to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2027-01-01/rss.json
+2027-01-01 18:40:10,550 [INFO] collectors.web_scraper: Saved 354 web items to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2027-01-01/web.json
+2027-01-01 18:40:10,551 [INFO] collectors.reddit_collector: Saved 0 Reddit items to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2027-01-01/reddit.json
+2027-01-01 18:40:10,551 [INFO] collectors.beat_writer_collector: Saved 0 beat writer news items + 0 transcripts to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2027-01-01/beat_writers.json
+2027-01-01 18:40:10,551 [INFO] collectors.fantasypoints_collector: Saved 0 FantasyPoints items to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2027-01-01/fantasypoints.json
+2027-01-01 18:40:10,551 [INFO] collectors.twitter_collector: Saved 0 tweet records (0 new this run) to /home/runner/work/nfl-news-agent/nfl-news-agent/data/raw/2027-01-01/twitter.json
+2027-01-01 18:40:10,563 [WARNING] orchestrator: Source alert [WARNING] Reddit: Reddit has failed 40 consecutive times. Last success: 2026-11-17 12:55. Last error: returned 0 items
+2027-01-01 18:40:10,563 [INFO] orchestrator: Collection complete: 666 news items
+2027-01-01 18:40:10,571 [INFO] processing.quality_filter: Quality filter dropped 5 items
+2027-01-01 18:40:10,571 [INFO] orchestrator: Quality filter: dropped 5 items (e.g. Commanders fans vote Croskey-Merritt Wk 16’s top player – survey results)
+2027-01-01 18:40:10,589 [INFO] processing.quality_filter: Injury classifier retagged 7 items
+2027-01-01 18:40:10,589 [INFO] orchestrator: Injury classifier: retagged 7 items as injuries (e.g. Will Cowboys' CeeDee Lamb play vs. Giants? An update on WR's status in concussio)
+2027-01-01 18:40:10,590 [INFO] orchestrator: Step 2: Deduplicating stories...
+2027-01-01 18:40:15,997 [INFO] processing.deduplicator: Loading embedding model 'all-MiniLM-L6-v2' for deduplication...
+2027-01-01 18:40:15,998 [INFO] sentence_transformers.base.model: No device provided, using cpu
+2027-01-01 18:40:16,136 [INFO] httpx2: HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2027-01-01 18:40:16,200 [INFO] httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2027-01-01 18:40:16,202 [INFO] sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2027-01-01 18:40:16,432 [INFO] httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2027-01-01 18:40:16,498 [INFO] httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2027-01-01 18:40:16,590 [INFO] httpx2: HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2027-01-01 18:40:16,590 [WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2027-01-01 18:40:17,813 [INFO] processing.deduplicator: Using embedding-based deduplication (all-MiniLM-L6-v2).
+2027-01-01 18:40:18,036 [INFO] processing.deduplicator: Deduplicated 661 items into 508 story groups.
+2027-01-01 18:40:18,037 [INFO] orchestrator: Deduplicated: 661 items -> 508 unique stories
+2027-01-01 18:40:18,038 [INFO] orchestrator: Step 2b: Filtering cross-day duplicates...
+2027-01-01 18:40:22,149 [INFO] processing.cross_day_filter: Cross-day filter: 508 -> 331 items (177 suppressed, lookback=2 days, threshold=0.82).
+2027-01-01 18:40:22,149 [INFO] processing.cross_day_filter:   suppressed (sim=0.85): Falcons release former first-round pick James Pearce Jr. after team altercation, per reports
+2027-01-01 18:40:22,149 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Bijan Robinson, Chris Lindstrom are 2026 Pro Bowlers
+2027-01-01 18:40:22,149 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): NFL MVP rankings: He won't, but Jaxon Smith-Njigba should become first WR to win award
+2027-01-01 18:40:22,149 [INFO] processing.cross_day_filter:   suppressed (sim=0.99): Bengals vs. Ravens odds, NFL Week 17 picks and prediction: Best bets, player props for Thursday Night Football
+2027-01-01 18:40:22,149 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Ty Simpson says he’s ready, what else do you need to hear?
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Multiple pundits are urging a bold draft move for the Miami Dolphins, and it’s a terrible idea
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Los Angeles Chargers news: Zero Bolts make 2027 Pro Bowl
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): NFL Pro Bowl 2027: Was Jacob Rodriguez snubbed?
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): CSC Reacts Results: Will the Saints defeat the Falcons on Sunday?
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Russell Wilson’s Why Not You Foundation reaches settlement following state investigation
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Texans duo earns Pro Bowl recognition
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): 5 Questions with Hogs Haven: The Commanders are finding their footing
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Brock Bowers is playing at high level
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Packers have a brief but interesting history with Houston Texans
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Patriots News: New Year’s resolutions, keys to victory
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Browns fans still sees Cleveland winning their home finale, although confidence is fading
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Steelers QB Drew Allar has close allies in DK Metcalf, Pat Freiermuth
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): Before the Roar: Previewing Lions at Bears
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   suppressed (sim=1.00): 2026 Week 17 rooting guide for Cowboys fans
+2027-01-01 18:40:22,150 [INFO] processing.cross_day_filter:   ... and 157 more
+2027-01-01 18:40:22,151 [INFO] orchestrator: Cross-day filter: 508 -> 331 unique stories (177 suppressed as repeats)
+2027-01-01 18:40:23,219 [INFO] orchestrator: Game lines via API: 9 credits, 99285 remaining (15 games, 4 changes)
+2027-01-01 18:40:23,223 [INFO] orchestrator: Step 2c: Reading market lines...
+2027-01-01 18:40:29,569 [INFO] orchestrator: Market lines: week 17, 16 games, 1179 player-stats, 71 changes (prop_move=11, prop_new=60); odds pulled 2027-01-01T12:04-05:00; game lines via API 2027-01-01T13:40:22-05:00
+2027-01-01 18:40:29,571 [INFO] orchestrator: Step 3: Summarizing with OpenAI API...
+2027-01-01 18:40:29,948 [INFO] processing.summarizer: Summarizing with openai/gpt-5.4-mini: 15 transactions, 1 injuries, 315 general news
+2027-01-01 18:40:29,957 [INFO] processing.summarizer: Loaded position lookup for 2610 players from depth charts
+2027-01-01 18:40:29,974 [INFO] processing.summarizer: Generating transactions summary...
+2027-01-01 18:40:45,148 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:40:45,190 [INFO] processing.summarizer: Generating injury report...
+2027-01-01 18:40:48,316 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:40:48,317 [INFO] processing.summarizer: Generating league-wide notes...
+2027-01-01 18:40:51,448 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:40:51,450 [INFO] processing.summarizer: Generating team notes...
+2027-01-01 18:41:04,321 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:41:15,854 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:41:37,818 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:41:52,212 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:42:05,111 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:42:27,448 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:42:51,093 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:43:14,908 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:43:29,117 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:43:45,425 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:43:59,665 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:44:14,098 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:44:42,257 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:44:51,890 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:45:02,603 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:45:31,353 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:45:55,137 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:46:17,321 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:46:34,347 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:47:05,084 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:47:25,703 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:47:38,650 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:48:09,336 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:48:25,273 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:48:40,732 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:49:11,103 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:49:26,552 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:49:45,068 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:49:59,997 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:50:18,025 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:50:51,567 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:50:51,572 [WARNING] processing.summarizer: OpenAI truncated team:IND output at max_output_tokens=6400 (reason=max_output_tokens); retrying once with max_output_tokens=8192
+2027-01-01 18:51:06,870 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:51:28,269 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:51:28,272 [INFO] processing.summarizer: LLM usage: 36 requests | input=155970 tokens (cached=3840, uncached=152130) | output=121054 tokens (reasoning=112900) | estimated cost=$0.6591
+2027-01-01 18:51:28,272 [INFO] orchestrator: LLM summary: openai/gpt-5.4-mini | calls=36 | input=155970 | output=121054 | estimated cost=$0.6591
+2027-01-01 18:51:28,273 [INFO] orchestrator: LLM note: Exact token usage comes from OpenAI Responses API metadata.
+2027-01-01 18:51:28,273 [INFO] orchestrator: Step 4: Snapshotting weekly projections...
+2027-01-01 18:52:01,291 [INFO] processing.season: Schedule refreshed: 272 games for 2026
+2027-01-01 18:52:20,359 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in ATL block (row 42): metric columns differ from the first block
+2027-01-01 18:52:20,360 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in BLT block (row 75): metric columns differ from the first block
+2027-01-01 18:52:20,362 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in BUF block (row 108): metric columns differ from the first block
+2027-01-01 18:52:20,363 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CAR block (row 141): metric columns differ from the first block
+2027-01-01 18:52:20,365 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CHI block (row 174): metric columns differ from the first block
+2027-01-01 18:52:20,367 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CIN block (row 207): metric columns differ from the first block
+2027-01-01 18:52:20,368 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in CLV block (row 240): metric columns differ from the first block
+2027-01-01 18:52:20,369 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in DAL block (row 273): metric columns differ from the first block
+2027-01-01 18:52:20,371 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in DEN block (row 306): metric columns differ from the first block
+2027-01-01 18:52:20,372 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in DET block (row 339): metric columns differ from the first block
+2027-01-01 18:52:20,374 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in GB block (row 372): metric columns differ from the first block
+2027-01-01 18:52:20,376 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in HST block (row 405): metric columns differ from the first block
+2027-01-01 18:52:20,377 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in IND block (row 438): metric columns differ from the first block
+2027-01-01 18:52:20,379 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in JAX block (row 471): metric columns differ from the first block
+2027-01-01 18:52:20,380 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in KC block (row 504): metric columns differ from the first block
+2027-01-01 18:52:20,382 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in LA block (row 537): metric columns differ from the first block
+2027-01-01 18:52:20,383 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in LAC block (row 570): metric columns differ from the first block
+2027-01-01 18:52:20,384 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in LV block (row 603): metric columns differ from the first block
+2027-01-01 18:52:20,386 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in MIA block (row 636): metric columns differ from the first block
+2027-01-01 18:52:20,388 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in MIN block (row 669): metric columns differ from the first block
+2027-01-01 18:52:20,389 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NE block (row 702): metric columns differ from the first block
+2027-01-01 18:52:20,391 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NO block (row 735): metric columns differ from the first block
+2027-01-01 18:52:20,393 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NYG block (row 768): metric columns differ from the first block
+2027-01-01 18:52:20,394 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in NYJ block (row 801): metric columns differ from the first block
+2027-01-01 18:52:20,396 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in PHI block (row 834): metric columns differ from the first block
+2027-01-01 18:52:20,397 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in PIT block (row 867): metric columns differ from the first block
+2027-01-01 18:52:20,399 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in SEA block (row 900): metric columns differ from the first block
+2027-01-01 18:52:20,401 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in SF block (row 933): metric columns differ from the first block
+2027-01-01 18:52:20,402 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in TB block (row 966): metric columns differ from the first block
+2027-01-01 18:52:20,404 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in TEN block (row 999): metric columns differ from the first block
+2027-01-01 18:52:20,405 [WARNING] processing.weekly_projections: Working_Player_Proj header drift in WAS block (row 1032): metric columns differ from the first block
+2027-01-01 18:52:20,534 [INFO] processing.weekly_projections: Saved primary weekly snapshot wk17 (2027-01-01): players=540, games=32, output=540, kickers=32
+2027-01-01 18:52:20,790 [INFO] processing.weekly_projections: Logged 3737 primary/players changes (wk17) to /home/runner/work/nfl-news-agent/nfl-news-agent/data/weekly_projections/changelog.csv
+2027-01-01 18:52:20,794 [INFO] processing.weekly_projections: Logged 103 primary/kickers changes (wk17) to /home/runner/work/nfl-news-agent/nfl-news-agent/data/weekly_projections/changelog.csv
+2027-01-01 18:52:20,797 [INFO] processing.weekly_projections: Logged 435 primary/games changes (wk17) to /home/runner/work/nfl-news-agent/nfl-news-agent/data/weekly_projections/changelog.csv
+2027-01-01 18:52:20,857 [INFO] processing.weekly_projections: Logged 574 primary/output changes (wk17) to /home/runner/work/nfl-news-agent/nfl-news-agent/data/weekly_projections/changelog.csv
+2027-01-01 18:52:20,858 [INFO] processing.weekly_projections: Weekly snapshot done: week 17, active sheet primary (primary=wk17)
+2027-01-01 18:52:20,861 [INFO] orchestrator: Weekly projections: week 17, working sheet primary, sheet weeks {'primary': 17} | 122 rank movers
+2027-01-01 18:52:20,862 [INFO] orchestrator: Step 5: Updating depth charts...
+2027-01-01 18:52:24,674 [INFO] collectors.depth_chart_collector: Saved 2610 depth chart entries to /home/runner/work/nfl-news-agent/nfl-news-agent/data/depth_charts/2027-01-01.json
+2027-01-01 18:52:24,679 [INFO] orchestrator: Depth chart changes: 0 promotions, 0 demotions, 0 added, 0 removed, 0 team moves
+2027-01-01 18:52:24,992 [INFO] collectors.espn_transactions_collector: ESPN transactions: newest row none is older than 2027-01-01 — refetching (attempt 1/3)
+2027-01-01 18:52:28,145 [INFO] collectors.espn_transactions_collector: ESPN transactions: newest row none is older than 2027-01-01 — refetching (attempt 2/3)
+2027-01-01 18:52:31,178 [INFO] collectors.espn_transactions_collector: ESPN elevations: 0 in the last 4 days (0 parsed from 0 rows, newest row none); practice-squad promotions: 0
+2027-01-01 18:52:31,178 [INFO] orchestrator: Step 5f: no practice-squad elevations in the window.
+2027-01-01 18:52:31,758 [INFO] collectors.cbs_transactions_collector: CBS elevations: 4 not yet in ESPN (19 move rows since 2026-12-30, 453 rows on the page, newest 2027-01-01)
+2027-01-01 18:52:31,760 [INFO] orchestrator: Step 5f: 4 more elevations from CBS, pending ESPN confirmation (BAL, CIN)
+2027-01-01 18:52:31,760 [INFO] orchestrator: Step 5b: Updating roster events/state...
+2027-01-01 18:52:31,798 [INFO] collectors.nflverse_roster_collector: Fetching nflverse roster: https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv
+2027-01-01 18:52:32,111 [INFO] collectors.nflverse_roster_collector: nflverse roster: 3112 rows (1014686 bytes)
+2027-01-01 18:52:32,126 [INFO] collectors.nflverse_roster_collector: nflverse normalize: 3 rows without gsis_id skipped, 0 duplicate gsis rows
+2027-01-01 18:52:32,147 [INFO] collectors.nflverse_roster_collector: Saved nflverse snapshot: 3109 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/nflverse/2027-01-01.json
+2027-01-01 18:52:32,379 [INFO] processing.roster_events: Roster ledger: 8 reported events confirmed
+2027-01-01 18:52:32,451 [INFO] processing.roster_events: Saved roster state: 3159 players -> /home/runner/work/nfl-news-agent/nfl-news-agent/data/roster/state.json
+2027-01-01 18:52:32,513 [INFO] processing.roster_events: Roster step 2027-01-01: {"nflverse_transitions": 39, "nflverse_events": 24, "nflcom_events": 20, "news_events": 13, "espn_elevations": 4, "appended": 25, "ledger": 8372, "confirmed_new": 8}
+2027-01-01 18:52:32,517 [INFO] orchestrator: Roster events: 25 new (appended=25, confirmed_new=8, espn_elevations=4, ledger=8372, news_events=13, nflcom_events=20, nflverse_events=24, nflverse_transitions=39, status={'ACT': 1703, 'EXE': 2, 'FA': 404, 'IR': 388, 'NFI': 5, 'PS': 602, 'PUP': 13, 'RET': 21, 'SUS': 4, 'UNKNOWN': 17}); state covers 3159 players
+2027-01-01 18:52:32,519 [INFO] orchestrator: Step 5c: Collecting injury reports...
+2027-01-01 18:52:35,237 [INFO] collectors.injury_report_collector: Team-site injury reports: 31 with a table, 1 not posted, 0 mismatched, 0 failed; 670 rows
+2027-01-01 18:52:35,530 [INFO] collectors.injury_report_collector: RotoWire practice report: 370 rows
+2027-01-01 18:52:35,810 [INFO] collectors.injury_report_collector: NFL.com injuries: week 17, 371 rows (practice status dated 2027-01-01)
+2027-01-01 18:52:35,811 [INFO] collectors.injury_report_collector: rotowire: dropped rows for FA — no game this week
+2027-01-01 18:52:35,815 [INFO] collectors.injury_report_collector: Injury report: 1 source conflicts
+2027-01-01 18:52:35,824 [INFO] collectors.injury_report_collector: Injury week file updated: /home/runner/work/nfl-news-agent/nfl-news-agent/data/injuries/2026/wk17.json (32 teams)
+2027-01-01 18:52:35,825 [INFO] collectors.injury_report_collector: Injury report week 17: 392 players, 10 changes
+2027-01-01 18:52:35,831 [INFO] orchestrator: Injury report: week 17, 392 rows (nflcom=371, rotowire=369, team_site=349), 10 changes, 1 conflicts, team sites with a table: 31
+2027-01-01 18:52:35,832 [INFO] orchestrator: Step 5e: Checking game-day inactives...
+2027-01-01 18:52:36,264 [INFO] collectors.inactives_collector: Inactives week 17: 1 games polled, 2 teams published, 0 changed
+2027-01-01 18:52:36,268 [INFO] orchestrator: Inactives: week 17, 1 games polled, 2 teams published, 0 newly published/changed
+2027-01-01 18:52:36,268 [INFO] orchestrator: Step 5d: Auditing weekly projections...
+2027-01-01 18:52:36,460 [INFO] orchestrator: Projection audit: 188 open alerts (error=4, info=165, warning=19), 0 dismissed
+2027-01-01 18:52:36,464 [INFO] orchestrator: Step 6c: Building Line Movement section...
+2027-01-01 18:52:40,741 [INFO] httpx2: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2027-01-01 18:52:40,742 [INFO] processing.odds_section: Line Movement lede: 991 chars (2027-01-01)
+2027-01-01 18:52:40,743 [INFO] orchestrator: Step 6: Building daily report...
+2027-01-01 18:52:40,826 [INFO] reports.report_builder: Saved JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2027-01-01.json
+2027-01-01 18:52:40,828 [INFO] reports.report_builder: Saved HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2027-01-01.html
+2027-01-01 18:52:40,829 [INFO] orchestrator: Step 7: Cleaning up old data...
+2027-01-01 18:52:40,831 [INFO] orchestrator: Removed 2 report files older than 90 days.
+2027-01-01 18:52:40,831 [INFO] orchestrator: Skipping raw/transcript cleanup on CI (preserves pushed YouTube data).
+2027-01-01 18:52:40,837 [INFO] orchestrator: Removed 1 log files older than 90 days.
+2027-01-01 18:52:40,837 [INFO] orchestrator: ============================================================
+2027-01-01 18:52:40,837 [INFO] orchestrator: Daily run complete!
+2027-01-01 18:52:40,837 [INFO] orchestrator: JSON report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2027-01-01.json
+2027-01-01 18:52:40,837 [INFO] orchestrator: HTML report: /home/runner/work/nfl-news-agent/nfl-news-agent/data/reports/2027-01-01.html
+2027-01-01 18:52:40,837 [INFO] orchestrator: Stats: 331 news items, 32 team highlights
+2027-01-01 18:52:40,837 [INFO] orchestrator: ============================================================
