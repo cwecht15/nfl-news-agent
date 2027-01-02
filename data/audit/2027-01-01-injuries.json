@@ -4,12 +4,12 @@
   "season": 2026,
   "week": 17,
   "sheet": "primary",
-  "generated_at": "2027-01-02T02:08:44+00:00",
+  "generated_at": "2027-01-02T02:44:06+00:00",
   "inputs": {
     "snapshot_date": "2027-01-01",
     "nflverse_date": "2027-01-01",
-    "injury_week_updated": "2027-01-02T02:08:44+00:00",
-    "roster_state_updated": "2027-01-01T18:52:32+00:00"
+    "injury_week_updated": "2027-01-02T02:44:05+00:00",
+    "roster_state_updated": "2027-01-02T02:14:21+00:00"
   },
   "alerts": [
     {
@@ -58,44 +58,22 @@
     },
     {
       "type": "status_conflict",
-      "key": "status_conflict|00-0041558|17",
+      "key": "status_conflict|00-0038519|17",
       "severity": "error",
-      "player": "Sam Roush",
-      "gsis_id": "00-0041558",
-      "pos": "TE",
-      "team": "CHI",
+      "player": "Nikko Remigio",
+      "gsis_id": "00-0038519",
+      "pos": "WR",
+      "team": "HST",
       "sheet": "primary",
       "week": 17,
-      "message": "Sam Roush (TE, CHI) is projected Active (3.6 PPR) but roster status is IR (since 2027-01-01)",
+      "message": "Nikko Remigio (WR, HST) is projected Active (0.2 PPR) but roster status is IR (since 2027-01-01)",
       "evidence": {
         "roster_status": "IR",
-        "status_source": "news",
+        "status_source": "official",
         "sheet_status": "ACTIVE",
-        "ppr": 3.6,
-        "slot": 3,
+        "ppr": 0.2,
+        "slot": 4,
         "earliest_return_week": null
-      }
-    },
-    {
-      "type": "out_but_projected",
-      "key": "out_but_projected|00-0041558|17|OUT",
-      "severity": "error",
-      "player": "Sam Roush",
-      "gsis_id": "00-0041558",
-      "pos": "TE",
-      "team": "CHI",
-      "sheet": "primary",
-      "week": 17,
-      "message": "Sam Roush (TE, CHI) is OUT (Kidney) but projected for 3.6 PPR",
-      "evidence": {
-        "game_status": "OUT",
-        "injury": "Kidney",
-        "practice": {
-          "2026-12-30": "DNP",
-          "2026-12-31": "DNP",
-          "2027-01-01": "DNP"
-        },
-        "ppr": 3.6
       }
     },
     {
@@ -138,25 +116,23 @@
       }
     },
     {
-      "type": "out_but_projected",
-      "key": "out_but_projected|00-0036912|17|OUT",
+      "type": "status_conflict",
+      "key": "status_conflict|00-0035249|17",
       "severity": "error",
-      "player": "DeVonta Smith",
-      "gsis_id": "00-0036912",
-      "pos": "WR",
-      "team": "PHI",
+      "player": "Josh Oliver",
+      "gsis_id": "00-0035249",
+      "pos": "TE",
+      "team": "MIN",
       "sheet": "primary",
       "week": 17,
-      "message": "DeVonta Smith (WR, PHI) is OUT (Calf) but projected for 12.0 PPR",
+      "message": "Josh Oliver (TE, MIN) is marked IR on the sheet but still projected (1.6 PPR); roster status is IR",
       "evidence": {
-        "game_status": "OUT",
-        "injury": "Calf",
-        "practice": {
-          "2026-12-30": "DNP",
-          "2026-12-31": "DNP",
-          "2027-01-01": "DNP"
-        },
-        "ppr": 12.0
+        "roster_status": "IR",
+        "status_source": "nflverse",
+        "sheet_status": "IR",
+        "ppr": 1.6,
+        "slot": 2,
+        "earliest_return_week": 9
       }
     },
     {
@@ -198,6 +174,24 @@
       }
     },
     {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0041558|17",
+      "severity": "warning",
+      "player": "Sam Roush",
+      "gsis_id": "00-0041558",
+      "pos": "TE",
+      "team": "CHI",
+      "sheet": "primary",
+      "week": 17,
+      "message": "Sam Roush (TE, CHI) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "news",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
       "type": "sheet_line_stale",
       "key": "sheet_line_stale|CIN|17|BAL@CIN",
       "severity": "warning",
@@ -207,7 +201,7 @@
       "team": "CIN",
       "sheet": "primary",
       "week": 17,
-      "message": "BAL@CIN: the sheet has -11.0 / 51.5, the market -1.5 / 63.5 (FP-BOTH) (odds pulled 2027-01-01 20:18:39-05:00)",
+      "message": "BAL@CIN: the sheet has -11.0 / 51.5, the market -1.5 / 63.5 (FP-BOTH) (odds pulled 2027-01-01 21:43:55-05:00)",
       "evidence": {
         "game": "BAL@CIN",
         "fp_flag": "FP-BOTH",
@@ -406,6 +400,24 @@
       }
     },
     {
+      "type": "sheet_status_stale",
+      "key": "sheet_status_stale|00-0039923|17",
+      "severity": "warning",
+      "player": "J.J. McCarthy",
+      "gsis_id": "00-0039923",
+      "pos": "QB",
+      "team": "NYG",
+      "sheet": "primary",
+      "week": 17,
+      "message": "J.J. McCarthy (QB, NYG) sheet Status is ACTIVE but roster says IR",
+      "evidence": {
+        "roster_status": "IR",
+        "status_source": "official",
+        "sheet_status": "ACTIVE",
+        "ppr": 0.0
+      }
+    },
+    {
       "type": "market_proj_gap",
       "key": "market_proj_gap|00-0036265|17|rush_yds",
       "severity": "warning",
@@ -507,21 +519,23 @@
       }
     },
     {
-      "type": "elevated_not_projected",
-      "key": "elevated_not_projected|00-0036259|17",
+      "type": "missing_active",
+      "key": "missing_active|00-0037742|17",
       "severity": "warning",
-      "player": "Jauan Jennings",
-      "gsis_id": "00-0036259",
+      "player": "Treylon Burks",
+      "gsis_id": "00-0037742",
       "pos": "WR",
       "team": "WAS",
       "sheet": "primary",
       "week": 17,
-      "message": "Jauan Jennings (WR, WAS) was elevated from the practice squad (2027-01-01) but has no row on the sheet",
+      "message": "Treylon Burks (WR, WAS) is on the active roster but has no row on the sheet (OurLads PR #2; released 2026-12-05)",
       "evidence": {
-        "elevation_dates": [
-          "2027-01-01"
-        ],
-        "elevations_used": 0
+        "ourlads_depth": 2,
+        "ourlads_pos": "PR",
+        "ourlads_stale": false,
+        "nflverse_status": "ACT",
+        "depth_chart_position": "WR",
+        "status_abbr": "A01"
       }
     },
     {
@@ -1501,26 +1515,6 @@
       }
     },
     {
-      "type": "dnp_but_projected",
-      "key": "dnp_but_projected|00-0035700|17",
-      "severity": "info",
-      "player": "Josh Jacobs",
-      "gsis_id": "00-0035700",
-      "pos": "RB",
-      "team": "GB",
-      "sheet": "primary",
-      "week": 17,
-      "message": "Josh Jacobs (RB, GB) did not practice on the latest report (Quadricep); projected 15.6 PPR",
-      "evidence": {
-        "practice": {
-          "2026-12-31": "DNP",
-          "2027-01-01": "DNP"
-        },
-        "injury": "Quadricep",
-        "ppr": 15.6
-      }
-    },
-    {
       "type": "elevation_limit",
       "key": "elevation_limit|00-0036241|17",
       "severity": "info",
@@ -1812,13 +1806,14 @@
       "team": "JAX",
       "sheet": "primary",
       "week": 17,
-      "message": "Austin Trammell (WR, JAX) has used 3/3 elevations - must be signed to the 53 to play again",
+      "message": "Austin Trammell (WR, JAX) has used 4/3 elevations - must be signed to the 53 to play again",
       "evidence": {
-        "elevations_used": 3,
+        "elevations_used": 4,
         "elevation_dates": [
           "2026-11-28",
           "2026-11-30",
-          "2026-12-14"
+          "2026-12-14",
+          "2027-01-01"
         ]
       }
     },
@@ -1900,26 +1895,6 @@
       }
     },
     {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0036561|17",
-      "severity": "info",
-      "player": "Keith Taylor",
-      "gsis_id": "00-0036561",
-      "pos": "DB",
-      "team": "JAX",
-      "sheet": "primary",
-      "week": 17,
-      "message": "Keith Taylor (DB, JAX) has used 3/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 3,
-        "elevation_dates": [
-          "2026-12-19",
-          "2026-12-26",
-          "2026-12-28"
-        ]
-      }
-    },
-    {
       "type": "dnp_but_projected",
       "key": "dnp_but_projected|00-0041503|17",
       "severity": "info",
@@ -1974,26 +1949,6 @@
           "2026-09-19",
           "2026-09-26",
           "2026-10-03"
-        ]
-      }
-    },
-    {
-      "type": "elevation_limit",
-      "key": "elevation_limit|00-0040961|17",
-      "severity": "info",
-      "player": "D'Arco Perkins-McAllister",
-      "gsis_id": "00-0040961",
-      "pos": "DB",
-      "team": "KC",
-      "sheet": "primary",
-      "week": 17,
-      "message": "D'Arco Perkins-McAllister (DB, KC) has used 3/3 elevations - must be signed to the 53 to play again",
-      "evidence": {
-        "elevations_used": 3,
-        "elevation_dates": [
-          "2026-12-21",
-          "2026-12-26",
-          "2026-12-28"
         ]
       }
     },
@@ -3643,17 +3598,16 @@
   "dismissed": [],
   "errors": [],
   "counts": {
-    "out_but_projected": 5,
-    "status_conflict": 2,
+    "out_but_projected": 3,
+    "status_conflict": 3,
     "wrong_team": 1,
-    "sheet_status_stale": 9,
+    "sheet_status_stale": 11,
     "sheet_line_stale": 1,
-    "missing_active": 8,
+    "missing_active": 9,
     "market_proj_gap": 1,
-    "elevated_not_projected": 1,
-    "elevation_limit": 70,
+    "elevation_limit": 68,
     "unconfirmed_report": 25,
     "ir_return_window": 56,
-    "dnp_but_projected": 4
+    "dnp_but_projected": 3
   }
 }
